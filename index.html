@@ -471,6 +471,9 @@ section{
 .ending-link:hover{background:rgba(255,210,156,.14)}
 
 
+
+.hallo-timer{margin-top:clamp(18px,2.8vh,28px)}
+.hallo-timer .countdown-label,.high-timer .countdown-label{color:var(--gold)}
 .meet-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,22px);margin-top:clamp(24px,4vh,40px)}
 .meet-card{padding:clamp(18px,2vw,24px);border:1px solid var(--line);border-radius:6px;background:rgba(5,12,26,.46);backdrop-filter:blur(10px)}
 .meet-num{margin:0 0 10px;color:var(--gold);font-family:Georgia,serif;font-size:20px;font-style:italic;line-height:1}
@@ -712,7 +715,7 @@ section{
   .city-label{display:block;font-size:9px;letter-spacing:.02em}
   .city-node.origin .city-label{left:19px;font-size:10px}
   .city-node.origin .city-label small{display:none}
-  .city-node[data-id="shenyang"] .city-label,.city-node[data-id="nanjing"] .city-label,.city-node[data-id="tianjin"] .city-label,.city-node[data-id="qingdao"] .city-label,.city-node[data-id="hefei"] .city-label{display:none}
+  .city-node[data-id="shenyang"] .city-label,.city-node[data-id="nanjing"] .city-label,.city-node[data-id="tianjin"] .city-label,.city-node[data-id="qingdao"] .city-label,.city-node[data-id="hefei"] .city-label,.city-node[data-id="urumqi"] .city-label,.city-node[data-id="lanzhou"] .city-label,.city-node[data-id="kunming"] .city-label,.city-node[data-id="guiyang"] .city-label,.city-node[data-id="taiyuan"] .city-label,.city-node[data-id="dalian"] .city-label,.city-node[data-id="jinan"] .city-label,.city-node[data-id="nanchang"] .city-label{display:none}
   .city-node.pos-left .city-label{right:19px}
   .city-node.pos-top .city-label{bottom:19px}
   .map{aspect-ratio:1/0.78;min-height:0}
@@ -724,7 +727,7 @@ section{
   .pass .barcode{width:100%;height:24px}
   .uni-map{aspect-ratio:1/0.86}
   .home-label{font-size:9px}
-  .home-node[data-id="changchun"] .home-label,.home-node[data-id="shenyang"] .home-label,.home-node[data-id="jinan"] .home-label,.home-node[data-id="zhengzhou"] .home-label,.home-node[data-id="nanjing"] .home-label,.home-node[data-id="tianjin"] .home-label,.home-node[data-id="qingdao"] .home-label,.home-node[data-id="hefei"] .home-label,.home-node[data-id="hangzhou"] .home-label,.home-node[data-id="chongqing"] .home-label{display:none}
+  .home-node[data-id="changchun"] .home-label,.home-node[data-id="shenyang"] .home-label,.home-node[data-id="jinan"] .home-label,.home-node[data-id="zhengzhou"] .home-label,.home-node[data-id="nanjing"] .home-label,.home-node[data-id="tianjin"] .home-label,.home-node[data-id="qingdao"] .home-label,.home-node[data-id="hefei"] .home-label,.home-node[data-id="hangzhou"] .home-label,.home-node[data-id="chongqing"] .home-label,.home-node[data-id="urumqi"] .home-label,.home-node[data-id="lanzhou"] .home-label,.home-node[data-id="kunming"] .home-label,.home-node[data-id="guiyang"] .home-label,.home-node[data-id="taiyuan"] .home-label,.home-node[data-id="dalian"] .home-label,.home-node[data-id="nanchang"] .home-label,.home-node[data-id="fuzhou"] .home-label{display:none}
   .hub-label{font-size:10px}
   .hub-label small{font-size:8px}
   .uni-map-route b{font-size:18px}
@@ -1364,6 +1367,20 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
       <p class="kicker">高中同学 · 从本溪市高级中学出发</p>
       <h2 id="highschool-title">散作满天星</h2>
     </header>
+
+    <div class="countdown-wrap high-timer reveal" style="--d:.08s">
+      <p class="countdown-label">已分别 · 精确到秒 · 从 2026.06.09 18:15 最后一科交卷算起</p>
+      <div class="countdown" aria-hidden="true">
+        <div class="cd-unit"><b id="pt-days">00</b><small>天</small></div>
+        <span class="cd-sep">:</span>
+        <div class="cd-unit"><b id="pt-hours">00</b><small>时</small></div>
+        <span class="cd-sep">:</span>
+        <div class="cd-unit"><b id="pt-mins">00</b><small>分</small></div>
+        <span class="cd-sep">:</span>
+        <div class="cd-unit"><b id="pt-secs">00</b><small>秒</small></div>
+      </div>
+    </div>
+
     <p class="big-copy reveal" style="--d:.08s">高考像一次分发。本溪市高级中学的同一间教室里，大家共用一块黑板、同一张课表；九月一到，同一张座位表被快递到了全国各地。有人在哈尔滨把羽绒服又穿了一年，有人在武汉嫌樱花季太短，有人在西安的城墙根下练听力，有人在成都的食堂里找本溪烧烤的平替。班级群从“明天交作业”变成“那边下雨了吗”，共享位置的小红点，从辽宁一路亮到广东。以前一到周末就愁去哪儿玩，现在随手点开一张照片，连当地向导都有了。</p>
 
     <div class="map-layout">
@@ -1373,7 +1390,7 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
         </div>
         <p class="map-hint">点一下本溪，放一束线到全国；再点城市，看看这一站。</p>
         <div class="map-legend"><span><i class="lg-origin"></i>本溪市高级中学</span><span><i class="lg-city"></i>各地高校</span></div>
-        <p class="map-fallback">哈尔滨 · 北京 · 沈阳 · 天津 · 青岛 · 西安 · 成都 · 重庆 · 武汉 · 合肥 · 南京 · 上海 · 长沙 · 厦门 · 广州</p>
+        <p class="map-fallback">哈尔滨 · 北京 · 沈阳 · 天津 · 青岛 · 大连 · 济南 · 太原 · 西安 · 兰州 · 乌鲁木齐 · 成都 · 重庆 · 贵阳 · 昆明 · 武汉 · 合肥 · 南京 · 上海 · 南昌 · 长沙 · 厦门 · 广州</p>
       </div>
 
       <aside class="city-panel reveal" style="--d:.24s" aria-live="polite">
@@ -1413,7 +1430,7 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
 
     <div class="uni-layout">
       <div class="uni-copy reveal" style="--d:.08s">
-        <p class="big-copy">八月末的上海还留着暑气，来自全国各地的行李箱在四平路校区滚出同一种声音。宿舍楼里，东北话、四川话、广东话、河南话、上海话撞了个满怀；第一堂德语课上，大家又一起把“Guten Tag”念成各自的腔调。后来，一句“Moin”从走廊那头飘过来，就知道是自己人。一起背德语名词的性，一起在工程实践课上磨零件，一起在食堂门口说“走啊”——从五湖四海来，在同济大学中德工程学院，把“zusammen”过成了日常。</p>
+        <p class="big-copy">八月末的上海还留着暑气，来自全国各地的行李箱在四平路校区滚出同一种声音。宿舍里，东北话、四川话、广东话、河南话撞了个满怀；第一堂德语课上，大家又一起把“Guten Tag”念成各自的腔调。后来，一句“Moin”从走廊那头飘过来，就知道是自己人。一起背德语名词的性，一起在工程实践课上磨零件，一起在食堂门口说“走啊”——从五湖四海来，在同济大学中德工程学院，把“zusammen”过成了日常。</p>
         <p class="pullquote">同舟共济，zusammen.</p>
         <p class="uni-timeline-title">2026 秋 · 大一上</p>
         <ol class="uni-timeline" aria-label="大一上学期时间线">
@@ -1466,20 +1483,33 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
       <p class="lead">一句 Hallo 之后，认识才开始有新的记号。我们不是在同一个地方长大，只是刚好在同一个地方相遇。</p>
     </header>
 
+    <div class="countdown-wrap hallo-timer reveal" style="--d:.28s">
+      <p class="countdown-label">Hallo 之后 · 正计时 · 精确到秒 · 从 2026.08.29 报到算起</p>
+      <div class="countdown" aria-hidden="true">
+        <div class="cd-unit"><b id="ht-days">00</b><small>天</small></div>
+        <span class="cd-sep">:</span>
+        <div class="cd-unit"><b id="ht-hours">00</b><small>时</small></div>
+        <span class="cd-sep">:</span>
+        <div class="cd-unit"><b id="ht-mins">00</b><small>分</small></div>
+        <span class="cd-sep">:</span>
+        <div class="cd-unit"><b id="ht-secs">00</b><small>秒</small></div>
+      </div>
+    </div>
+
     <div class="meet-grid">
       <article class="meet-card reveal" style="--d:.1s">
         <p class="meet-num">01</p>
         <h3>同城</h3>
         <p>本高的同学，散在这些城市。有人在同城，周末可以约饭；有人隔着一条江，也能在群里碰头。</p>
         <div class="meet-chips" aria-label="本高同学的去向">
-          <span>哈尔滨</span><span>北京</span><span>沈阳</span><span>天津</span><span>西安</span><span>成都</span><span>重庆</span><span>武汉</span><span>合肥</span><span>南京</span><span>上海</span><span>青岛</span><span>长沙</span><span>厦门</span><span>广州</span>
+          <span>哈尔滨</span><span>北京</span><span>沈阳</span><span>天津</span><span>大连</span><span>济南</span><span>太原</span><span>西安</span><span>兰州</span><span>乌鲁木齐</span><span>成都</span><span>重庆</span><span>贵阳</span><span>昆明</span><span>武汉</span><span>合肥</span><span>南京</span><span>上海</span><span>青岛</span><span>南昌</span><span>长沙</span><span>厦门</span><span>广州</span>
         </div>
       </article>
 
       <article class="meet-card reveal" style="--d:.18s">
         <p class="meet-num">02</p>
         <h3>同班</h3>
-        <p>同济大学中德工程学院 2026 级 262 名新生，从东北到华南，从西南到西北。宿舍门一开，六种口音先到了。</p>
+        <p>同济大学中德工程学院 2026 级 262 名新生，从东北到华南，从西南到西北。宿舍门一开，四个人，四种口音先到了。</p>
         <div class="meet-chips" aria-label="中德同学的来处">
           <span>东北</span><span>华北</span><span>华东</span><span>华中</span><span>华南</span><span>西南</span><span>西北</span>
         </div>
@@ -1488,7 +1518,7 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
       <article class="meet-card reveal" style="--d:.26s">
         <p class="meet-num">03</p>
         <h3>同桌</h3>
-        <p>高中同桌去了复旦，大学室友来自广州。坐在旁边的人换了，借橡皮、问“这题怎么选”的习惯没换。</p>
+        <p>高中同桌去了复旦，大学室友来自各地。坐在旁边的人换了，借橡皮、问“这题怎么选”的习惯没换。</p>
         <p class="meet-quote">“原来你也在这里。”</p>
       </article>
     </div>
@@ -2459,6 +2489,60 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
   window.setInterval(updateCountdown, 1000);
 
   /* ============================================================
+     Hallo 之后：正计时
+     ============================================================ */
+  const halloStart = Date.parse('2026-08-29T00:00:00+08:00');
+  const htDays = $('#ht-days');
+  const htHours = $('#ht-hours');
+  const htMins = $('#ht-mins');
+  const htSecs = $('#ht-secs');
+  function updateHallo() {
+    let diff = Date.now() - halloStart;
+    if (diff < 0) diff = 0;
+    const d = Math.floor(diff / 86400000);
+    diff -= d * 86400000;
+    const h = Math.floor(diff / 3600000);
+    diff -= h * 3600000;
+    const m = Math.floor(diff / 60000);
+    diff -= m * 60000;
+    const s = Math.floor(diff / 1000);
+    htDays.textContent = pad(d);
+    htHours.textContent = pad(h);
+    htMins.textContent = pad(m);
+    htSecs.textContent = pad(s);
+  }
+  updateHallo();
+  window.setInterval(updateHallo, 1000);
+
+  /* ============================================================
+     高中：已分别正计时
+     ============================================================ */
+  const partStart = Date.parse('2026-06-09T18:15:00+08:00');
+  const ptDays = $('#pt-days');
+  const ptHours = $('#pt-hours');
+  const ptMins = $('#pt-mins');
+  const ptSecs = $('#pt-secs');
+  function updatePart() {
+    let diff = Date.now() - partStart;
+    if (diff < 0) diff = 0;
+    const d = Math.floor(diff / 86400000);
+    diff -= d * 86400000;
+    const h = Math.floor(diff / 3600000);
+    diff -= h * 3600000;
+    const m = Math.floor(diff / 60000);
+    diff -= m * 60000;
+    const s = Math.floor(diff / 1000);
+    ptDays.textContent = pad(d);
+    ptHours.textContent = pad(h);
+    ptMins.textContent = pad(m);
+    ptSecs.textContent = pad(s);
+  }
+  updatePart();
+  window.setInterval(updatePart, 1000);
+
+
+
+  /* ============================================================
      高考：交卷
      ============================================================ */
   submitBtn.addEventListener('click', () => {
@@ -2489,7 +2573,15 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
     { id: 'qingdao', name: '青岛', x: 73.71, y: 48.59, pos: 'right', unitLabel: '高校', unit: '中国海大 / 山大青岛 ……', quote: '海风很大，德语课上的发音很认真。' },
     { id: 'hefei', name: '合肥', x: 70.47, y: 59.67, pos: 'bottom', unitLabel: '高校', unit: '中科大 / 合工大 ……', quote: '中科大的自习室，比高三的晚自习还安静。' },
     { id: 'changsha', name: '长沙', x: 64.88, y: 69.4, pos: 'right', unitLabel: '高校', unit: '中南 / 湖大 / 湖南师大 ……', quote: '辣椒炒肉是计量单位，微辣是最后的倔强。' },
-    { id: 'chongqing', name: '重庆', x: 55.43, y: 66.8, pos: 'left', unitLabel: '高校', unit: '重大 / 西南大学 ……', quote: '轻轨穿楼，导航在这里会沉默。' }
+    { id: 'chongqing', name: '重庆', x: 55.43, y: 66.8, pos: 'left', unitLabel: '高校', unit: '重大 / 西南大学 ……', quote: '轻轨穿楼，导航在这里会沉默。' },
+    { id: 'urumqi', name: '乌鲁木齐', x: 32.31, y: 29.22, pos: 'right', unitLabel: '高校', unit: '新大 / 石河子 / 新师大 ……', quote: '时差两个小时，晚上十点天还亮着。' },
+    { id: 'lanzhou', name: '兰州', x: 51.61, y: 50.87, pos: 'right', unitLabel: '高校', unit: '兰大 / 西北师大 / 兰州交大 ……', quote: '黄河穿城过，牛肉面早上就开始排队。' },
+    { id: 'kunming', name: '昆明', x: 49.67, y: 77.74, pos: 'right', unitLabel: '高校', unit: '云大 / 昆明理工 / 云师大 ……', quote: '四季如春，羽绒服暂时放假。' },
+    { id: 'guiyang', name: '贵阳', x: 55.62, y: 73.88, pos: 'right', unitLabel: '高校', unit: '贵大 / 贵州师大 / 贵州医科 ……', quote: '山路十八弯，酸汤鱼很开胃。' },
+    { id: 'taiyuan', name: '太原', x: 63.05, y: 45.9, pos: 'left', unitLabel: '高校', unit: '太原理工 / 山西大学 ……', quote: '面食地图比高数还长。' },
+    { id: 'dalian', name: '大连', x: 74.54, y: 41.32, pos: 'right', unitLabel: '高校', unit: '大连理工 / 东北财经 / 大连海事 ……', quote: '海风是咸的，风也很大。' },
+    { id: 'jinan', name: '济南', x: 69.1, y: 48.06, pos: 'bottom', unitLabel: '高校', unit: '山大 / 山师 / 山财 ……', quote: '泉城名不虚传，夏天很热。' },
+    { id: 'nanchang', name: '南昌', x: 69.13, y: 67.72, pos: 'right', unitLabel: '高校', unit: '南昌大学 / 江西师大 ……', quote: '拌粉和瓦罐汤，是早八的续命套餐。' }
   ];
   const ORIGIN = {
     id: 'origin', name: '本溪市高级中学', x: 76.5, y: 34.88, pos: 'right',
@@ -2647,7 +2739,15 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
     { id: 'qingdao', name: '青岛', x: 73.71, y: 48.59, pos: 'top' },
     { id: 'hefei', name: '合肥', x: 70.47, y: 59.67, pos: 'top' },
     { id: 'hangzhou', name: '杭州', x: 74.92, y: 62.72, pos: 'left' },
-    { id: 'chongqing', name: '重庆', x: 55.43, y: 66.8, pos: 'left' }
+    { id: 'chongqing', name: '重庆', x: 55.43, y: 66.8, pos: 'left' },
+    { id: 'urumqi', name: '乌鲁木齐', x: 32.31, y: 29.22, pos: 'right' },
+    { id: 'lanzhou', name: '兰州', x: 51.61, y: 50.87, pos: 'right' },
+    { id: 'kunming', name: '昆明', x: 49.67, y: 77.74, pos: 'right' },
+    { id: 'guiyang', name: '贵阳', x: 55.62, y: 73.88, pos: 'right' },
+    { id: 'taiyuan', name: '太原', x: 63.05, y: 45.9, pos: 'left' },
+    { id: 'dalian', name: '大连', x: 74.54, y: 41.32, pos: 'right' },
+    { id: 'nanchang', name: '南昌', x: 69.13, y: 67.72, pos: 'right' },
+    { id: 'fuzhou', name: '福州', x: 74.73, y: 73.06, pos: 'left' }
   ];
   const HUB = { x: 76.52, y: 59.97 };
   const uniMapEl = $('#uni-map');
