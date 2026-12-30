@@ -556,6 +556,15 @@ section{
 .account-posts{list-style:none;display:grid;gap:9px;margin:14px 0 0;padding:0}
 .account-posts li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;padding-top:9px;border-top:1px solid rgba(255,235,210,.08);color:var(--muted);font-size:12.5px;line-height:1.7}
 .account-posts time{color:var(--gold);font-family:var(--sans);font-size:10px;letter-spacing:.06em;white-space:nowrap}
+
+.article-list{display:grid;gap:16px;margin-top:16px}
+.article-entry{padding-top:14px;border-top:1px solid rgba(255,235,210,.1)}
+.article-entry:first-child{border-top:0;padding-top:0}
+.article-meta{display:flex;flex-wrap:wrap;gap:8px;align-items:baseline;margin:0 0 8px;color:var(--dim);font-family:var(--sans);font-size:9.5px;letter-spacing:.1em}
+.article-meta time{color:var(--gold)}
+.article-title{margin:0;color:var(--ink);font-family:var(--serif);font-weight:400;font-size:clamp(17px,1.5vw,21px);line-height:1.5;letter-spacing:.01em}
+.article-sub{margin:5px 0 0;color:var(--dim);font-family:var(--sans);font-size:9.5px;line-height:1.7;letter-spacing:.08em}
+.article-quote{margin:10px 0 0;color:var(--muted);font-size:12.5px;line-height:1.9;letter-spacing:.02em}
 .accounts-note{margin-top:18px;color:var(--dim);font-family:var(--sans);font-size:10px;line-height:1.9;letter-spacing:.08em}
 
 .hub-node.found .dot{box-shadow:0 0 0 10px rgba(255,210,156,.18),0 0 42px rgba(255,200,130,1)}
@@ -1341,11 +1350,11 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
 
     <div class="uni-layout">
       <div class="uni-copy reveal" style="--d:.08s">
-        <p class="big-copy">九月的上海还留着暑气，来自全国各地的行李箱在四平路校区滚出同一种声音。宿舍楼里，东北话、四川话、广东话、河南话、上海话撞了个满怀；第一堂德语课上，大家又一起把“Guten Tag”念成各自的腔调。后来，一句“Moin”从走廊那头飘过来，就知道是自己人。一起背德语名词的性，一起在工程实践课上磨零件，一起在食堂门口说“走啊”——从五湖四海来，在同济大学中德工程学院，把“zusammen”过成了日常。</p>
+        <p class="big-copy">八月末的上海还留着暑气，来自全国各地的行李箱在四平路校区滚出同一种声音。宿舍楼里，东北话、四川话、广东话、河南话、上海话撞了个满怀；第一堂德语课上，大家又一起把“Guten Tag”念成各自的腔调。后来，一句“Moin”从走廊那头飘过来，就知道是自己人。一起背德语名词的性，一起在工程实践课上磨零件，一起在食堂门口说“走啊”——从五湖四海来，在同济大学中德工程学院，把“zusammen”过成了日常。</p>
         <p class="pullquote">同舟共济，zusammen.</p>
         <p class="uni-timeline-title">2026 秋 · 大一上</p>
         <ol class="uni-timeline" aria-label="大一上学期时间线">
-          <li><span class="tl-month">09</span><b>报到</b><small>行李箱滚过四平路校区</small></li>
+          <li><span class="tl-month">08</span><b>报到</b><small>8月29日，行李箱滚过四平路校区</small></li>
           <li><span class="tl-month">10</span><b>德语课</b><small>第一次把“Moin”说顺口</small></li>
           <li><span class="tl-month">11</span><b>工程实践</b><small>磨零件，也磨报告</small></li>
           <li><span class="tl-month">12</span><b>跨年</b><small>把 2026 折成一封信</small></li>
@@ -1388,9 +1397,9 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
 <section id="accounts" aria-labelledby="accounts-title">
   <div class="wrap">
     <header class="sec-head reveal">
-      <p class="kicker">公众号 · 两个还在更新的窗口</p>
-      <h2 id="accounts-title">学校还在那里</h2>
-      <p class="lead">高中和大学，都没有在毕业那天结束。它们还在公众号里更新，像两条没有关掉的群消息。</p>
+      <p class="kicker">公众号 · 检索 2026</p>
+      <h2 id="accounts-title">公众号里的我们</h2>
+      <p class="lead">在本溪市高级中学和同济大学中德工程学院的公众号里检索 2026 年，找到四篇和 2026 届 / 2026 级直接相关的文章。只摘文字，不搬人物照片。</p>
     </header>
 
     <div class="accounts-grid">
@@ -1403,12 +1412,21 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
           </div>
           <button class="egg egg-star" type="button" data-egg="accounts" aria-label="藏在公众号名片上的星">✶</button>
         </div>
-        <p class="account-desc">本溪市高级中学官方公众平台。视频号：本溪市高级中学。</p>
-        <ul class="account-posts">
-          <li><time datetime="2026-11-21">11.21</time><span>饮其流者怀其源—纸一物寄初心｜2003届本溪高中校友…</span></li>
-          <li><time datetime="2026-10-31">10.31</time><span>本溪高中86岁校友刘桂华重返母校</span></li>
-          <li><time datetime="2026-10-02">10.02</time><span>情系母校 翰墨传薪｜本溪高中70届校友…</span></li>
-        </ul>
+        <p class="account-desc">本溪市高级中学官方公众平台。</p>
+        <div class="article-list">
+          <article class="article-entry">
+            <p class="article-meta"><time datetime="2026-03">2026.03</time><span>春季开学典礼</span></p>
+            <h4 class="article-title">春启新程逐梦行 少年奋楫赴锦程</h4>
+            <p class="article-sub">本溪高中 2026 年春季开学典礼</p>
+            <p class="article-quote">“在这孕育希望的美好时节，本溪市高级中学迎来了2026年春季新学期。”</p>
+          </article>
+          <article class="article-entry">
+            <p class="article-meta"><time datetime="2026-05">2026.05</time><span>2026届高三成人礼</span></p>
+            <h4 class="article-title">骐骥驰骋 扬帆启航</h4>
+            <p class="article-sub">本溪市高级中学 2026 届高三成人礼</p>
+            <p class="article-quote">“愿本溪市高级中学2026届全体高三学子，以成年为序，以奋斗为章，怀赤子之心，担时代之责，在人生新征程上，乘风破浪，熠熠生辉，顶峰相见！”</p>
+          </article>
+        </div>
       </article>
 
       <article class="account-card reveal" style="--d:.18s">
@@ -1420,15 +1438,23 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
           </div>
         </div>
         <p class="account-desc">同济大学中德工程学院官方公众号，发布学院权威信息、展示学院师生风采。</p>
-        <ul class="account-posts">
-          <li><time datetime="2026-12-30">12.30</time><span>关于开展“济暖归途”寒假学生返乡活动的通知</span></li>
-          <li><time datetime="2026-12-29">12.29</time><span>决胜期末 诚信为本｜期末诚信考试倡议书请查收~</span></li>
-          <li><time datetime="2026-12-27">12.27</time><span>喜报</span></li>
-        </ul>
+        <div class="article-list">
+          <article class="article-entry">
+            <p class="article-meta"><time datetime="2026-08-29">2026.08.29</time><span>2026级本科新生报到</span></p>
+            <h4 class="article-title">262个萌新，全员到齐！欢迎加入同济中德工程大家庭</h4>
+            <p class="article-quote">“8月29日，同济大学中德工程学院迎来262名2026级本科新生报到。”</p>
+          </article>
+          <article class="article-entry">
+            <p class="article-meta"><time datetime="2026-08">2026.08</time><span>开学典礼</span></p>
+            <h4 class="article-title">寻找学院2026年开学典礼学生代表发言人</h4>
+            <p class="article-sub">中德工程学院、职业技术教育学院</p>
+            <p class="article-quote">“你拖着行李箱驻足，抬眼与「同济大学」四字相逢的瞬息；头顶簌簌如私语，身后是来路迢迢，身前是星辰征途。”</p>
+          </article>
+        </div>
       </article>
     </div>
 
-    <p class="accounts-note reveal" style="--d:.26s">条目来自微信公众平台（2026 年末摘录），只摘文字，不搬人物照片。微信搜一搜：本溪市高级中学 / 同济大学中德工程学院。</p>
+    <p class="accounts-note reveal" style="--d:.26s">检索词：本溪市高级中学 2026届高三；同济大学中德工程学院 2026级 迎新 / 开学典礼。标题与引文来自公众号原文；只摘文字，不搬人物照片。</p>
   </div>
 </section>
 
