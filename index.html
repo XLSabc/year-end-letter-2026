@@ -493,6 +493,18 @@ section{
 .more-card h3{margin:0;color:var(--ink);font-family:var(--serif);font-weight:400;font-size:clamp(17px,1.5vw,21px);line-height:1.5}
 .more-copy{margin:10px 0 0;color:var(--muted);font-size:12.5px;line-height:1.85;letter-spacing:.02em}
 
+
+.months-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,1.6vw,18px);margin-top:clamp(24px,4vh,38px)}
+.month-card{padding:16px clamp(14px,1.6vw,18px);border:1px solid var(--line);border-radius:6px;background:rgba(5,12,26,.44);backdrop-filter:blur(8px)}
+.month-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.month-head b{color:var(--gold);font-family:Georgia,serif;font-style:italic;font-weight:400;font-size:26px;line-height:1}
+.month-head span{color:var(--dim);font-family:var(--sans);font-size:8px;letter-spacing:.14em}
+.month-world,.month-ours{margin:0;font-size:12px;line-height:1.8;letter-spacing:.02em}
+.month-world{margin-top:16px;color:var(--muted)}
+.month-world span,.month-ours span{display:block;margin-bottom:4px;font-family:var(--sans);font-size:8px;letter-spacing:.14em}
+.month-world span{color:var(--gold)}
+.month-ours{margin-top:12px;padding-top:10px;border-top:1px solid var(--line-soft);color:#f0e2cd}
+.month-ours span{color:var(--dim)}
 .summary-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.4vw,28px);margin-top:clamp(26px,4vh,42px)}
 .summary-card{padding:clamp(20px,2.2vw,28px);border:1px solid var(--line);border-radius:6px;background:rgba(5,12,26,.46);backdrop-filter:blur(10px)}
 .summary-num{margin:0 0 10px;color:var(--gold);font-family:Georgia,serif;font-size:20px;font-style:italic;line-height:1}
@@ -871,6 +883,7 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
 @media (max-width:1000px){
   .meet-grid{grid-template-columns:1fr}
   .summary-grid{grid-template-columns:1fr}
+  .months-grid{grid-template-columns:1fr}
   .more-grid{grid-template-columns:1fr}
   .winter-layout{grid-template-columns:1fr}
   .after-notes{grid-template-columns:1fr}
@@ -920,6 +933,7 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
   <button type="button" data-target="after-encounter" aria-label="Hallo 之后"><span>之后</span></button>
   <button type="button" data-target="winter" aria-label="寒假回本溪"><span>寒假</span></button>
   <button type="button" data-target="accounts" aria-label="公众号"><span>公众号</span></button>
+  <button type="button" data-target="months" aria-label="十二个月"><span>月历</span></button>
   <button type="button" data-target="summary" aria-label="2026 总结"><span>总结</span></button>
   <button type="button" data-target="finale" aria-label="2027"><span>2027</span></button>
 </nav>
@@ -1751,6 +1765,80 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
   </div>
 </section>
 
+<!-- ================= 十二个月 ================= -->
+<section id="months" class="months" aria-labelledby="months-title">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <p class="kicker">2026 · 月历</p>
+      <h2 id="months-title">十二个月</h2>
+      <p class="lead">世界走世界的，我们走我们的；有些月份在同一个镜头里，有些月份各走各的，但都在往前。</p>
+    </header>
+
+    <div class="months-grid">
+      <article class="month-card reveal" style="--d:0.050s">
+        <div class="month-head"><b>01</b><span>2026</span></div>
+        <p class="month-world"><span>世界</span>跨年的余温，冬奥倒计时。</p>
+        <p class="month-ours"><span>我们</span>高三上学期最后一个月，期末，寒假。</p>
+      </article>
+      <article class="month-card reveal" style="--d:0.075s">
+        <div class="month-head"><b>02</b><span>2026</span></div>
+        <p class="month-world"><span>世界</span>米兰-科尔蒂纳冬奥会开幕。</p>
+        <p class="month-ours"><span>我们</span>寒假里看冬奥，首金入账。</p>
+      </article>
+      <article class="month-card reveal" style="--d:0.100s">
+        <div class="month-head"><b>03</b><span>2026</span></div>
+        <p class="month-world"><span>世界</span>没有大赛，春天先到了。</p>
+        <p class="month-ours"><span>我们</span>本溪高中 2026 年春季开学典礼。</p>
+      </article>
+      <article class="month-card reveal" style="--d:0.125s">
+        <div class="month-head"><b>04</b><span>2026</span></div>
+        <p class="month-world"><span>世界</span>阿耳忒弥斯 2 号绕过月球。</p>
+        <p class="month-ours"><span>我们</span>高三下学期，倒计时牌上的数字越来越小。</p>
+      </article>
+      <article class="month-card reveal" style="--d:0.150s">
+        <div class="month-head"><b>05</b><span>2026</span></div>
+        <p class="month-world"><span>世界</span>没有大赛，风在往夏天吹。</p>
+        <p class="month-ours"><span>我们</span>2026 届高三成人礼，十八而志。</p>
+      </article>
+      <article class="month-card reveal" style="--d:0.175s">
+        <div class="month-head"><b>06</b><span>2026</span></div>
+        <p class="month-world"><span>世界</span>美加墨世界杯开幕。</p>
+        <p class="month-ours"><span>我们</span>6 月 7 日—9 日高考；6 月 9 日 18:15 交卷。</p>
+      </article>
+      <article class="month-card reveal" style="--d:0.200s">
+        <div class="month-head"><b>07</b><span>2026</span></div>
+        <p class="month-world"><span>世界</span>西班牙第二次捧起世界杯。</p>
+        <p class="month-ours"><span>我们</span>暑假开始：学车、追剧、收拾书桌。</p>
+      </article>
+      <article class="month-card reveal" style="--d:0.225s">
+        <div class="month-head"><b>08</b><span>2026</span></div>
+        <p class="month-world"><span>世界</span>冰岛、格陵兰、西班牙日全食。</p>
+        <p class="month-ours"><span>我们</span>8 月 29 日，行李箱滚进四平路校区。</p>
+      </article>
+      <article class="month-card reveal" style="--d:0.250s">
+        <div class="month-head"><b>09</b><span>2026</span></div>
+        <p class="month-world"><span>世界</span>爱知·名古屋亚运会。</p>
+        <p class="month-ours"><span>我们</span>新学期开始上课；宿舍门一开，四个人，四种口音。</p>
+      </article>
+      <article class="month-card reveal" style="--d:0.275s">
+        <div class="month-head"><b>10</b><span>2026</span></div>
+        <p class="month-world"><span>世界</span>诺贝尔奖陆续揭晓。</p>
+        <p class="month-ours"><span>我们</span>第一次德语课，把“Wang Dali”喊顺口。</p>
+      </article>
+      <article class="month-card reveal" style="--d:0.300s">
+        <div class="month-head"><b>11</b><span>2026</span></div>
+        <p class="month-world"><span>世界</span>乌镇互联网大会、第九届进博会。</p>
+        <p class="month-ours"><span>我们</span>工程实践：一起磨零件，也一起磨报告。</p>
+      </article>
+      <article class="month-card reveal" style="--d:0.325s">
+        <div class="month-head"><b>12</b><span>2026</span></div>
+        <p class="month-world"><span>世界</span>第十六届中国航展在珠海举办。</p>
+        <p class="month-ours"><span>我们</span>跨年，把 2026 折成一封信；2027 倒计时。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
 <!-- ================= 2026 总结 ================= -->
 <section id="summary" class="summary" aria-labelledby="summary-title">
   <div class="wrap">
@@ -1831,7 +1919,7 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
 </main>
 
 <footer class="site-footer">
-  <span class="page-count" id="count">01 / 13</span>
+  <span class="page-count" id="count">01 / 14</span>
   <button class="egg-counter" id="egg-open" type="button" aria-haspopup="dialog" aria-controls="egg-modal"><span aria-hidden="true">✶</span> <span id="egg-count">0</span> / 12</button>
   <button class="next-btn" id="next" type="button">往下读 <span aria-hidden="true">↓</span></button>
 </footer>
@@ -1935,6 +2023,7 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
       { p: ['#050b1b', '#1a2342', '#57405a', '#e39a76'], ambient: 'dust', stars: 1 },
       { p: ['#020817', '#0c2740', '#38566a', '#c1ccd8'], ambient: 'snow', stars: 1.05 },
       { p: ['#030b1c', '#0c2a35', '#39465a', '#b77b6d'], ambient: 'none', stars: .95 },
+      { p: ['#050b1b', '#16233f', '#5b4159', '#d38d70'], ambient: 'dust', stars: 1 },
       { p: ['#04091a', '#0c2040', '#3c4b62', '#d39a6f'], ambient: 'none', stars: 1.05 },
       { p: ['#020616', '#0d1e48', '#5c2f57', '#ff9060'], ambient: 'none', stars: 1 }
     ];
