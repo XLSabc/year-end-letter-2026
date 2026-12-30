@@ -440,30 +440,76 @@ section{
 .ticket-secret .egg-star{color:#a52e24;font-size:15px}
 .ticket-secret .egg-star:hover{color:#c84a31}
 .ticket-secret .egg-star.found{color:#b8791a}
-.finale{padding-bottom:clamp(110px,14vh,160px)}
+.finale{padding-top:clamp(84px,10vh,116px);padding-bottom:clamp(110px,14vh,160px)}
 .finale-inner{width:min(1000px,100%);margin:0 auto;text-align:center}
 .finale .kicker{justify-content:center}
-.year{display:flex;justify-content:center;align-items:baseline;margin:clamp(12px,2vh,24px) 0 0;font-family:Georgia,"Times New Roman",var(--serif);font-style:italic;font-weight:400;font-size:clamp(104px,20vw,230px);line-height:1.15;letter-spacing:-.06em;color:#ffe0b2;text-shadow:0 0 60px rgba(255,171,102,.16);font-variant-numeric:tabular-nums}
+.year{display:flex;justify-content:center;align-items:baseline;margin:clamp(12px,2vh,24px) 0 0;font-family:Georgia,"Times New Roman",var(--serif);font-style:italic;font-weight:400;font-size:clamp(100px,18vw,210px);line-height:1.15;letter-spacing:-.06em;color:#ffe0b2;text-shadow:0 0 60px rgba(255,171,102,.16);font-variant-numeric:tabular-nums}
 .slot{display:inline-block;height:1.15em;overflow:hidden;padding:0 .07em;margin:0 -.07em;color:var(--gold)}
 .roll{display:block}
 .js .on .roll{animation:flip 1s .9s cubic-bezier(.65,0,.2,1) both}
 @keyframes flip{to{transform:translateY(-50%)}}
-.finale-line{margin:18px 0 0;color:var(--muted);font-size:clamp(16px,1.9vw,24px);letter-spacing:.14em}
-.wish{margin-top:clamp(22px,4vh,38px)}
+.finale-line{margin:14px 0 0;color:var(--muted);font-size:clamp(16px,1.9vw,24px);letter-spacing:.14em}
+.wish{margin-top:clamp(18px,3vh,30px)}
 .js .on .wish{animation:show .7s 1.55s both}
 @keyframes show{from{opacity:0;visibility:hidden}to{opacity:1;visibility:visible}}
-.wish h2{margin:0;font-size:clamp(42px,7.2vw,92px);line-height:1.1;letter-spacing:.12em;color:#ffe9c8}
-.wish p{max-width:34em;margin:18px auto 0;color:var(--muted);font-size:clamp(14px,1.45vw,18px);line-height:1.95}
-.prost{margin-top:12px!important;color:var(--gold)!important;font-family:Georgia,serif;font-style:italic;font-size:clamp(20px,2.2vw,30px)!important;letter-spacing:.06em}
-.finale-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:28px}
+.wish h2{margin:0;font-size:clamp(42px,7.2vw,84px);line-height:1.1;letter-spacing:.12em;color:#ffe9c8}
+.wish p{max-width:34em;margin:14px auto 0;color:var(--muted);font-size:clamp(14px,1.45vw,18px);line-height:1.95}
+.prost{margin-top:8px!important;color:var(--gold)!important;font-family:Georgia,serif;font-style:italic;font-size:clamp(20px,2.2vw,30px)!important;letter-spacing:.06em}
+.finale-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:20px}
 .action-btn{padding:12px 20px;border:1px solid var(--line);border-radius:999px;background:rgba(5,12,26,.4);color:var(--ink);font-family:var(--sans);font-size:10.5px;letter-spacing:.16em;cursor:pointer;transition:background .3s,border-color .3s,transform .3s}
 .action-btn:hover{background:rgba(255,210,156,.12);border-color:rgba(255,210,156,.55);transform:translateY(-2px)}
 .ending-link{margin-top:14px;padding:8px 14px;border:1px dashed rgba(255,210,156,.42);border-radius:999px;background:rgba(255,210,156,.06);color:var(--gold);font-family:var(--sans);font-size:10px;letter-spacing:.14em;cursor:pointer}
 .ending-link:hover{background:rgba(255,210,156,.14)}
-.finale-note{margin-top:22px;color:var(--dim);font-family:var(--sans);font-size:9.5px;letter-spacing:.18em}
+.finale-note{margin-top:16px;color:var(--dim);font-family:var(--sans);font-size:9.5px;letter-spacing:.18em}
 .flash{position:fixed;inset:0;z-index:4;pointer-events:none;background:radial-gradient(circle at 50% 40%,rgba(255,210,150,.32),transparent 55%);opacity:0}
 .flash.on{animation:flash .55s ease-out}
 @keyframes flash{0%{opacity:.8}100%{opacity:0}}
+
+
+/* ---------- 再加一点料 ---------- */
+.numbers-title{margin:clamp(26px,4vh,40px) 0 0;color:var(--gold);font-family:var(--sans);font-size:10px;letter-spacing:.2em}
+.year-numbers{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:12px;border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft)}
+.year-numbers p{position:relative;display:flex;flex-direction:column;gap:2px;min-width:0;padding:15px 16px;border-left:1px solid var(--line-soft)}
+.year-numbers p:first-child{border-left:0}
+.year-numbers b{font-family:Georgia,serif;font-style:italic;font-weight:400;font-size:clamp(24px,2.6vw,38px);line-height:1;color:#ffe0b2}
+.year-numbers span{color:var(--muted);font-family:var(--sans);font-size:11px;letter-spacing:.08em}
+.year-numbers small{color:var(--dim);font-family:var(--sans);font-size:9px;line-height:1.5;letter-spacing:.04em}
+.dayline{display:flex;flex-wrap:wrap;gap:6px 12px;margin-top:16px;padding-top:13px;border-top:1px solid var(--line-soft);color:var(--dim);font-family:var(--sans);font-size:9px;letter-spacing:.06em}
+.dayline span{display:inline-flex;gap:5px;align-items:baseline;white-space:nowrap}
+.dayline b{color:var(--gold);font-family:Georgia,serif;font-style:italic;font-weight:400;font-size:12px;letter-spacing:0}
+.group-ticker{margin-top:clamp(20px,3vh,32px);padding:14px clamp(14px,1.8vw,20px);border:1px solid var(--line);border-radius:6px;background:rgba(5,12,26,.46);backdrop-filter:blur(8px)}
+.group-head{display:flex;justify-content:space-between;gap:12px;padding-bottom:10px;border-bottom:1px solid var(--line-soft);color:var(--gold);font-family:var(--sans);font-size:9.5px;letter-spacing:.14em}
+.group-head span:last-child{color:var(--dim)}
+.group-msgs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;padding-top:12px}
+.group-msgs span{color:var(--muted);font-size:12.5px;line-height:1.7;letter-spacing:.01em}
+.group-msgs b{display:block;margin-bottom:3px;color:#f3e6d1;font-weight:400;font-size:11px;letter-spacing:.08em}
+.uni-timeline-title{margin:28px 0 10px;color:var(--dim);font-family:var(--sans);font-size:9.5px;letter-spacing:.18em}
+.uni-timeline{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:0;padding:0;border-top:1px solid var(--line-soft)}
+.uni-timeline li{position:relative;min-width:0;padding:18px 12px 0 0;border-right:1px solid var(--line-soft)}
+.uni-timeline li:last-child{border-right:0;padding-right:0}
+.uni-timeline li::before{content:"";position:absolute;left:0;top:-4px;width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 10px rgba(255,200,130,.7)}
+.uni-timeline .tl-month{display:block;color:var(--gold);font-family:Georgia,serif;font-style:italic;font-size:20px;line-height:1}
+.uni-timeline b{display:block;margin-top:7px;color:#f0e2cd;font-weight:400;font-size:14px;letter-spacing:.05em}
+.uni-timeline small{display:block;margin-top:4px;color:var(--dim);font-family:var(--sans);font-size:9px;line-height:1.65;letter-spacing:.02em}
+.wish-form{display:none;width:min(560px,100%);margin:20px auto 0;text-align:left}
+.js .wish-form{display:block}
+.wish-form label{display:block;margin-bottom:8px;color:var(--dim);font-family:var(--sans);font-size:9.5px;letter-spacing:.16em}
+.wish-row{display:flex;gap:8px}
+.wish-row input{flex:1;min-width:0;padding:11px 14px;border:1px solid var(--line);border-radius:4px;background:rgba(5,12,26,.55);color:var(--ink);font-family:var(--serif);font-size:15px;line-height:1.5;transition:border-color .3s,background .3s,box-shadow .3s}
+.wish-row input::placeholder{color:rgba(200,191,178,.38)}
+.wish-row input:focus{border-color:rgba(255,210,156,.65);background:rgba(5,12,26,.82);box-shadow:0 0 0 2px rgba(255,210,156,.12);outline:none}
+.wish-row input:focus-visible{outline:2px solid rgba(255,210,156,.65);outline-offset:2px}
+.wish-row button{flex:none;padding:0 18px;border:1px solid var(--line);border-radius:4px;background:rgba(255,210,156,.08);color:var(--gold);font-family:var(--sans);font-size:10px;letter-spacing:.1em;cursor:pointer;transition:background .3s,border-color .3s}
+.wish-row button:hover{background:rgba(255,210,156,.16);border-color:rgba(255,210,156,.55)}
+.wish-tip{margin-top:8px;color:var(--dim);font-family:var(--sans);font-size:9px;line-height:1.6;letter-spacing:.06em}
+.wish-wall{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:14px}
+.wish-wall:empty{display:none}
+.wish-chip{display:inline-flex;align-items:flex-start;gap:8px;max-width:100%;padding:7px 12px;border:1px solid rgba(255,210,156,.28);border-radius:14px;background:rgba(255,210,156,.06);color:#f4e7d2;font-size:12px;line-height:1.6;letter-spacing:.03em;animation:reveal .55s var(--ease) both}
+.wish-chip .star{flex:none;color:var(--gold);font-size:12px;line-height:1.6;text-shadow:0 0 12px rgba(255,200,130,.7)}
+.wish-chip .text{overflow-wrap:anywhere}
+.wish-clear{margin-top:9px;padding:0;border:0;background:none;color:var(--dim);font-family:var(--sans);font-size:9px;letter-spacing:.12em;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.wish-clear:hover{color:var(--gold)}
+.credits{margin-top:10px;color:var(--dim);font-family:var(--sans);font-size:9px;line-height:1.8;letter-spacing:.14em}
 
 /* ---------- 提示 / 弹窗 ---------- */
 .toast{position:fixed;left:50%;bottom:clamp(74px,10vh,112px);z-index:120;max-width:min(90vw,560px);padding:12px 18px;border:1px solid rgba(255,210,156,.35);border-radius:4px;background:rgba(5,12,26,.92);color:#f6e7d2;font-family:var(--sans);font-size:12px;line-height:1.7;letter-spacing:.05em;text-align:center;box-shadow:0 18px 50px rgba(0,0,0,.45);backdrop-filter:blur(10px);opacity:0;transform:translate(-50%,14px);pointer-events:none;transition:opacity .3s,transform .3s}
@@ -606,6 +652,35 @@ section{
   .stage-copy{min-height:clamp(240px,36vh,340px)}
   .stage .tags{display:none}
 }
+
+@media (max-width:1000px){
+  .year-numbers{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .year-numbers p:nth-child(3n+1){border-left:0}
+  .group-msgs{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:900px){
+  .dayline{display:none}
+}
+@media (max-width:760px){
+  .year-numbers{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .year-numbers p{padding:12px}
+  .year-numbers p:nth-child(odd){border-left:0}
+  .year-numbers p:last-child{grid-column:1/-1;border-left:0}
+  .group-msgs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .uni-timeline{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .uni-timeline li{border-right:0;padding:16px 10px 0 0}
+  .uni-timeline li:nth-child(odd){border-right:1px solid var(--line-soft)}
+  .uni-timeline li:nth-child(even){padding-right:0}
+  .uni-timeline li:nth-child(n+3){padding-top:24px}
+  .wish-row{flex-direction:column}
+  .wish-row button{padding:11px 14px}
+  .wish-chip{font-size:11.5px}
+}
+@media (max-width:420px){
+  .group-msgs{grid-template-columns:1fr}
+  .year-numbers b{font-size:28px}
+}
+
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{animation-duration:.001ms!important;animation-delay:0s!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
@@ -951,6 +1026,14 @@ section{
       </article>
     </div>
     <p class="swipe-hint">← 左右滑动，翻完这卷胶片 →</p>
+    <p class="numbers-title reveal" style="--d:.32s">2026 · 年度数字</p>
+    <div class="year-numbers reveal" style="--d:.38s" aria-label="2026 年度数字">
+      <p><b>48</b><span>支球队</span><small>美加墨世界杯</small></p>
+      <p><b>170+</b><span>架飞机</span><small>珠海航展</small></p>
+      <p><b>2′13″</b><span>日全食</span><small>冰岛全食时长</small></p>
+      <p><b>27</b><span>年</span><small>欧洲再等一回</small></p>
+      <p><b>1</b><span>颗首金</span><small>苏翊鸣的生日礼物</small></p>
+    </div>
   </div>
 </section>
 
@@ -981,6 +1064,13 @@ section{
         <div class="counter-track"><span id="prepare-track"></span></div>
         <div class="counter-caption"><span>春天</span><span>夏天</span></div>
         <p class="counter-note" style="margin-top:16px;color:var(--dim);font-family:var(--sans);font-size:9.5px;letter-spacing:.14em">辽宁 · 新高考 3+1+2</p>
+        <div class="dayline" aria-label="高三的一天">
+          <span><b>06:30</b>起床</span>
+          <span><b>07:20</b>早读</span>
+          <span><b>12:10</b>食堂</span>
+          <span><b>21:50</b>晚自习</span>
+          <span><b>23:10</b>台灯</span>
+        </div>
       </div>
 
       <div class="stage-copy reveal" style="--d:.12s">
@@ -1123,6 +1213,16 @@ section{
       </aside>
     </div>
 
+    <div class="group-ticker reveal" style="--d:.34s" aria-label="班级群里的天气接龙">
+      <div class="group-head"><span>本溪高中 2026 届 · 班级群</span><span>位置共享</span></div>
+      <div class="group-msgs">
+        <span><b>哈尔滨</b>下雪了，羽绒服还在身上。</span>
+        <span><b>上海</b>还在下雨，出门记得带伞。</span>
+        <span><b>广州</b>28℃，短袖还没收。</span>
+        <span><b>本溪</b>都回来没？烧烤店老地方。</span>
+      </div>
+    </div>
+
     <p class="pullquote reveal" style="--d:.3s">以前共用一块黑板，现在共用一张群相册。</p>
   </div>
 </section>
@@ -1139,6 +1239,13 @@ section{
       <div class="uni-copy reveal" style="--d:.08s">
         <p class="big-copy">九月的上海还留着暑气，来自全国各地的行李箱在嘉定校区滚出同一种声音。宿舍楼里，东北话、四川话、广东话、河南话、上海话撞了个满怀；第一堂德语课上，大家又一起把“Guten Tag”念成各自的腔调。后来，一句“Moin”从走廊那头飘过来，就知道是自己人。一起背德语名词的性，一起在工程实践课上磨零件，一起在食堂门口说“走啊”——从五湖四海来，在同济大学中德工程学院，把“zusammen”过成了日常。</p>
         <p class="pullquote">同舟共济，zusammen.</p>
+        <p class="uni-timeline-title">2026 秋 · 大一上</p>
+        <ol class="uni-timeline" aria-label="大一上学期时间线">
+          <li><span class="tl-month">09</span><b>报到</b><small>行李箱滚过嘉定校区</small></li>
+          <li><span class="tl-month">10</span><b>德语角</b><small>第一次把“Moin”说顺口</small></li>
+          <li><span class="tl-month">11</span><b>工程实践</b><small>磨零件，也磨报告</small></li>
+          <li><span class="tl-month">12</span><b>跨年</b><small>把 2026 折成一封信</small></li>
+        </ol>
         <span class="uni-tag">坐标 <b>上海 · 嘉定</b></span>
       </div>
 
@@ -1189,8 +1296,19 @@ section{
         <button class="action-btn" id="restart" type="button">从头再看一遍 ↺</button>
       </div>
       <button class="ending-link" id="ending-link" type="button" hidden>✦ 打开隐藏结局</button>
+      <div class="wish-wall" id="wish-wall" aria-live="polite"></div>
+      <form class="wish-form" id="wish-form" autocomplete="off">
+        <label for="wish-input">给 2027 留一句话</label>
+        <div class="wish-row">
+          <input id="wish-input" name="wish" type="text" maxlength="42" placeholder="想见的人就在身边" aria-describedby="wish-tip">
+          <button type="submit">挂到天上 ✦</button>
+        </div>
+        <p class="wish-tip" id="wish-tip">愿望只保存在这台设备里。</p>
+      </form>
+      <button class="wish-clear" id="wish-clear" type="button" hidden>清空愿望</button>
     </div>
     <p class="finale-note reveal" style="--d:.24s">这一年的镜头，到这里就放完了。下一年，继续。</p>
+    <p class="credits reveal" style="--d:.3s">主演：2026 届全体同学 · 特别出演：每一个看到这里的人</p>
   </div>
 </section>
 
@@ -1806,6 +1924,79 @@ section{
   $('#restart').addEventListener('click', () => go(0));
 
   /* ============================================================
+     给 2027 留一句话
+     ============================================================ */
+  const wishForm = $('#wish-form');
+  const wishInput = $('#wish-input');
+  const wishWall = $('#wish-wall');
+  const wishClear = $('#wish-clear');
+  const WISH_STORE = 'year-end-2026-wishes';
+  let wishes = [];
+
+  function loadWishes() {
+    try {
+      const raw = window.localStorage.getItem(WISH_STORE);
+      if (!raw) return;
+      const arr = JSON.parse(raw);
+      if (Array.isArray(arr)) {
+        wishes = arr.filter((t) => typeof t === 'string' && t.trim()).map((t) => t.trim().slice(0, 42)).slice(0, 5);
+      }
+    } catch (e) { /* ignore */ }
+  }
+  function saveWishes() {
+    try { window.localStorage.setItem(WISH_STORE, JSON.stringify(wishes)); } catch (e) { /* ignore */ }
+  }
+  function renderWishes() {
+    if (!wishWall) return;
+    wishWall.textContent = '';
+    wishes.forEach((text, i) => {
+      const chip = document.createElement('span');
+      chip.className = 'wish-chip';
+      chip.style.animationDelay = (i * 0.05) + 's';
+      const star = document.createElement('span');
+      star.className = 'star';
+      star.setAttribute('aria-hidden', 'true');
+      star.textContent = '✦';
+      const content = document.createElement('span');
+      content.className = 'text';
+      content.textContent = text;
+      chip.append(star, content);
+      wishWall.append(chip);
+    });
+    if (wishClear) wishClear.hidden = wishes.length === 0;
+  }
+  if (wishForm) {
+    wishForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const text = wishInput.value.trim();
+      if (!text) {
+        toast('写点什么，再挂上去。');
+        wishInput.focus();
+        return;
+      }
+      wishes.unshift(text.slice(0, 42));
+      wishes = wishes.slice(0, 5);
+      saveWishes();
+      renderWishes();
+      wishInput.value = '';
+      wishInput.focus();
+      sky.celebrate(1);
+      flash();
+      toast('愿望已挂到 2027 的夜空。');
+    });
+  }
+  if (wishClear) {
+    wishClear.addEventListener('click', () => {
+      wishes = [];
+      saveWishes();
+      renderWishes();
+      toast('愿望收好了，换一句新的。');
+    });
+  }
+  loadWishes();
+  renderWishes();
+
+  /* ============================================================
      倒计时到 2027
      ============================================================ */
   const target = Date.parse('2027-01-01T00:00:00+08:00');
@@ -2302,7 +2493,9 @@ section{
   let buffer = '';
   document.addEventListener('keydown', (e) => {
     if (e.metaKey || e.ctrlKey || e.altKey) return;
-    if (e.key.length === 1) {
+    const tag = (e.target && e.target.tagName) || '';
+    const typing = /INPUT|TEXTAREA|SELECT/.test(tag) || (e.target && e.target.isContentEditable);
+    if (!typing && e.key.length === 1) {
       buffer = (buffer + e.key.toLowerCase()).slice(-14);
       if (buffer.endsWith('2027')) {
         toast('提前抵达 2027。新年快乐！');
@@ -2314,8 +2507,7 @@ section{
       }
     }
     if (!modal.hidden) return;
-    const tag = (e.target && e.target.tagName) || '';
-    if (/INPUT|TEXTAREA|SELECT/.test(tag) || (e.target && e.target.isContentEditable)) return;
+    if (typing) return;
     if (e.key === 'ArrowDown' || e.key === 'PageDown') {
       e.preventDefault();
       go(current + 1);
