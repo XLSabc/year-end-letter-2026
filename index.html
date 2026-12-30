@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>2026 · 岁末来信｜这一年，大家都去哪儿了？</title>
-<meta name="description" content="从 2026 年的世界新闻，到一间教室的倒计时，再到本溪与上海的两张车票。">
+<title>2026 · 岁末来信｜这一年，从出发到相遇</title>
+<meta name="description" content="从 2026 年的世界新闻，到高考百日倒计时，再到本溪与上海的两张车票。">
 <meta name="theme-color" content="#050b1a">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23061126'/%3E%3Cpath d='M32 9l5.6 16.4L54 32l-16.4 6.6L32 55l-5.6-16.4L10 32l16.4-6.6z' fill='%23ffd29c'/%3E%3C/svg%3E">
 <script>document.documentElement.classList.add('js');</script>
@@ -121,7 +121,7 @@ section{
 .swipe-hint{display:none;margin-top:12px;text-align:center;color:var(--dim);font-family:var(--sans);font-size:10.5px;letter-spacing:.22em}
 .reveal{position:relative}
 .js .reveal{opacity:0;translate:0 26px}
-.js .on .reveal{animation:reveal .9s var(--ease) both;animation-delay:var(--d,0s)}
+.js .seen .reveal{animation:reveal .9s var(--ease) both;animation-delay:var(--d,0s)}
 @keyframes reveal{from{opacity:0;translate:0 26px}to{opacity:1;translate:0 0}}
 
 /* ---------- 封面 ---------- */
@@ -316,7 +316,7 @@ section{
 @keyframes dash{to{stroke-dashoffset:-180}}
 .beam{fill:none;stroke:#ffe2b8;stroke-width:1.7;stroke-linecap:round;vector-effect:non-scaling-stroke;opacity:0;filter:drop-shadow(0 0 4px rgba(255,200,130,.65));transition:stroke-dashoffset .85s var(--ease),opacity .18s linear}
 .beam.active{stroke:#fff4dd;stroke-width:2.4}
-.map.burst .city-node:not(.origin) .dot{animation:nodeIgnite .95s calc(var(--i,0)*70ms + .22s) both}
+.map.burst .city-node:not(.origin) .dot{animation:nodeIgnite .95s calc(var(--i,0)*10ms + .22s) both}
 .map.burst .city-node.origin .dot{animation:originBurst .95s var(--ease) both}
 @keyframes nodeIgnite{0%{transform:scale(1);background:rgba(5,12,26,.8);box-shadow:0 0 0 0 rgba(255,210,156,0)}40%{transform:scale(1.7);background:var(--gold);box-shadow:0 0 20px 5px rgba(255,200,130,.62)}100%{transform:scale(1);background:rgba(5,12,26,.8);box-shadow:0 0 0 0 rgba(255,210,156,0)}}
 @keyframes originBurst{0%{box-shadow:0 0 0 0 rgba(255,210,156,.5),0 0 24px rgba(255,190,120,.8);transform:scale(1)}45%{box-shadow:0 0 0 18px rgba(255,210,156,0),0 0 40px rgba(255,200,130,1);transform:scale(1.45)}100%{box-shadow:0 0 0 5px rgba(255,210,156,.13),0 0 24px rgba(255,190,120,.8);transform:scale(1)}}
@@ -410,7 +410,7 @@ section{
 .hub-node:hover .dot,.hub-node:focus-visible .dot{transform:scale(1.25)}
 .hub-label{position:absolute;left:30px;top:50%;transform:translateY(-50%);text-align:left;white-space:nowrap;color:var(--gold);font-family:var(--sans);font-size:12px;letter-spacing:.08em;text-shadow:0 1px 6px rgba(0,0,0,.9);pointer-events:none}
 .hub-label small{display:block;margin-top:1px;color:var(--dim);font-size:8.5px;letter-spacing:.12em}
-.uni-map.burst .home-node .dot{animation:nodeIgnite .95s calc(var(--i,0)*70ms + .22s) both}
+.uni-map.burst .home-node .dot{animation:nodeIgnite .95s calc(var(--i,0)*10ms + .22s) both}
 .uni-map.burst .hub-node .dot{animation:hubPulse .95s calc(9*70ms + .22s) both}
 @keyframes hubPulse{0%{transform:scale(1);box-shadow:0 0 0 6px rgba(255,210,156,.14),0 0 30px rgba(255,190,120,.9)}45%{transform:scale(1.7);box-shadow:0 0 0 20px rgba(255,210,156,0),0 0 48px rgba(255,200,130,1)}100%{transform:scale(1);box-shadow:0 0 0 6px rgba(255,210,156,.14),0 0 30px rgba(255,190,120,.9)}}
 
@@ -905,6 +905,158 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
   .city-node.origin::before{display:none}
   .route{animation:none}
 }
+
+/* 岁末特刊 */
+:root{--dim:#aea9a4;--gold:#f5cf9d;--muted:#cec8bf}
+html{scroll-snap-type:none}
+.cover{isolation:isolate;overflow:hidden;padding:85px var(--pad) max(150px,19svh);background:radial-gradient(ellipse 85% 51% at 50% 92%,#e5936c 0%,#966372 24%,#394c72 50%,#15284288 77%,transparent 100%)}
+.panorama{position:absolute;inset:auto 0 0;width:100%;height:43%;z-index:-1;pointer-events:none}
+.cover-inner{gap:0}
+.cover .kicker{letter-spacing:.32em;color:#f6d7ac;font-size:11px}
+.cover .kicker:before{display:none}
+.hero-year{font-size:min(23vw,30svh,295px);line-height:1.04;margin:.015em .07em .03em 0;letter-spacing:-.06em;background-image:linear-gradient(155deg,#fffdf3 15%,#ffdda9 58%,#e89f7b);filter:drop-shadow(0 5px 38px #ffbc7629)}
+.cover h2{font-size:clamp(24px,3vw,44px);margin:0;letter-spacing:.1em;text-shadow:0 2px 14px #101422}
+.cover .lead{margin-top:15px;font:14px/1.85 var(--sans);letter-spacing:.13em;color:#e4deda}
+.countdown-wrap{gap:9px;margin-top:clamp(20px,3.4svh,36px)}
+.countdown-label,.cd-unit small{color:#f1e3d3}
+.countdown{box-shadow:none;background:transparent;border:none;backdrop-filter:none;padding:0;gap:6px}
+.cd-unit b{font-size:clamp(25px,3vw,34px);color:#fff2da}
+.cd-unit{min-width:48px}
+.cd-sep{font-size:21px;color:#e8c298}
+.cover-actions{display:flex;align-items:center;gap:26px;margin-top:clamp(24px,4svh,44px)}
+.start-letter,.open-index{font:13px var(--sans);letter-spacing:.14em;cursor:pointer;text-decoration:none}
+.start-letter{padding:14px 24px;border-radius:40px;background:#ffdfb4;color:#281b16;box-shadow:0 8px 30px #070d232e;transition:background .25s}
+.start-letter:hover{background:#fff2dc}
+.start-letter span{margin-left:12px}
+.open-index{padding:12px 0;border:none;background:none;color:white;text-shadow:0 1px 6px #10223a}
+.page-count{cursor:pointer;border:0;background:none;padding:10px 0;font:11px var(--sans);letter-spacing:.11em;color:#ede2cf}
+.page-count:before{content:"☰  ";color:var(--gold)}
+.rail button:before{width:9px;height:1px;border-radius:0;left:auto;right:0;transform:none}
+.rail button.active:before{height:2px;width:22px}
+#contents{width:min(640px,94vw);padding:clamp(18px,4vw,38px);background:linear-gradient(145deg,#16253d,#070f20);color:var(--ink);border:1px solid var(--line);border-radius:14px;max-height:86svh;overscroll-behavior:contain}
+#contents::backdrop{background:#030916b8;backdrop-filter:blur(10px)}
+html:has(#contents[open]){overflow:hidden}
+#contents h2{margin:0 0 22px;font-size:26px;letter-spacing:.12em}
+#contents button{cursor:pointer;border:0;background:none}
+#contents .dismiss{float:right;font-size:24px;width:36px}
+#contents nav{display:grid;grid-template-columns:1fr 1fr;gap:0 5%}
+#contents nav button{text-align:left;border-top:1px solid #ffffff1c;padding:16px 0;font:14px var(--sans)}
+#contents b{margin-right:12px;color:var(--gold);font:italic 16px Georgia}
+#contents nav button:is(:hover,[aria-current]){color:var(--gold);background:#ffffff08}
+.sec-head h2{letter-spacing:.035em;margin:.36em 0 .25em}
+.frame,.month-card{border-color:#ffffff20;background:linear-gradient(140deg,#27354a61,#07102373);border-radius:10px}
+.frame:before,.frame:after{display:none}
+.month-card{padding:20px}
+.month-head b{font-size:36px}
+.month-head span,.month-world span,.month-ours span{font-size:11px}
+.month-world,.month-ours{font-size:14px}
+.month-card:last-child{background:linear-gradient(145deg,#9c67443d,#16203366);border-color:var(--line)}
+.big-copy{max-width:43em;text-align:left}
+@media(max-width:960px){.months-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){
+ .cover{padding:78px 14px max(135px,20svh)}
+ .hero-year{font-size:min(37vw,23svh);margin:.08em .08em .12em 0}
+ .cover h2{font-size:6.2vw;letter-spacing:.04em}
+ .cover .lead{font-size:12px;letter-spacing:.04em}
+ .cover .kicker{font-size:10px;letter-spacing:.19em}
+ .panorama{height:30%}
+ .months-grid{grid-template-columns:1fr}
+ .month-card{display:grid;grid-template-columns:48px 1fr;gap:10px}
+ .month-head{grid-row:span 2;flex-direction:column;justify-content:start}
+ .month-ours,.month-world{margin:0}
+ .page-count{font-size:10px;letter-spacing:0}
+ .cover-actions{gap:19px}
+ #contents nav button{font-size:12px}
+ #contents b{margin-right:6px;font-size:13px}
+}
+@media(max-height:650px){.cover{padding-top:70px;padding-bottom:120px}.hero-year{font-size:min(32vw,20svh)}.cover .lead{margin-top:8px}.panorama{height:30%}}
+@media(prefers-reduced-motion:no-preference){
+ .route-light{stroke-dasharray:3 97;animation:travel 10s linear infinite}
+ @keyframes travel{from{stroke-dashoffset:3}to{stroke-dashoffset:-100}}
+}
+
+#contents nav button{min-height:44px}
+@media(max-width:530px){.site-header{grid-template-columns:1fr auto auto}.header-year{display:none}}
+.route-picker{padding:12px 16px 16px;background:#09172b99;border-top:1px solid var(--line-soft)}
+.route-state,.route-actions{display:flex;align-items:center;gap:8px;justify-content:space-between}
+.route-state{margin-bottom:10px;font:14px var(--sans);color:var(--gold)}
+.route-state strong{font-weight:400}
+.route-state small{color:var(--muted);font-size:11px}
+.route-actions>*{background:#101f34;color:var(--ink);border:1px solid var(--line);border-radius:7px;height:42px;min-width:42px;font:14px var(--sans);cursor:pointer}
+.route-actions select{flex:1;min-width:0;padding:0 6px}
+.route-actions button:hover,.route-actions select:hover{background:#28364b;border-color:var(--gold)}
+.map-card .map-hint,.uni-map-card .uni-map-hint{font:12px/1.7 var(--sans);letter-spacing:.04em;padding:12px 16px;color:var(--muted)}
+.home-node{pointer-events:auto;cursor:pointer;border:0;background:none;padding:0}
+.home-node.visited .dot,.city-node.visited .dot{background:#99cddc;border-color:#b6eaff}
+.home-node.active,.city-node.active,.home-node:focus-visible,.city-node:focus-visible{z-index:5}
+.home-node:is(:hover,:focus-visible,.active) .dot,.city-node.active .dot{background:#ffda9b;width:11px;height:11px;box-shadow:0 0 0 6px #ffc87833,0 0 18px #ffbf75}
+.single .route:not(.active){stroke-opacity:.07}
+.single .route.active{stroke:#ffe1a9;stroke-dasharray:none;stroke-opacity:1;stroke-width:2}
+.travel-dot{position:absolute;width:7px;height:7px;transform:translate(-50%,-50%);border-radius:50%;background:white;box-shadow:0 0 6px 3px #ffa854,0 0 18px 5px #ffb55880;z-index:6;pointer-events:none}
+.home-label,.city-node:not(.origin) .city-label{visibility:hidden}
+.home-node:is(.active,:focus-visible,:hover) .home-label,.city-node:is(.active,:focus-visible,:hover) .city-label{visibility:visible;display:block;background:#081426ea;border-radius:4px;padding:4px 7px;color:#ffdfac;font-size:12px}
+.home-node:hover,.city-node:hover{z-index:6}
+.hub-node{width:24px;height:24px}
+.hub-label{pointer-events:none}
+.map-card .map-legend{display:none}
+.blessing{margin:24px auto;line-height:2.1;font-size:clamp(15px,1.5vw,19px);color:var(--ink)}
+.blessing p+p{margin-top:6px}
+.year-seal{color:inherit;font:inherit;padding:0;background:none;cursor:pointer;border:0;border-bottom:1px dotted var(--line)}
+@media(max-width:540px){.route-picker{padding:10px}.route-actions{gap:5px}.route-state{font-size:13px}.route-actions>*{font-size:13px}.city-node,.home-node{width:18px;height:18px}.city-node.origin{width:26px;height:26px}.blessing{font-size:14px}}
+
+.hero-year{padding:0 .12em 0 .06em;margin-right:0;letter-spacing:-.045em}
+.cover .countdown-label{background:radial-gradient(ellipse,#263754 15%,transparent 75%);text-shadow:0 0 6px #081224}
+@media(max-width:420px){.hero-year{font-size:min(36vw,22svh)}}
+.city-panel blockquote:before{display:none}
+.city-panel .panel-meta{display:grid;gap:6px}
+#city-meta{white-space:pre-line;font-size:16px;line-height:1.95}
+#city-quote{font:13px var(--sans);color:var(--gold)}
+.hub-label{left:22px}
+.city-node.origin .city-label{pointer-events:none}
+.hero-year{max-width:100%}
+@media(max-width:680px){.hero-year{font-size:min(33vw,22svh)}.cover h2{font-size:5.9vw}.hub-label{left:19px;font-size:10px}.hub-label small{display:none}}
+.site-footer{background:linear-gradient(transparent,rgba(3,8,18,.94) 40%,#030812)}
+.site-footer button{touch-action:manipulation}
+#after-encounter-title{touch-action:manipulation}
+@media(max-width:680px){
+ .uni-map-meta b{font-size:10px}
+ .city-node.origin .city-label{font-size:11px}
+ .home-node.active .home-label,.city-node.active .city-label{font-size:11px}
+}
+.route-search{display:grid;grid-template-columns:minmax(94px,30%) minmax(0,1fr);gap:8px;margin:12px 0 8px}
+.route-search>*{min-width:0;background:#081426;color:var(--ink);border:1px solid #ffdda533;border-radius:7px;font:14px var(--sans);height:42px;padding:0 9px;color-scheme:dark}
+.route-search input::placeholder{color:#aeb9cc}
+.route-search :focus-visible,.route-actions select:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.route-actions :disabled{opacity:.55;cursor:default}
+.route-matches,.route-suggestions{display:flex;gap:6px;flex-wrap:wrap;padding:4px 0 10px;max-height:126px;overflow:auto;overscroll-behavior:contain;font:13px/1.7 var(--sans);color:var(--muted)}
+.route-suggestions{margin-top:10px;border-top:1px solid var(--line-soft);padding-top:10px}
+.route-suggestions:before{content:"附近城市";line-height:36px}
+.route-matches button,.route-suggestions button{border:1px solid #fbd5ad33;background:#172941;border-radius:20px;padding:0 13px;min-height:36px;cursor:pointer;color:#e6e6e8;font:13px var(--sans)}
+.route-picker button:is(:hover,[aria-pressed=true]){color:#ffe2bb;border-color:#eec490;background:#62492955}
+.map .city-node:not(.origin,.active,:hover,:focus-visible) .dot,.uni-map .home-node:not(.active,:hover,:focus-visible) .dot{width:5.5px;height:5.5px}
+.route{stroke-opacity:.12;animation:none}
+.single .route:not(.active){stroke-opacity:.035}
+.single :is(.city-node,.home-node):not(.origin,.active,:focus-visible,:hover) .dot{opacity:.54}
+:is(.city-node,.home-node):focus-visible{outline:1px solid var(--gold)}
+.map,.uni-map{isolation:isolate}
+.map-card .map-hint,.uni-map-card .uni-map-hint{line-height:1.75}
+@media(max-width:680px){
+ .route-search{gap:5px}
+ .route-search>*{padding:0 6px;font-size:13px}
+ .route-search input{font-size:16px}
+ .route-search input::placeholder{font-size:12px}
+ .map .city-node:not(.origin,.active,:hover,:focus-visible) .dot,.uni-map .home-node:not(.active,:hover,:focus-visible) .dot{width:4px;height:4px}
+ .city-node.origin .city-label{left:17px}
+ .route-state{gap:3px}
+ .route-state small{font-size:10px}
+}
+#map,#uni-map{scroll-margin-top:65px}
+.switch-map{border:none;border-top:1px solid var(--line-soft);background:transparent;width:100%;padding:14px 0 3px;margin-top:10px;text-align:left;font:13px var(--sans);letter-spacing:.05em;cursor:pointer;color:var(--gold)}
+.route-picker .switch-map:hover{background:none;color:white}
+.map .city-node:not(.origin):not(.active),.uni-map .home-node:not(.active){z-index:1}
+.map .city-node.origin,.uni-map .hub-node{z-index:3}
+.map :is(.city-node:hover,.city-node:focus-visible,.city-node.active),.uni-map :is(.home-node:hover,.home-node:focus-visible,.home-node.active){z-index:6}
+@media(max-width:680px){.route-picker .route-state strong{font-size:12px}.route-search input{padding:0 5px}.route-matches,.route-suggestions{max-height:98px}}
 </style>
 </head>
 <body>
@@ -938,15 +1090,45 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
   <button type="button" data-target="finale" aria-label="2027"><span>2027</span></button>
 </nav>
 
+<dialog id="contents" aria-labelledby="contents-title">
+  <button class="dismiss" aria-label="关闭目录">×</button>
+  <h2 id="contents-title">放映目录</h2>
+  <nav aria-label="跳转章节"></nav>
+</dialog>
 <main>
 
 <!-- ================= 封面 ================= -->
 <section id="cover" class="cover" aria-labelledby="cover-title">
+  <svg class="panorama" viewBox="0 0 1440 400" preserveAspectRatio="none" aria-hidden="true">
+<defs>
+ <linearGradient id="river" x2="0" y2="1"><stop stop-color="#ac6e68"/><stop offset=".25" stop-color="#433e57"/><stop offset=".8" stop-color="#081122"/><stop offset="1" stop-color="#040a18"/></linearGradient>
+ <linearGradient id="ridge" x2="0" y2="1"><stop stop-color="#333950"/><stop offset="1" stop-color="#161f39"/></linearGradient>
+ <pattern id="lamps" width="10" height="15" patternUnits="userSpaceOnUse"><rect width="10" height="15" fill="#17233b"/><path d="M2 4h2m3 6h2" stroke="#edaf81" opacity=".65" stroke-width="2"/></pattern>
+</defs>
+<rect fill="url(#river)" y="284" width="1440" height="116"/>
+<path fill="#785c69" d="M0 130L138 178 230 143 300 192 357 178 460 232 497 225 550 252 630 259 740 285H0Z"/>
+<path fill="url(#ridge)" d="M0 77L53 114 73 109 108 146 163 169 211 161 252 191 277 196 345 229 398 223 485 260 586 278 685 291H0Z"/>
+<path fill="#101b32" d="M0 174L68 181 122 211 178 205 240 232 308 238 338 258 460 280 540 295H0Z"/>
+<path fill="#090f22" d="M0 233Q200 273 336 287L500 315 0 400Z"/>
+<g id="city-lights"></g>
+<g fill="url(#lamps)" stroke="#152038" stroke-width="2">
+<path d="M1162 289L1184 210V125H1192V210L1214 289H1203L1188 229 1174 289Z"/>
+<circle cx="1188" cy="211" r="22"/><circle cx="1188" cy="138" r="15"/>
+<path d="M1188 133V63" stroke-width="3"/>
+<path d="M1254 289L1266 111H1297L1307 289ZM1273 119H1291L1288 136H1276Z" fill-rule="evenodd"/>
+<path d="M1322 289Q1339 155 1330 67L1363 53Q1391 161 1373 289Z"/>
+<path d="M1221 289V201H1226V183H1230V166H1236V148H1240V166H1246V183H1250V201H1254V289Z"/>
+</g>
+<path d="M1188 63V60M1354 53h4M1270 111h21" stroke="#ffd398" stroke-width="3"/>
+<path d="M837 287L1440 280V400L1312 344 1080 307Z" fill="#081123"/>
+<g fill="none" stroke="#ffdfab"><path id="journey" d="M184 224 Q724 -150 1188 138" opacity=".45" stroke-dasharray="2 6" pathLength="1100"/><path class="route-light" d="M184 224 Q724 -150 1188 138" pathLength="100" stroke-width="2"/></g>
+<g fill="#ffdc9f"><circle cx="184" cy="224" r="4"/><circle cx="1188" cy="138" r="4"/></g>
+</svg>
   <div class="cover-inner">
-    <p class="kicker reveal">DEC 31 · 年度放映 · 片长 365 天 <button class="egg egg-star" type="button" data-egg="cover" aria-label="一颗藏在封面的星">✶</button></p>
+    <p class="kicker reveal">12.31　/　年度放映 <button class="egg egg-star" type="button" data-egg="cover" aria-label="一颗藏在封面的星">✶</button></p>
     <h1 class="hero-year reveal" style="--d:.08s">2026</h1>
-    <h2 id="cover-title" class="reveal" style="--d:.16s">这一年，大家都去哪儿了？</h2>
-    <p class="lead reveal" style="--d:.24s">把这一年的新闻、考试、远行和相遇，<br>剪成一部只有大家看得懂的片子。</p>
+    <h2 id="cover-title" class="reveal" style="--d:.16s">这一年，从出发到相遇</h2>
+    <p class="lead reveal" style="--d:.24s">从本溪出发，在同济相遇。</p>
     <div class="countdown-wrap reveal" style="--d:.32s">
       <p class="countdown-label" id="cd-label">距离 2027 年 1 月 1 日 · 北京时间</p>
       <div class="countdown" aria-hidden="true">
@@ -959,16 +1141,10 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
         <div class="cd-unit"><b id="cd-secs">00</b><small>秒</small></div>
       </div>
     </div>
-    <ol class="program reveal" style="--d:.4s" aria-label="节目单">
-      <li><b>01</b> 世界</li>
-      <li><b>02</b> 转身</li>
-      <li><b>03</b> 倒计时</li>
-      <li><b>04</b> 交卷</li>
-      <li><b>05</b> 从本溪</li>
-      <li><b>06</b> 到同济</li>
-      <li><b>07</b> 2027</li>
-    </ol>
-    <p class="scroll-hint reveal" style="--d:.48s">向下滚动，放映开始 <span aria-hidden="true">↓</span><small>页里藏着十二颗星</small></p>
+    <div class="cover-actions reveal" style="--d:.4s">
+      <a class="start-letter" href="#world-1">开始放映<span aria-hidden="true">↓</span></a>
+      <button type="button" class="open-index">章节目录</button>
+    </div>
   </div>
 </section>
 
@@ -978,7 +1154,7 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
     <header class="sec-head reveal">
       <p class="kicker">世界 · 上半年</p>
       <h2 id="world-1-title">从雪场到月球</h2>
-      <p class="lead">世界先眨了眨眼。六个月，三件大事。</p>
+      <p class="lead">二月看雪，四月看月亮。等到六月，世界杯的开场哨和高考的结束铃，只隔了两天。</p>
     </header>
 
     <div class="filmstrip" role="list">
@@ -1105,7 +1281,7 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
     <header class="sec-head reveal">
       <p class="kicker">世界 · 下半年</p>
       <h2 id="world-2-title">抬头看，别眨眼</h2>
-      <p class="lead">下半年，天空、球场和会场都很忙。</p>
+      <p class="lead">七月的决赛踢进加时，八月的白天突然暗了下来。再往后，镜头从名古屋转回中国。</p>
     </header>
 
     <div class="filmstrip four" role="list">
@@ -1287,13 +1463,13 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
   <div class="inner">
     <p class="kicker reveal">镜头转回教室</p>
     <h2 id="turn-title" class="reveal" style="--d:.08s">那我们呢<button class="q-egg" type="button" data-egg="turn" aria-label="问号背后">？</button></h2>
-    <p class="turn-lead reveal" style="--d:.16s"><strong>世界负责精彩，我们负责长大。</strong><br>新闻一条接一条地翻过去，倒计时牌上的数字，却在往回数。</p>
-    <p class="turn-meta reveal" style="--d:.22s">镜头：50mm · 光圈：f/1.8 · 焦点：一间教室</p>
+    <p class="turn-lead reveal" style="--d:.16s"><strong>同一个年份，另一条时间线。</strong><br>从二月的百日倒计时，到八月的大学新学期。</p>
+    <p class="turn-meta reveal" style="--d:.22s">本溪　／　上海</p>
     <div class="keywords reveal" style="--d:.24s" aria-label="世界与我们的关键词">
       <p><span>世界</span><b>雪</b><b>月</b><b>球</b><b>冠</b><b>影</b><b>火</b><b>翼</b></p>
       <p><span>我们</span><b>早读</b><b>错题</b><b>晚自习</b><b>准考证</b><b>合照</b><b>报到</b></p>
     </div>
-    <p class="turn-answer">答案在下一页：一间教室、一块倒计时牌、一群一起交卷的人。</p>
+    <p class="turn-answer">从 2026 届，到 2026 级。</p>
   </div>
 </section>
 
@@ -1309,46 +1485,25 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
         <div class="counter-track"><span id="prepare-track"></span></div>
         <div class="counter-caption"><span>春天</span><span>夏天</span></div>
         <p class="counter-note" style="margin-top:16px;color:var(--dim);font-family:var(--sans);font-size:9.5px;letter-spacing:.14em">辽宁 · 新高考 3+1+2</p>
-        <div class="dayline" aria-label="高三的一天">
-          <span><b>06:30</b>起床</span>
-          <span><b>07:20</b>早读</span>
-          <span><b>12:10</b>食堂</span>
-          <span><b>21:50</b>晚自习</span>
-          <span><b>23:10</b>台灯</span>
-        </div>
+        <div class="dayline" aria-label="备考进程">
+          <span><b>02</b>百日</span><span><b>03</b>开学</span><span><b>04</b>模考</span><span><b>05</b>成人礼</span><span><b>06</b>高考</span></div>
       </div>
 
       <div class="stage-copy reveal" style="--d:.12s">
         <div class="stage show" data-stage="0">
-          <p class="kicker">春天 · 百日</p>
-          <h2>倒计时牌翻到 100 天</h2>
-          <p>百日誓师那天，操场上的风还带着冬天的尾巴。回到教室，后墙的倒计时牌被重新擦亮，红色的数字从三位数开始往下走。</p>
-          <p>誓师那天，班主任只说了一句：“把会的都写对。”</p>
-          <div class="tags"><span class="tag">早读</span><span class="tag">誓师</span><span class="tag">开学</span></div>
+          <p class="kicker">二月 · 百日</p><h2>距高考一百天</h2><p>2 月 27 日，距 6 月 7 日还有整整一百天。高三的最后一个学期，跨过春天，延伸到初夏。</p><div class="tags"><span class="tag">百日</span><span class="tag">倒计时</span><span class="tag">开学</span></div>
         </div>
         <div class="stage" data-stage="1" aria-hidden="true">
-          <p class="kicker">春末 · 模拟考</p>
-          <h2>错题本比人还厚</h2>
-          <p>模考一场接一场。卷子发下来，大家先不急着看分数，而是把错题剪下来贴进本子。课间十分钟，前排转过身，后排搬着凳子凑过来，一道圆锥曲线，硬是讨论出了三种解法。</p>
-          <div class="tags"><span class="tag">错题本</span><span class="tag">课间十分钟</span><span class="tag">圆锥曲线</span></div>
+          <p class="kicker">春季 · 复习</p><h2>从单科到综合</h2><p>春季复习逐渐从章节转向整卷。学科之间有不同的解题方法，模拟考试还多了一项共同的要求——分配时间。</p><div class="tags"><span class="tag">模拟考试</span><span class="tag">综合训练</span><span class="tag">查漏补缺</span></div>
         </div>
         <div class="stage" data-stage="2" aria-hidden="true">
-          <p class="kicker">五月 · 晚自习</p>
-          <h2>走廊里的灯，亮到很晚</h2>
-          <p>食堂的夜宵窗口排起长队，走廊里有人拿着单词本走来走去。没人再问“来得及吗”，大家只问“这道题听懂了吗”。</p>
-          <div class="tags"><span class="tag">晚自习</span><span class="tag">单词本</span><span class="tag">夜宵</span></div>
+          <p class="kicker">五月 · 成人礼</p><h2>十八而志</h2><p>本溪市高级中学举行 2026 届高三成人礼。成年与毕业，两个人生节点，在这个学期相继到来。</p><div class="tags"><span class="tag">成人礼</span><span class="tag">青春</span><span class="tag">责任</span></div>
         </div>
         <div class="stage" data-stage="3" aria-hidden="true">
-          <p class="kicker">六月 · 最后一周</p>
-          <h2>教室开始变空</h2>
-          <p>书被一摞摞搬回宿舍或家里，黑板擦得发亮。有人在课桌上写下“加油”，又用橡皮擦掉一半。倒计时牌上，只剩下一个数字。</p>
-          <div class="tags"><span class="tag">搬书</span><span class="tag">看考场</span><span class="tag">毕业照</span></div>
+          <p class="kicker">六月 · 最后一周</p><h2>六月的第一周</h2><p>从百日到个位数，高中阶段最后一轮复习接近尾声。接下来的三天，同一届考生将按不同的选科组合完成考试。</p><div class="tags"><span class="tag">统考</span><span class="tag">首选科目</span><span class="tag">再选科目</span></div>
         </div>
         <div class="stage" data-stage="4" aria-hidden="true">
-          <p class="kicker">6 月 6 日 · 明天</p>
-          <h2>明天，高考</h2>
-          <p>看考场，检查文具，和身边的同学击个掌。平时最吵的那群人，那天安静得有点不像话。</p>
-          <div class="tags"><span class="tag">准考证</span><span class="tag">2B 铅笔</span><span class="tag">早睡</span></div>
+          <p class="kicker">6 月 6 日 · 考前</p><h2>明天，高考</h2><p>6 月 7 日上午，语文开考。到 6 月 9 日傍晚，辽宁省本年度高考的全部科目结束。</p><div class="tags"><span class="tag">六月</span><span class="tag">高考</span><span class="tag">毕业</span></div>
         </div>
       </div>
     </div>
@@ -1360,8 +1515,8 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
   <div class="wrap">
     <header class="sec-head reveal">
       <p class="kicker">六月 · 高考</p>
-      <h2 id="gaokao-title">交卷，暑假开始！</h2>
-      <p class="lead">6 月 7 日到 9 日，三天。最后一科交卷，走廊里先是安静了一秒，然后整栋楼都响了。</p>
+      <h2 id="gaokao-title">六月，交卷</h2>
+      <p class="lead">6 月 7 日至 9 日，辽宁高考历时三天。6 月 9 日 18 时 15 分，最后一场考试结束。</p>
     </header>
 
     <div class="exam-layout">
@@ -1380,7 +1535,7 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
               </div>
               <div class="ticket-photo" aria-hidden="true"><span>照片</span></div>
             </div>
-            <p class="ticket-note">请带好准考证、身份证、2B 铅笔和黑色签字笔。名字可以慢慢写，先写准考证号。</p>
+            <p class="ticket-note">2026 届毕业纪念 · 此页为示意票面</p>
             <div class="stamp" aria-hidden="true">已交卷</div>
           </div>
           <div class="ticket-stub">
@@ -1413,27 +1568,27 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
           </ol>
         </div>
 
-        <div class="chat reveal" style="--d:.24s" aria-label="考后的班群">
-          <div class="chat-head"><span>本溪高中 2026 届 · 班群</span><span>99+</span></div>
+        <div class="chat reveal" style="--d:.24s" aria-label="选科说明">
+          <div class="chat-head"><span>辽宁高考 · 科目构成</span><span>3 + 1 + 2</span></div>
           <div class="chat-body">
-            <div class="chat-placeholder">交卷后，这里会响三声。</div>
-            <div class="msg" style="--i:0"><span class="avatar" aria-hidden="true">同</span><div class="bubble">今晚吃啥？</div></div>
-            <div class="msg" style="--i:1"><span class="avatar" aria-hidden="true">体</span><div class="bubble">几点集合？</div></div>
-            <div class="msg" style="--i:2"><span class="avatar" aria-hidden="true">班</span><div class="bubble">等一下，先把刚才那张合照发群里！</div></div>
-            <div class="msg teacher" style="--i:3"><div class="bubble">班主任：考完就好，都回家吃饭。</div></div>
+            <div class="chat-placeholder">点击交卷，展开科目说明</div>
+            <div class="msg" style="--i:0"><span class="avatar">3</span><div class="bubble">统考科目 · 语文、数学、外语</div></div>
+            <div class="msg" style="--i:1"><span class="avatar">1</span><div class="bubble">物理、历史中选一门</div></div>
+            <div class="msg" style="--i:2"><span class="avatar">2</span><div class="bubble">化学、生物学、思想政治、地理中选两门</div></div>
+            <div class="msg teacher" style="--i:3"><div class="bubble">共六门，十二种选科组合</div></div>
           </div>
-          <p class="chat-note">交卷前，群里静悄悄；交卷后，消息一条接一条。</p>
+          <p class="chat-note">首选科目有两种选择，再选科目有六种组合。</p>
         </div>
       </div>
     </div>
 
-    <div class="after-exam reveal" style="--d:.3s" aria-label="考后 72 小时">
-      <p class="after-exam-title">考后 72 小时</p>
+    <div class="after-exam reveal" style="--d:.3s" aria-label="从考试到入学">
+      <p class="after-exam-title">从考试到入学</p>
       <div class="after-exam-grid">
-        <span><b>0 小时</b>交卷，合照，校门口堵成一团。</span>
-        <span><b>12 小时</b>回家，谁都没提分数。</span>
-        <span><b>24 小时</b>睡到中午，醒来以为还要上早读。</span>
-        <span><b>72 小时</b>开始学车、追剧、收拾书桌。</span>
+        <span><b>06.09</b>辽宁高考全部科目结束</span>
+        <span><b>06.19</b>志愿网报系统开放预报</span>
+        <span><b>07 — 08</b>高校分批录取</span>
+        <span><b>08.29</b>同济中德工程学院新生报到</span>
       </div>
     </div>
   </div>
@@ -1460,16 +1615,16 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
       </div>
     </div>
 
-    <p class="big-copy reveal" style="--d:.08s">高考像一次分发。本溪市高级中学的同一间教室里，大家共用一块黑板、同一张课表；九月一到，同一张座位表被快递到了全国各地。有人在哈尔滨把羽绒服又穿了一年，有人在武汉嫌樱花季太短，有人在西安的城墙根下练听力，有人在成都的食堂里找东北菜的平替。班级群从“明天交作业”变成“那边下雨了吗”，共享位置的小红点，从辽宁一路亮到广东。以前一到周末就愁去哪儿玩，现在随手点开一张照片，连当地向导都有了。</p>
+    <p class="big-copy reveal" style="--d:.08s">2026 年夏天，本溪市高级中学迎来又一届毕业生。从辽宁到更远的省份，从东北平原到东南沿海，不同的高校与专业，延展出一届同学各自的方向。</p>
 
     <div class="map-layout">
       <div class="map-card reveal" style="--d:.16s">
         <div class="map" id="map">
           <svg class="routes" id="routes" viewBox="0 0 1000 700" preserveAspectRatio="none" aria-hidden="true"></svg>
         </div>
-        <p class="map-hint">点一下本溪，放一束线到全国；再点城市，看看这一站。</p>
+        <p class="map-hint">点选城市查看高校，点本溪重播全图。城市与高校仅为示例，不代表实际录取去向。</p>
         <div class="map-legend"><span><i class="lg-origin"></i>本溪市高级中学</span><span><i class="lg-city"></i>各地高校</span></div>
-        <p class="map-fallback">哈尔滨 · 北京 · 沈阳 · 天津 · 青岛 · 大连 · 济南 · 太原 · 西安 · 兰州 · 乌鲁木齐 · 成都 · 重庆 · 贵阳 · 昆明 · 武汉 · 合肥 · 南京 · 上海 · 南昌 · 长沙 · 厦门 · 广州</p>
+        <p class="map-fallback">100 座城市 · 34 个省级地区 · 233 条高校及校区示例</p>
       </div>
 
       <aside class="city-panel reveal" style="--d:.24s" aria-live="polite">
@@ -1477,25 +1632,12 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
           <p class="panel-kicker" id="city-kicker">原点 / 本溪</p>
           <h3 id="city-name">本溪市高级中学</h3>
           <p class="panel-meta"><span id="city-meta-label">年级</span><b id="city-meta">2026 届</b></p>
-          <blockquote id="city-quote">班主任：都到齐了吗？
-到齐了。</blockquote>
+          <blockquote id="city-quote">辽宁 · 本溪　／　2026 届毕业生</blockquote>
         </div>
       </aside>
     </div>
 
-    <div class="group-ticker reveal" style="--d:.34s" aria-label="班级群里的天气接龙">
-      <div class="group-head"><span>本溪高中 2026 届 · 班级群</span><span>位置共享</span></div>
-      <div class="group-msgs">
-        <span><b>哈尔滨</b>下雪了，羽绒服还在身上。</span>
-        <span><b>上海</b>还在下雨，出门记得带伞。</span>
-        <span><b>广州</b>28℃，短袖还没收。</span>
-        <span><b>本溪</b>都回来没？老地方见。</span>
-      </div>
-    </div>
-
-    <blockquote class="grad-note reveal" style="--d:.4s"><span>毕业照</span>最后一排的男生站得最高，前排的人蹲得最低；后来才发现，那是全班唯一一张所有人都在的照片。</blockquote>
-
-    <p class="pullquote reveal" style="--d:.3s">以前共用一块黑板，现在共用一张群相册。</p>
+    <p class="pullquote reveal">同一届毕业生，不同的大学坐标。</p>
   </div>
 </section>
 
@@ -1504,18 +1646,18 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
   <div class="wrap">
     <header class="sec-head reveal">
       <p class="kicker">大学同学 · 从全国各地到同济大学中德工程学院</p>
-      <h2 id="university-title">一句 Hallo，就熟了</h2>
+      <h2 id="university-title">同济，<button class="year-seal" data-egg="hallo">Hallo</button></h2>
     </header>
 
     <div class="uni-layout">
       <div class="uni-copy reveal" style="--d:.08s">
-        <p class="big-copy">八月末的上海还留着暑气，来自全国各地的行李箱在四平路校区滚出同一种声音。宿舍里，东北话、四川话、广东话、河南话撞了个满怀；第一堂德语课上，大家又一起把“Guten Tag”念成各自的腔调。后来，一声“Wang Dali”从走廊那头飘过来，就知道是自己人。一起背德语名词的性，一起在工程实践课上磨零件，一起在食堂门口说“走啊”——从五湖四海来，在同济大学中德工程学院，把“zusammen”过成了日常。</p>
+        <p class="big-copy">同年夏末，另一张地图从全国各地连向上海。8 月 29 日，同济大学中德工程学院迎来 262 名本科新生。自此，2026 也有了第二重含义——从高中毕业的年份，成为大学入学的年级。后来，走廊那头一声“Wang Dali”，就知道是自己人。</p>
         <p class="pullquote">同舟共济，zusammen.</p>
         <p class="uni-timeline-title">2026 秋 · 大一上</p>
         <ol class="uni-timeline" aria-label="大一上学期时间线">
-          <li><span class="tl-month">08</span><b>报到</b><small>8月29日，行李箱滚过四平路校区</small></li>
-          <li><span class="tl-month">10</span><b>德语课</b><small>第一次把“Wang Dali”喊顺口</small></li>
-          <li><span class="tl-month">11</span><b>工程实践</b><small>磨零件，也磨报告</small></li>
+          <li><span class="tl-month">08</span><b>报到</b><small>8 月 29 日 · 四平路校区</small></li>
+          <li><span class="tl-month">10</span><b>德语课</b><small>基础语音与日常表达</small></li>
+          <li><span class="tl-month">11</span><b>工程实践</b><small>从工程图样到加工工艺</small></li>
           <li><span class="tl-month">12</span><b>跨年</b><small>把 2026 折成一封信</small></li>
         </ol>
         <span class="uni-tag">坐标 <b>上海 · 四平</b></span>
@@ -1529,23 +1671,23 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
             <span class="pass-plane" aria-hidden="true">→</span>
             <div><small>TO</small><b>上海 · 四平</b></div>
           </div>
-          <div class="uni-map-meta"><span>DATE <b>2026.09</b></span><span>GATE <b>Guten Tag</b></span><span>SEAT <b>2026</b></span></div>
+          <div class="uni-map-meta"><span>DATE <b>2026.08.29</b></span><span>GATE <b>Guten Tag</b></span><span>SEAT <b>2026</b></span></div>
           <div class="uni-map" id="uni-map" role="group" aria-label="从全国各地到同济大学中德工程学院的连线图">
             <svg class="routes" id="uni-routes" viewBox="0 0 1000 700" preserveAspectRatio="none" aria-hidden="true"></svg>
           </div>
-          <p class="uni-map-hint">点一下地图上的同济，把五湖四海连起来。</p>
+          <p class="uni-map-hint">点选出发地查看路线，点同济重播全图。连线仅作示意，不代表实际生源分布。</p>
           <div class="uni-map-foot"><span>同济大学中德工程学院</span><div class="barcode" aria-hidden="true"></div></div>
         </div>
 
         <p class="dialect-line reveal" style="--d:.2s"><span>东北话</span><span>四川话</span><span>广东话</span><span>河南话</span><span>上海话</span><b>→</b><strong>Guten Tag</strong></p>
 
         <div class="uni-life reveal" style="--d:.24s">
-          <div class="uni-life-head"><span>四平路日常</span><span>2026 秋</span></div>
+          <div class="uni-life-head"><span>大一课程选读</span><span>2026 秋</span></div>
           <div class="uni-life-grid">
-            <span><b>吃在同济</b>糖醋排条 / 小笼包 / 麻辣烫</span>
-            <span><b>宿舍夜谈</b>“明早几点起？”“七点。”“那再聊十分钟。”</span>
-            <span><b>通勤</b>地铁 10 号线，同济大学站</span>
-            <span><b>图书馆</b>靠窗的位置要早起</span>
+            <span><b>高等数学</b>极限、导数与积分</span>
+            <span><b>大学物理</b>力学、振动与波、热学</span>
+            <span><b>高级语言程序设计</b>算法与程序实现</span>
+            <span><b>德语</b>听说、阅读与写作</span>
           </div>
         </div>
       </div>
@@ -1559,7 +1701,7 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
     <header class="sec-head reveal">
       <p class="kicker">Hallo 之后 · 2026 → 2027</p>
       <h2 id="after-encounter-title">Hallo 之后</h2>
-      <p class="lead">一句 Hallo 之后，认识才开始有新的记号。我们不是在同一个地方长大，只是刚好在同一个地方相遇。</p>
+      <p class="lead">从高中到大学，课程、校园与同学关系都在变化。两张地图上的连线，也把“同届”和“同级”连在了一起。</p>
     </header>
 
     <div class="countdown-wrap hallo-timer reveal" style="--d:.28s">
@@ -1578,47 +1720,42 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
     <div class="meet-grid">
       <article class="meet-card reveal" style="--d:.1s">
         <p class="meet-num">01</p>
-        <h3>同城</h3>
-        <p>本高的同学，散在这些城市。有人在同城，周末可以约饭；有人隔着一条江，也能在群里碰头。</p>
-        <div class="meet-chips" aria-label="本高同学的去向">
-          <span>哈尔滨</span><span>北京</span><span>沈阳</span><span>天津</span><span>大连</span><span>济南</span><span>太原</span><span>西安</span><span>兰州</span><span>乌鲁木齐</span><span>成都</span><span>重庆</span><span>贵阳</span><span>昆明</span><span>武汉</span><span>合肥</span><span>南京</span><span>上海</span><span>青岛</span><span>南昌</span><span>长沙</span><span>厦门</span><span>广州</span>
+        <h3>同届</h3>
+        <p>“届”以毕业年份为标记。2026 届，连接着同一年从本高毕业的同学。</p>
+        <div class="meet-chips" aria-label="去向图覆盖范围">
+          <span>100 座示例城市</span><span>34 个省级地区</span><span>233 条高校及校区示例</span>
         </div>
       </article>
 
       <article class="meet-card reveal" style="--d:.18s">
         <p class="meet-num">02</p>
-        <h3>同班</h3>
-        <p>同济大学中德工程学院 2026 级 262 名新生，从东北到华南，从西南到西北。宿舍门一开，四个人，四种口音先到了。</p>
-        <div class="meet-chips" aria-label="中德同学的来处">
-          <span>东北</span><span>华北</span><span>华东</span><span>华中</span><span>华南</span><span>西南</span><span>西北</span>
+        <h3>同级</h3>
+        <p>“级”以入学年份为标记。来自不同地区的 262 名新生，组成中德工程学院本科 2026 级。宿舍里住着四个人；大学室友来自各地。</p>
+        <div class="meet-chips" aria-label="地图可选地区">
+          <span>东北</span><span>华北</span><span>华东</span><span>华中</span><span>华南</span><span>西南</span><span>西北</span><span>港澳台</span>
         </div>
       </article>
 
       <article class="meet-card reveal" style="--d:.26s">
         <p class="meet-num">03</p>
-        <h3>同桌</h3>
-        <p>高中同桌去了复旦，大学室友来自各地。坐在旁边的人换了，借橡皮、问“这题怎么选”的习惯没换。</p>
-        <p class="meet-quote">“原来你也在这里。”</p>
+        <h3>同年</h3>
+        <p>从 6 月 9 日辽宁高考结束，到 8 月 29 日学院新生报到，相隔 81 天。</p>
+        <p class="meet-quote">2026 届　→　2026 级</p>
       </article>
     </div>
 
     <div class="after-timeline reveal" style="--d:.34s">
-      <p class="meet-timeline-title">这些第一次</p>
+      <p class="meet-timeline-title">第一学期</p>
       <ol class="meet-timeline">
-        <li><span class="tl-month">08.29</span><b>报到</b><small>四平路，行李箱滚出同一种声音。</small></li>
-        <li><span class="tl-month">10</span><b>第一顿饭</b><small>本高的老同学，在同济门口碰头。</small></li>
-        <li><span class="tl-month">11</span><b>工程实践</b><small>一起磨零件，也一起磨报告。</small></li>
+        <li><span class="tl-month">08.29</span><b>报到</b><small>2026 级本科新生入学。</small></li>
+        <li><span class="tl-month">10</span><b>语言学习</b><small>德语语音、词汇与基础语法。</small></li>
+        <li><span class="tl-month">11</span><b>工程实践</b><small>金属加工、数控技术与工程制图。</small></li>
         <li><span class="tl-month">12</span><b>跨年</b><small>把 2026 折成一封信。</small></li>
-        <li><span class="tl-month">01</span><b>寒假</b><small>2027.01，上海→本溪，老地方见。</small></li>
+        <li><span class="tl-month">01</span><b>寒假</b><small>第一学期收尾，寒假将至。</small></li>
       </ol>
     </div>
 
-    <div class="after-notes reveal" style="--d:.42s">
-      <p>第一次抢课，第一次排队，第一次在四平路迷路，第一次发现“同乡”和“同学”可以是同一批人。</p>
-      <p>262 个名字，慢慢变成 262 个故事。相遇之后，才开始认识。</p>
-    </div>
-
-    <p class="pullquote reveal">从同一个教室出发，在另一间教室里重新坐到了一起。</p>
+    <p class="pullquote reveal">同一个年份，既是毕业，也是入学。</p>
   </div>
 </section>
 
@@ -1628,7 +1765,7 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
     <header class="sec-head reveal">
       <p class="kicker">寒假 · 2027 的第一站</p>
       <h2 id="winter-title">回本溪</h2>
-      <p class="lead">期末交卷，高铁一路向北，或者飞回沈阳再转一段。行李箱里装着上海的风，也装着本溪的雪。</p>
+      <p class="lead">2027 年的第一个寒假，返乡路线从各地高校延伸至家乡。以上海至本溪为例，可选择铁路，或经沈阳换乘。</p>
     </header>
 
     <div class="winter-layout">
@@ -1664,7 +1801,7 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
             <div><small>SEAT</small><b>经济舱</b></div>
             <div><small>GATE</small><b>登机口</b></div>
           </div>
-          <p class="winter-ticket-note">落地沈阳桃仙 · 再转高铁 40 分钟回本溪</p>
+          <p class="winter-ticket-note">抵达沈阳桃仙 · 经沈阳换乘前往本溪</p>
           <div class="barcode" aria-hidden="true"></div>
         </div>
       </div>
@@ -1676,27 +1813,13 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
           <p class="article-sub">同济大学中德工程学院</p>
         </div>
 
-        <ul class="winter-list reveal" style="--d:.24s" aria-label="寒假清单">
-          <li>回本溪高中门口看一眼</li>
-          <li>老地方见，先到先占座</li>
-          <li>睡到自然醒，醒来不用背单词</li>
-          <li>把德语讲给家里人听，他们只会说“好”</li>
-          <li>和高中同学吃一顿饭，把 2026 聊完</li>
-          <li>给 2027 写一封信，寄给下个学期</li>
-        </ul>
-
-        <div class="winter-chat reveal" style="--d:.32s" aria-label="回本溪的群聊">
-          <div class="winter-chat-head"><span>本溪高中 2026 届 · 班级群</span><span>位置共享</span></div>
-          <div class="winter-chat-body">
-            <p><b>到哪了？</b></p>
-            <p><b>快到沈阳了。</b></p>
-            <p><b>老地方占位了。</b></p>
-          </div>
+        <div class="after-notes reveal">
+          <p>两张地图在寒假调转方向。秋天的出发地，成为冬天的目的地。</p>
+          <p>上海与本溪之间的线路为示意，具体班次以实际运营信息为准。</p>
         </div>
       </div>
     </div>
-
-    <p class="pullquote reveal">冬天适合回家，也适合把这一年的故事，讲给没去过上海的人听。</p>
+    <p class="pullquote reveal">新年第一程，归途。</p>
   </div>
 </section>
 
@@ -1706,7 +1829,7 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
     <header class="sec-head reveal">
       <p class="kicker">公众号 · 检索 2026</p>
       <h2 id="accounts-title">公众号里的我们</h2>
-      <p class="lead">在本溪市高级中学和同济大学中德工程学院的公众号里检索 2026 年，找到四篇和 2026 届 / 2026 级直接相关的文章。只摘文字，不搬人物照片。</p>
+      <p class="lead">春季开学、成人礼、大学迎新与开学典礼。两所学校的四篇推文，记录了从毕业年级到入学年级的转换。</p>
     </header>
 
     <div class="accounts-grid">
@@ -1755,13 +1878,13 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
             <p class="article-meta"><time datetime="2026-08">2026.08</time><span>开学典礼</span></p>
             <h4 class="article-title">寻找学院2026年开学典礼学生代表发言人</h4>
             <p class="article-sub">中德工程学院、职业技术教育学院</p>
-            <p class="article-quote">“你拖着行李箱驻足，抬眼与「同济大学」四字相逢的瞬息；头顶簌簌如私语，身后是来路迢迢，身前是星辰征途。”</p>
+            <p class="article-quote">面向新生征集开学典礼学生代表发言人。</p>
           </article>
         </div>
       </article>
     </div>
 
-    <p class="accounts-note reveal" style="--d:.26s">检索词：本溪市高级中学 2026届高三；同济大学中德工程学院 2026级 迎新 / 开学典礼。标题与引文来自公众号原文；只摘文字，不搬人物照片。</p>
+    <p class="accounts-note reveal" style="--d:.26s">检索词：本溪市高级中学 2026届高三；同济大学中德工程学院 2026级 迎新 / 开学典礼。标题与节选据学校、学院公众号整理。</p>
   </div>
 </section>
 
@@ -1771,69 +1894,69 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
     <header class="sec-head reveal">
       <p class="kicker">2026 · 月历</p>
       <h2 id="months-title">十二个月</h2>
-      <p class="lead">世界走世界的，我们走我们的；有些月份在同一个镜头里，有些月份各走各的，但都在往前。</p>
+      <p class="lead">同一年里，世界大事与升学进程并行。按月份对照，从一月读到十二月。</p>
     </header>
 
     <div class="months-grid">
       <article class="month-card reveal" style="--d:0.050s">
         <div class="month-head"><b>01</b><span>2026</span></div>
-        <p class="month-world"><span>世界</span>跨年的余温，冬奥倒计时。</p>
-        <p class="month-ours"><span>我们</span>高三上学期最后一个月，期末，寒假。</p>
+        <p class="month-world"><span>世界</span>1 月 31 日，莱巴金娜逆转萨巴伦卡，首夺澳网女单冠军。</p>
+        <p class="month-ours"><span>校园</span>高三上学期进入期末阶段。</p>
       </article>
       <article class="month-card reveal" style="--d:0.075s">
         <div class="month-head"><b>02</b><span>2026</span></div>
         <p class="month-world"><span>世界</span>米兰-科尔蒂纳冬奥会开幕。</p>
-        <p class="month-ours"><span>我们</span>寒假里看冬奥，首金入账。</p>
+        <p class="month-ours"><span>校园</span>2 月 27 日，距高考 100 天。</p>
       </article>
       <article class="month-card reveal" style="--d:0.100s">
         <div class="month-head"><b>03</b><span>2026</span></div>
-        <p class="month-world"><span>世界</span>没有大赛，春天先到了。</p>
-        <p class="month-ours"><span>我们</span>本溪高中 2026 年春季开学典礼。</p>
+        <p class="month-world"><span>世界</span>3 月 6 日，冬残奥会在维罗纳开幕。这项赛事迎来五十周年。</p>
+        <p class="month-ours"><span>校园</span>本溪市高级中学举行春季开学典礼。</p>
       </article>
       <article class="month-card reveal" style="--d:0.125s">
         <div class="month-head"><b>04</b><span>2026</span></div>
-        <p class="month-world"><span>世界</span>阿耳忒弥斯 2 号绕过月球。</p>
-        <p class="month-ours"><span>我们</span>高三下学期，倒计时牌上的数字越来越小。</p>
+        <p class="month-world"><span>世界</span>阿耳忒弥斯 2 号完成载人绕月飞行。4 月 24 日，中国航天日迎来设立十周年。</p>
+        <p class="month-ours"><span>校园</span>模拟考试与高考综合复习。</p>
       </article>
       <article class="month-card reveal" style="--d:0.150s">
         <div class="month-head"><b>05</b><span>2026</span></div>
-        <p class="month-world"><span>世界</span>没有大赛，风在往夏天吹。</p>
-        <p class="month-ours"><span>我们</span>2026 届高三成人礼，十八而志。</p>
+        <p class="month-world"><span>世界</span>5 月 24 日至 31 日，全国科技活动周举行。30 日，欧冠决赛在布达佩斯举行。</p>
+        <p class="month-ours"><span>校园</span>本溪市高级中学举行 2026 届高三成人礼。</p>
       </article>
       <article class="month-card reveal" style="--d:0.175s">
         <div class="month-head"><b>06</b><span>2026</span></div>
         <p class="month-world"><span>世界</span>美加墨世界杯开幕。</p>
-        <p class="month-ours"><span>我们</span>6 月 7 日—9 日高考；6 月 9 日 18:15 交卷。</p>
+        <p class="month-ours"><span>校园</span>6 月 7 日至 9 日，辽宁高考。19 日，志愿网报系统开放预报。</p>
       </article>
       <article class="month-card reveal" style="--d:0.200s">
         <div class="month-head"><b>07</b><span>2026</span></div>
-        <p class="month-world"><span>世界</span>西班牙第二次捧起世界杯。</p>
-        <p class="month-ours"><span>我们</span>暑假开始：学车、追剧、收拾书桌。</p>
+        <p class="month-world"><span>世界</span>决赛第 106 分钟，费兰·托雷斯破门。西班牙 1 比 0 战胜阿根廷，再捧世界杯。</p>
+        <p class="month-ours"><span>校园</span>高校招生进入分批录取阶段。</p>
       </article>
       <article class="month-card reveal" style="--d:0.225s">
         <div class="month-head"><b>08</b><span>2026</span></div>
         <p class="month-world"><span>世界</span>冰岛、格陵兰、西班牙日全食。</p>
-        <p class="month-ours"><span>我们</span>8 月 29 日，行李箱滚进四平路校区。</p>
+        <p class="month-ours"><span>校园</span>8 月 29 日，262 名本科新生在同济中德工程学院报到。</p>
       </article>
       <article class="month-card reveal" style="--d:0.250s">
         <div class="month-head"><b>09</b><span>2026</span></div>
         <p class="month-world"><span>世界</span>爱知·名古屋亚运会。</p>
-        <p class="month-ours"><span>我们</span>新学期开始上课；宿舍门一开，四个人，四种口音。</p>
+        <p class="month-ours"><span>校园</span>大学第一学期开始，基础课程陆续展开。</p>
       </article>
       <article class="month-card reveal" style="--d:0.275s">
         <div class="month-head"><b>10</b><span>2026</span></div>
         <p class="month-world"><span>世界</span>诺贝尔奖陆续揭晓。</p>
-        <p class="month-ours"><span>我们</span>第一次德语课，把“Wang Dali”喊顺口。</p>
+        <p class="month-ours"><span>校园</span>德语学习与数理基础课程并行。</p>
       </article>
       <article class="month-card reveal" style="--d:0.300s">
         <div class="month-head"><b>11</b><span>2026</span></div>
         <p class="month-world"><span>世界</span>乌镇互联网大会、第九届进博会。</p>
-        <p class="month-ours"><span>我们</span>工程实践：一起磨零件，也一起磨报告。</p>
+        <p class="month-ours"><span>校园</span>工程实践涵盖加工工艺、图样与测量。</p>
       </article>
       <article class="month-card reveal" style="--d:0.325s">
         <div class="month-head"><b>12</b><span>2026</span></div>
         <p class="month-world"><span>世界</span>第十六届中国航展在珠海举办。</p>
-        <p class="month-ours"><span>我们</span>跨年，把 2026 折成一封信；2027 倒计时。</p>
+        <p class="month-ours"><span>校园</span>第一学期进入期末复习阶段，寒假返乡安排陆续公布。</p>
       </article>
     </div>
   </div>
@@ -1844,15 +1967,15 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
   <div class="wrap">
     <header class="sec-head reveal">
       <p class="kicker">2026 · 世界与我们</p>
-      <h2 id="summary-title">世界很大，我们也不小</h2>
-      <p class="lead">世界把纪录往前推，我们把日子往前推；一个在远方，一个在身边，合起来才是 2026。</p>
+      <h2 id="summary-title">同一年，两条时间线</h2>
+      <p class="lead">从年初到岁末，一条时间线标记世界的变化，另一条记录一届学生的毕业与入学。</p>
     </header>
 
     <div class="summary-grid">
       <article class="summary-card reveal" style="--d:.1s">
         <p class="summary-num">01</p>
         <h3>世界</h3>
-        <p>世界把镜头放在远方：米兰的雪、月球的背面、美加墨的球场、冰岛的日全食、名古屋的亚运、珠海的航展；还有斯德哥尔摩的诺贝尔奖、乌镇的 AI、上海的进博会。十个瞬间，四十八支球队，两分十三秒的全食。</p>
+        <p>从米兰冬奥会到美加墨世界杯，赛场见证了新的冠军。从载人绕月到八月的日全食，月球先是远行的目的地，又成为地球上空一道移动的影子。到了岁末，珠海航展为这一年的飞行写下新的注脚。</p>
         <div class="summary-chips" aria-label="世界关键词">
           <span>雪</span><span>月</span><span>球</span><span>冠</span><span>影</span><span>火</span><span>翼</span><span>奖</span><span>网</span><span>进</span>
         </div>
@@ -1861,7 +1984,7 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
       <article class="summary-card reveal" style="--d:.18s">
         <p class="summary-num">02</p>
         <h3>我们</h3>
-        <p>我们把镜头放在近处：一百天的倒计时、6 月 7 日到 9 日的考场、6 月 9 日 18:15 的交卷、八月末的报到、四平路的第一句 Hallo。23 个城市，262 个名字，12 颗星。</p>
+        <p>春天，时间按离高考还有多少天来算。夏天，2026 届从本溪出发，走向各地高校。秋天，来自全国的 2026 级新生相聚同济。到了冬天，时间又有了新的算法——成为大学同学，已经过去多少天。</p>
         <div class="summary-chips" aria-label="我们这一年">
           <span>早读</span><span>错题</span><span>晚自习</span><span>准考证</span><span>合照</span><span>报到</span><span>分别</span><span>相遇</span><span>回家</span><span>2027</span>
         </div>
@@ -1870,10 +1993,10 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
 
     <div class="summary-eq reveal" style="--d:.26s" aria-label="2026 总结">
       <p>世界 + 我们</p>
-      <p class="summary-result">= <b>2026</b></p>
+      <p class="summary-result">= <b><button class="year-seal" data-egg="seal">2026</button></b></p>
     </div>
 
-    <p class="pullquote reveal">世界负责精彩，我们负责长大；2026 翻篇，2027 继续。</p>
+    <p class="pullquote reveal">从倒数一百天，到相识 <span id="review-days"></span> 天。</p>
   </div>
 </section>
 
@@ -1882,11 +2005,13 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
   <div class="finale-inner">
     <p class="kicker reveal">2026 → 2027 · 全片终</p>
     <div class="year reveal" style="--d:.08s" aria-label="2026 到 2027">202<span class="bump"><span class="six">6</span><span class="seven">7</span></span></div>
-    <p class="finale-line reveal" style="--d:.16s">世界翻篇，日子继续。</p>
+    <p class="finale-line reveal" style="--d:.16s">致 2026 届，也致 2026 级。</p>
     <div class="wish">
       <h2 id="finale-title">新年快乐！</h2>
-      <p>愿 2027：想见的都见到，想吃的都吃到，想去的地方都有人同行。</p>
-      <p class="prost">Prost! 干杯！</p>
+      <div class="blessing"><p>愿从本溪出发的同学，在各自的远方，<br>有热爱的方向，也有重逢的好时光。</p>
+        <p>愿在同济相遇的同学，常怀好奇，<br>在新知中看见更大的世界。</p>
+        <p>祝大家新岁安康，学有所成，所行皆有收获。</p></div>
+      <p class="prost">Frohes neues Jahr!</p>
       <div class="finale-actions">
         <button class="action-btn" id="spark" type="button">再放一束烟花 ✧</button>
         <button class="action-btn" id="restart" type="button">从头再看一遍 ↺</button>
@@ -1896,7 +2021,7 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
       <form class="wish-form" id="wish-form" autocomplete="off">
         <label for="wish-input">给 2027 留一句话</label>
         <div class="wish-row">
-          <input id="wish-input" name="wish" type="text" maxlength="42" placeholder="想见的人就在身边" aria-describedby="wish-tip">
+          <input id="wish-input" name="wish" type="text" maxlength="42" placeholder="写下新年愿望" aria-describedby="wish-tip">
           <button type="submit">挂到天上 ✦</button>
         </div>
         <p class="wish-tip" id="wish-tip">愿望只保存在这台设备里。</p>
@@ -1906,12 +2031,12 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
 
     <div class="finale-eggs reveal" style="--d:.22s" id="finale-eggs" aria-live="polite">
       <p class="finale-eggs-title">彩蛋进度</p>
-      <p class="finale-eggs-line">未发现 <b id="finale-eggs-left">12</b> 颗</p>
-      <p class="finale-eggs-sub" id="finale-eggs-sub">已发现 0 / 12 · 打开寻星指南，看看它们藏在哪儿。</p>
+      <p class="finale-eggs-line">未发现 <b id="finale-eggs-left">16</b> 颗</p>
+      <p class="finale-eggs-sub" id="finale-eggs-sub">已发现 0 / 16 · 打开寻星指南，看看它们藏在哪儿。</p>
       <button class="finale-eggs-btn" id="finale-eggs-open" type="button">翻开寻星指南</button>
     </div>
-    <p class="finale-note reveal" style="--d:.24s">这一年的镜头，到这里就放完了。下一年，继续。</p>
-    <p class="credits reveal" style="--d:.3s">主演：2026 届全体同学 · 特别出演：每一个看到这里的人</p>
+    <p class="finale-note reveal" style="--d:.24s">2027，愿山海有期，相逢有时。</p>
+    <p class="credits reveal" style="--d:.3s">本溪市高级中学 2026 届 · 同济大学中德工程学院 2026 级</p>
     <p class="next-episode reveal" style="--d:.34s">下一部：《2027》 · 明年见 <button class="egg egg-star" type="button" data-egg="next" aria-label="藏在续集里的星">✦</button></p>
   </div>
 </section>
@@ -1919,8 +2044,8 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
 </main>
 
 <footer class="site-footer">
-  <span class="page-count" id="count">01 / 14</span>
-  <button class="egg-counter" id="egg-open" type="button" aria-haspopup="dialog" aria-controls="egg-modal"><span aria-hidden="true">✶</span> <span id="egg-count">0</span> / 12</button>
+  <button class="page-count" id="count" aria-label="打开章节目录">01 / 14</button>
+  <button class="egg-counter" id="egg-open" type="button" aria-haspopup="dialog" aria-controls="egg-modal"><span aria-hidden="true">✶</span> <span id="egg-count">0</span> / 16</button>
   <button class="next-btn" id="next" type="button">往下读 <span aria-hidden="true">↓</span></button>
 </footer>
 
@@ -1929,13 +2054,13 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
 <div class="modal" id="egg-modal" role="dialog" aria-modal="true" aria-labelledby="egg-modal-title" hidden>
   <div class="modal-card" tabindex="-1">
     <button class="modal-close" id="egg-close" type="button" aria-label="关闭">×</button>
-    <p class="modal-kicker">EASTER EGGS · 十二颗星</p>
-    <h2 id="egg-modal-title">十二颗星</h2>
-    <p class="modal-lead" id="egg-modal-lead">它们藏在页面里。找到一颗，就点亮一颗；十二颗都亮了，会解锁一个隐藏结局。</p>
+    <p class="modal-kicker">EASTER EGGS · 十六颗星</p>
+    <h2 id="egg-modal-title">十六颗星</h2>
+    <p class="modal-lead" id="egg-modal-lead">它们藏在页面里。找到一颗，就点亮一颗；十六颗都亮了，会解锁一个隐藏结局。</p>
     <ul class="egg-list" id="egg-list"></ul>
     <div class="modal-complete">
-      <h3>第 13 颗星</h3>
-      <p>十二颗星都找到了。它们藏在封面、问号、倒计时、准考证、本溪的星图、同济的星图、公众号、下一部、键盘、双击、长按、上海那一站里。其实都是这一年里很容易错过的小事。第 13 颗星不在这页上——它在每个愿意继续好奇的人手里。新年快乐。</p>
+      <h3>第 17 颗星</h3>
+      <p>十六颗星，连起从本溪到各地、从各地到同济的两幅星图。还有一颗，留给尚未写下的 2027。愿每一次出发都有方向，每一次相逢都有新的故事。</p>
     </div>
     <div class="modal-foot">
       <span>还有一个小秘密：在键盘上敲 2027 或 hallo，会有事发生。</span>
@@ -1944,7 +2069,7 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
   </div>
 </div>
 
-<!-- 第 13 颗星：如果你读到了这里，那就在心里给自己放一束烟花吧。2027 快乐。 -->
+<!-- 第 17 颗星：如果你读到了这里，那就在心里给自己放一束烟花吧。2027 快乐。 -->
 
 <script>
 (() => {
@@ -2483,6 +2608,54 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
   const flashEl = $('#flash');
 
   let current = -1;
+  // 山城灯火、江面倒影和沿岸楼群
+  let seed = 20261231;
+  const rand = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+  let scenery = '';
+  for(let x=871;x<1440;x+=17){
+    const height = Math.floor((15+rand()*95)*Math.min(1,(x-850)/280));
+    scenery += '<rect fill="url(#lamps)" x="'+x+'" y="'+(286-height)+'" width="'+Math.ceil(9+rand()*15)+'" height="'+height+'"/>';
+  }
+  for(let i=0;i<460;i++){
+    const bank=i<180;
+    const x=bank?rand()*465:400+rand()*830;
+    const y=bank?238+x*.113+rand()*24:289+rand()**2*77;
+    scenery+='<path stroke="#ffd9a4" opacity="'+(rand()*(bank ? .85 : .42)).toFixed(2)+'" stroke-width="'+(bank?2:1)+'" d="M'+Math.round(x)+' '+Math.round(y)+'h'+(bank?3:Math.ceil(rand()*28))+'"/>';
+  }
+  $('#city-lights').innerHTML=scenery;
+  const contents = $('#contents');
+  const menu = contents.querySelector('nav');
+  railButtons.forEach((button,i)=>{
+    const link=document.createElement('button');
+    link.innerHTML='<b>'+String(i+1).padStart(2,'0')+'</b>'+button.getAttribute('aria-label');
+    link.onclick=()=>{
+      contents.close();
+      sections[i].tabIndex=-1;
+      sections[i].focus({preventScroll:true});
+      go(i);
+    };
+    menu.append(link);
+  });
+  $$('.open-index,#count').forEach(btn=>btn.onclick=()=>{
+    Array.from(menu.children).forEach((link,i)=>{
+      if(i===current)link.setAttribute('aria-current','location');
+      else link.removeAttribute('aria-current');
+    });
+    contents.showModal();
+    menu.children[Math.max(0,current)].scrollIntoView({block:'nearest',behavior:'instant'});
+  });
+  contents.querySelector('.dismiss').onclick=()=>contents.close();
+  contents.onclick=e=>{if(e.target===contents && (e.clientX<contents.getBoundingClientRect().left || e.clientX>contents.getBoundingClientRect().right || e.clientY<contents.getBoundingClientRect().top || e.clientY>contents.getBoundingClientRect().bottom))contents.close()};
+  if('IntersectionObserver' in window){
+    const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{
+      if(entry.isIntersecting){
+        entry.target.classList.add('seen');
+        observer.unobserve(entry.target);
+      }
+    }),{rootMargin:'0px 0px -6%'});
+    sections.forEach(s=>observer.observe(s));
+  }else sections.forEach(s=>s.classList.add('seen'));
+
   let ticking = false;
   let finaleBurst = false;
   let toastTimer = 0;
@@ -2782,41 +2955,125 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
     submitBtn.disabled = true;
     sky.celebrate(2);
     flash();
-    toast('交卷成功，暑假开始。');
+    toast('交卷完成 · 2026 年高考结束');
   });
 
   /* ============================================================
      高中星图
      ============================================================ */
-  const CITIES = [
-    { id: 'harbin', name: '哈尔滨', x: 78.22, y: 23.15, pos: 'top', unitLabel: '高校', unit: '哈工大 / 哈工程 / 东北林大 ……', quote: '雪还是那个雪，只是离家远了。' },
-    { id: 'beijing', name: '北京', x: 67.68, y: 40.26, pos: 'top', unitLabel: '高校', unit: '清华 / 北大 / 人大 / 北航 ……', quote: '地铁换乘比圆锥曲线还复杂，但周末的饭局从不缺席。' },
-    { id: 'shenyang', name: '沈阳', x: 75.92, y: 33.77, pos: 'left', unitLabel: '高校', unit: '东北大学 / 辽大 / 中国医大 ……', quote: '高铁四十分钟，周末回家蹭饭。' },
-    { id: 'xian', name: '西安', x: 58.57, y: 54.96, pos: 'left', unitLabel: '高校', unit: '西安交大 / 西工大 / 西电 ……', quote: '城墙根下练听力，肉夹馍负责补充能量。' },
-    { id: 'chengdu', name: '成都', x: 51.84, y: 64.35, pos: 'right', unitLabel: '高校', unit: '川大 / 电子科大 / 西南交大 ……', quote: '微辣，是这边的客气。' },
-    { id: 'wuhan', name: '武汉', x: 66.5, y: 63.41, pos: 'right', unitLabel: '高校', unit: '武大 / 华科 / 华中师大 ……', quote: '樱花季人太多，最后在食堂吃到了热干面。' },
-    { id: 'nanjing', name: '南京', x: 72.57, y: 58.78, pos: 'left', unitLabel: '高校', unit: '南大 / 东南 / 南航 ……', quote: '梧桐叶落下来，像一场没做完的物理题。' },
-    { id: 'shanghai', name: '上海', x: 76.52, y: 59.97, pos: 'right', unitLabel: '高校', unit: '复旦 / 交大 / 同济 ……', quote: '江风很潮，便利店很多，想家的人学会了抢高铁票。', egg: 'shanghai' },
-    { id: 'xiamen', name: '厦门', x: 73.27, y: 77.25, pos: 'left', unitLabel: '高校', unit: '厦大 / 华侨大学 ……', quote: '第一次知道，十二月还能穿短袖。' },
-    { id: 'guangzhou', name: '广州', x: 66.07, y: 81.63, pos: 'right', unitLabel: '高校', unit: '中山 / 华南理工 / 暨南 ……', quote: '早茶能从早上吃到中午，北方人第一次见这种阵仗。' },
-    { id: 'tianjin', name: '天津', x: 68.84, y: 41.96, pos: 'bottom', unitLabel: '高校', unit: '南开 / 天大 / 天医 ……', quote: '煎饼果子加两个蛋，天津话自带相声腔。' },
-    { id: 'qingdao', name: '青岛', x: 73.71, y: 48.59, pos: 'right', unitLabel: '高校', unit: '中国海大 / 山大青岛 ……', quote: '海风很大，德语课上的发音很认真。' },
-    { id: 'hefei', name: '合肥', x: 70.47, y: 59.67, pos: 'bottom', unitLabel: '高校', unit: '中科大 / 合工大 ……', quote: '中科大的自习室，比高三的晚自习还安静。' },
-    { id: 'changsha', name: '长沙', x: 64.88, y: 69.4, pos: 'right', unitLabel: '高校', unit: '中南 / 湖大 / 湖南师大 ……', quote: '辣椒炒肉是计量单位，微辣是最后的倔强。' },
-    { id: 'chongqing', name: '重庆', x: 55.43, y: 66.8, pos: 'left', unitLabel: '高校', unit: '重大 / 西南大学 ……', quote: '轻轨穿楼，导航在这里会沉默。' },
-    { id: 'urumqi', name: '乌鲁木齐', x: 32.31, y: 29.22, pos: 'right', unitLabel: '高校', unit: '新大 / 石河子 / 新师大 ……', quote: '时差两个小时，晚上十点天还亮着。' },
-    { id: 'lanzhou', name: '兰州', x: 51.61, y: 50.87, pos: 'right', unitLabel: '高校', unit: '兰大 / 西北师大 / 兰州交大 ……', quote: '黄河穿城过，牛肉面早上就开始排队。' },
-    { id: 'kunming', name: '昆明', x: 49.67, y: 77.74, pos: 'right', unitLabel: '高校', unit: '云大 / 昆明理工 / 云师大 ……', quote: '四季如春，羽绒服暂时放假。' },
-    { id: 'guiyang', name: '贵阳', x: 55.62, y: 73.88, pos: 'right', unitLabel: '高校', unit: '贵大 / 贵州师大 / 贵州医科 ……', quote: '山路十八弯，酸汤鱼很开胃。' },
-    { id: 'taiyuan', name: '太原', x: 63.05, y: 45.9, pos: 'left', unitLabel: '高校', unit: '太原理工 / 山西大学 ……', quote: '面食地图比高数还长。' },
-    { id: 'dalian', name: '大连', x: 74.54, y: 41.32, pos: 'right', unitLabel: '高校', unit: '大连理工 / 东北财经 / 大连海事 ……', quote: '海风是咸的，风也很大。' },
-    { id: 'jinan', name: '济南', x: 69.1, y: 48.06, pos: 'bottom', unitLabel: '高校', unit: '山大 / 山师 / 山财 ……', quote: '泉城名不虚传，夏天很热。' },
-    { id: 'nanchang', name: '南昌', x: 69.13, y: 67.72, pos: 'right', unitLabel: '高校', unit: '南昌大学 / 江西师大 ……', quote: '拌粉和瓦罐汤，是早八的续命套餐。' }
-  ];
+  // 两幅示意图共用地名和底图坐标，绘制时分别创建交互节点。
+  const atlas = [
+    ["东北", "辽宁", "本溪", "benxi", 765, 244, ["辽宁科技学院"]],
+    ["东北", "辽宁", "沈阳", "shenyang", 759, 236, ["东北大学", "辽宁大学", "中国医科大学", "沈阳工业大学", "中国刑事警察学院", "鲁迅美术学院"]],
+    ["东北", "辽宁", "大连", "dalian", 745, 289, ["大连理工大学", "东北财经大学", "大连海事大学", "大连大学", "大连医科大学"]],
+    ["东北", "辽宁", "鞍山", "anshan", 751, 248, ["辽宁科技大学", "鞍山师范学院"]],
+    ["东北", "辽宁", "抚顺", "fushun", 766, 233, ["辽宁石油化工大学"]],
+    ["东北", "辽宁", "丹东", "dandong", 771, 265, ["辽东学院"]],
+    ["东北", "辽宁", "锦州", "jinzhou", 728, 250, ["辽宁工业大学", "渤海大学", "锦州医科大学"]],
+    ["东北", "辽宁", "营口", "yingkou", 745, 256, ["营口理工学院"]],
+    ["东北", "辽宁", "阜新", "fuxin", 731, 235, ["辽宁工程技术大学"]],
+    ["东北", "辽宁", "辽阳", "liaoyang", 755, 245, ["辽宁建筑职业学院"]],
+    ["东北", "辽宁", "盘锦", "panjin", 739, 252, ["大连理工大学（盘锦校区）"]],
+    ["东北", "辽宁", "铁岭", "tieling", 761, 226, ["铁岭师范高等专科学校"]],
+    ["东北", "辽宁", "朝阳", "chaoyang", 717, 245, ["朝阳师范学院"]],
+    ["东北", "辽宁", "葫芦岛", "huludao", 724, 257, ["辽宁工程技术大学（葫芦岛校区）"]],
+    ["东北", "吉林", "长春", "changchun", 778, 200, ["吉林大学", "东北师范大学", "长春理工大学"]],
+    ["东北", "吉林", "吉林", "jilin", 796, 200, ["东北电力大学", "吉林化工大学"]],
+    ["东北", "吉林", "延吉", "yanji", 831, 206, ["延边大学"]],
+    ["东北", "黑龙江", "哈尔滨", "harbin", 782, 162, ["哈尔滨工业大学", "哈尔滨工程大学", "东北林业大学", "东北农业大学", "黑龙江大学"]],
+    ["东北", "黑龙江", "齐齐哈尔", "qiqihar", 739, 139, ["齐齐哈尔大学", "齐齐哈尔医学院"]],
+    ["东北", "黑龙江", "大庆", "daqing", 757, 151, ["东北石油大学"]],
+    ["东北", "黑龙江", "牡丹江", "mudanjiang", 822, 170, ["牡丹江师范学院"]],
+    ["华北", "北京", "北京", "beijing", 677, 281, ["清华大学", "北京大学", "中国人民大学", "北京航空航天大学", "北京师范大学", "北京理工大学", "北京邮电大学", "北京交通大学", "中国农业大学", "北京科技大学", "对外经济贸易大学", "中央财经大学"]],
+    ["华北", "天津", "天津", "tianjin", 689, 294, ["南开大学", "天津大学", "天津医科大学", "天津工业大学", "天津师范大学"]],
+    ["华北", "河北", "石家庄", "shijiazhuang", 652, 321, ["河北师范大学", "河北医科大学"]],
+    ["华北", "河北", "保定", "baoding", 666, 303, ["河北大学", "华北电力大学（保定）"]],
+    ["华北", "河北", "秦皇岛", "qinhuangdao", 710, 278, ["燕山大学", "东北大学秦皇岛分校"]],
+    ["华北", "河北", "唐山", "tangshan", 699, 284, ["华北理工大学"]],
+    ["华北", "河北", "邯郸", "handan", 650, 345, ["河北工程大学"]],
+    ["华北", "山西", "太原", "taiyuan", 631, 321, ["太原理工大学", "山西大学", "中北大学"]],
+    ["华北", "内蒙古", "呼和浩特", "huhehaote", 616, 270, ["内蒙古大学", "内蒙古工业大学"]],
+    ["华北", "内蒙古", "包头", "baotou", 591, 273, ["内蒙古科技大学"]],
+    ["华东", "上海", "上海", "shanghai", 765, 420, ["复旦大学", "上海交通大学", "同济大学", "华东师范大学", "华东理工大学", "上海大学", "上海财经大学", "东华大学", "上海外国语大学", "上海科技大学", "上海理工大学"]],
+    ["华东", "江苏", "南京", "nanjing", 726, 411, ["南京大学", "东南大学", "南京航空航天大学", "南京理工大学", "河海大学", "南京师范大学", "中国药科大学", "南京农业大学"]],
+    ["华东", "江苏", "苏州", "suzhou", 753, 416, ["苏州大学", "西交利物浦大学"]],
+    ["华东", "江苏", "无锡", "wuxi", 746, 411, ["江南大学"]],
+    ["华东", "江苏", "常州", "changzhou", 740, 407, ["常州大学"]],
+    ["华东", "江苏", "徐州", "xuzhou", 701, 373, ["中国矿业大学", "江苏师范大学"]],
+    ["华东", "江苏", "镇江", "zhenjiang", 733, 405, ["江苏大学", "江苏科技大学"]],
+    ["华东", "江苏", "扬州", "yangzhou", 732, 399, ["扬州大学"]],
+    ["华东", "江苏", "南通", "nantong", 754, 404, ["南通大学"]],
+    ["华东", "江苏", "连云港", "lianyungang", 722, 371, ["江苏海洋大学"]],
+    ["华东", "浙江", "杭州", "hangzhou", 745, 439, ["浙江大学", "浙江工业大学", "杭州电子科技大学", "中国美术学院"]],
+    ["华东", "浙江", "宁波", "ningbo", 763, 441, ["宁波大学", "宁波诺丁汉大学"]],
+    ["华东", "浙江", "温州", "wenzhou", 757, 472, ["温州医科大学", "温州大学"]],
+    ["华东", "浙江", "金华", "jinhua", 738, 460, ["浙江师范大学"]],
+    ["华东", "安徽", "合肥", "hefei", 705, 418, ["中国科学技术大学", "合肥工业大学", "安徽大学"]],
+    ["华东", "安徽", "芜湖", "wuhu", 720, 427, ["安徽师范大学"]],
+    ["华东", "安徽", "蚌埠", "bengbu", 706, 395, ["安徽财经大学"]],
+    ["华东", "福建", "福州", "fuzhou", 746, 512, ["福州大学", "福建师范大学", "福建农林大学"]],
+    ["华东", "福建", "厦门", "xiamen", 732, 540, ["厦门大学", "华侨大学（厦门校区）", "集美大学"]],
+    ["华东", "福建", "泉州", "quanzhou", 739, 531, ["华侨大学"]],
+    ["华东", "江西", "南昌", "nanchang", 691, 474, ["南昌大学", "江西师范大学", "江西财经大学"]],
+    ["华东", "江西", "赣州", "ganzhou", 686, 528, ["江西理工大学"]],
+    ["华东", "山东", "济南", "jinan", 691, 336, ["山东大学", "山东师范大学", "山东财经大学"]],
+    ["华东", "山东", "青岛", "qingdao", 737, 340, ["中国海洋大学", "山东大学（青岛校区）", "中国石油大学（华东）"]],
+    ["华东", "山东", "烟台", "yantai", 749, 316, ["烟台大学", "鲁东大学"]],
+    ["华东", "山东", "威海", "weihai", 758, 316, ["山东大学（威海）", "哈尔滨工业大学（威海）"]],
+    ["华东", "山东", "淄博", "zibo", 704, 335, ["山东理工大学"]],
+    ["华中", "河南", "郑州", "zhengzhou", 646, 372, ["郑州大学", "河南工业大学"]],
+    ["华中", "河南", "洛阳", "luoyang", 631, 376, ["河南科技大学"]],
+    ["华中", "河南", "开封", "kaifeng", 658, 372, ["河南大学"]],
+    ["华中", "湖北", "武汉", "wuhan", 665, 444, ["武汉大学", "华中科技大学", "华中师范大学", "武汉理工大学", "中国地质大学（武汉）", "中南财经政法大学", "华中农业大学"]],
+    ["华中", "湖北", "宜昌", "yichang", 618, 444, ["三峡大学"]],
+    ["华中", "湖北", "襄阳", "xiangyang", 628, 415, ["湖北文理学院"]],
+    ["华中", "湖南", "长沙", "changsha", 649, 486, ["中南大学", "湖南大学", "湖南师范大学", "国防科技大学"]],
+    ["华中", "湖南", "湘潭", "xiangtan", 647, 494, ["湘潭大学", "湖南科技大学"]],
+    ["华中", "湖南", "衡阳", "hengyang", 641, 511, ["南华大学"]],
+    ["华南", "广东", "广州", "guangzhou", 661, 571, ["中山大学", "华南理工大学", "暨南大学", "广东工业大学", "广州大学"]],
+    ["华南", "广东", "佛山", "foshan", 656, 574, ["佛山大学"]],
+    ["华南", "广东", "深圳", "shenzhen", 674, 579, ["深圳大学", "南方科技大学", "香港中文大学（深圳）", "哈尔滨工业大学（深圳）"]],
+    ["华南", "广东", "珠海", "zhuhai", 665, 585, ["北京师范大学（珠海校区）", "中山大学（珠海校区）"]],
+    ["华南", "广东", "汕头", "shantou", 707, 560, ["汕头大学", "广东以色列理工学院"]],
+    ["华南", "广东", "东莞", "dongguan", 670, 573, ["东莞理工学院"]],
+    ["华南", "广西", "南宁", "nanning", 582, 579, ["广西大学", "广西医科大学"]],
+    ["华南", "广西", "桂林", "guilin", 612, 532, ["广西师范大学", "桂林电子科技大学"]],
+    ["华南", "海南", "海口", "haikou", 619, 627, ["海南大学", "海南师范大学"]],
+    ["华南", "海南", "三亚", "sanya", 607, 655, ["海南热带海洋学院", "三亚学院"]],
+    ["西南", "重庆", "重庆", "chongqing", 554, 468, ["重庆大学", "西南大学", "重庆邮电大学", "西南政法大学"]],
+    ["西南", "四川", "成都", "chengdu", 518, 450, ["四川大学", "电子科技大学", "西南交通大学", "西南财经大学", "成都理工大学"]],
+    ["西南", "四川", "绵阳", "mianyang", 528, 432, ["西南科技大学"]],
+    ["西南", "四川", "宜宾", "yibin", 536, 485, ["宜宾学院"]],
+    ["西南", "贵州", "贵阳", "guiyang", 556, 517, ["贵州大学", "贵州师范大学", "贵州医科大学", "贵州民族大学"]],
+    ["西南", "贵州", "遵义", "zunyi", 556, 494, ["遵义医科大学"]],
+    ["西南", "云南", "昆明", "kunming", 497, 544, ["云南大学", "昆明理工大学", "云南师范大学", "昆明医科大学"]],
+    ["西南", "云南", "大理", "dali", 466, 538, ["大理大学"]],
+    ["西南", "西藏", "拉萨", "lasa", 302, 449, ["西藏大学"]],
+    ["西北", "陕西", "西安", "xian", 586, 385, ["西安交通大学", "西北工业大学", "西安电子科技大学", "长安大学", "陕西师范大学", "西北大学"]],
+    ["西北", "陕西", "咸阳", "xianyang", 582, 381, ["陕西中医药大学"]],
+    ["西北", "甘肃", "兰州", "lanzhou", 516, 356, ["兰州大学", "西北师范大学", "兰州交通大学", "甘肃农业大学"]],
+    ["西北", "甘肃", "天水", "tianshui", 547, 378, ["天水师范大学"]],
+    ["西北", "青海", "西宁", "xining", 490, 346, ["青海大学", "青海师范大学"]],
+    ["西北", "宁夏", "银川", "yinchuan", 545, 317, ["宁夏大学", "宁夏医科大学"]],
+    ["西北", "新疆", "乌鲁木齐", "urumqi", 323, 205, ["新疆大学", "新疆师范大学", "新疆医科大学"]],
+    ["西北", "新疆", "石河子", "shihezi", 300, 202, ["石河子大学"]],
+    ["西北", "新疆", "喀什", "kashi", 159, 290, ["喀什大学"]],
+    ["港澳台", "香港", "香港", "hongkong", 676, 584, ["香港大学", "香港中文大学", "香港科技大学"]],
+    ["港澳台", "澳门", "澳门", "macau", 667, 588, ["澳门大学", "澳门科技大学"]],
+    ["港澳台", "台湾", "台北", "taibei", 786, 526, ["台湾大学", "台湾师范大学"]],
+    ["港澳台", "台湾", "新竹", "xinzhu", 779, 533, ["阳明交通大学"]],
+    ["港澳台", "台湾", "高雄", "gaoxiong", 774, 565, ["高雄大学"]]
+  ].map(([region,province,name,id,x,y,schools])=>({
+    id, region, province, name, x:x/10, y:y/7, pos:x>740?'left':'right',
+    unitLabel:'高校示例',unit:schools.join('\n'),
+    quote:region+' · '+province+'　/　'+schools.length+' 所高校示例',
+    egg:id==='shanghai'?'shanghai':undefined
+  }));
+  const CITIES = atlas.map(p=>({...p}));
   const ORIGIN = {
-    id: 'origin', name: '本溪市高级中学', x: 76.5, y: 34.88, pos: 'right',
+    id: 'origin', name: '本溪市高级中学', x: 76.5, y: 244/7, pos: 'right',
     unitLabel: '年级', unit: '2026 届',
-    quote: '班主任：都到齐了吗？\n到齐了。'
+    quote: '辽宁 · 本溪　／　2026 届毕业生'
   };
 
   const mapEl = $('#map');
@@ -2845,7 +3102,7 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
     const label = document.createElement('span');
     label.className = 'city-label';
     if (isOrigin) {
-      label.innerHTML = '本溪市高级中学<small>起点 / 2026 届</small>';
+      label.innerHTML = '本溪<small>起点 / 2026 届</small>';
     } else {
       label.textContent = city.name;
     }
@@ -2906,26 +3163,25 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
     });
   }
 
-  let mapBurstTimer = 0;
-  function burstMap() {
-    mapEl.classList.remove('burst');
-    void mapEl.offsetWidth;
-    mapEl.classList.add('burst');
-    CITIES.forEach((city, i) => {
-      const beam = city.beamEl;
-      if (!beam) return;
-      beam.style.transition = 'none';
-      beam.style.strokeDasharray = city.beamLen;
-      beam.style.strokeDashoffset = city.beamLen;
-      beam.style.opacity = '0';
-      beam.getBoundingClientRect();
-      beam.style.transition = 'stroke-dashoffset .82s cubic-bezier(.2,.7,.2,1) ' + (i * 65) + 'ms, opacity .18s linear';
-      beam.style.opacity = '1';
-      beam.style.strokeDashoffset = '0';
+  // 批量更新动画起点，避免为每条线单独触发布局计算。
+  function burstRoutes(map,points){
+    if(still)return;
+    map.classList.remove('burst');
+    for(const p of points){
+      Object.assign(p.beamEl.style,{transition:'none',strokeDashoffset:p.beamLen,opacity:0});
+    }
+    void map.offsetWidth;
+    map.classList.add('burst');
+    points.forEach((p,i)=>{
+      Object.assign(p.beamEl.style,{transition:'stroke-dashoffset .78s ease '+(i*10)+'ms, opacity .22s linear '+(i*10)+'ms',strokeDashoffset:0,opacity:.52});
     });
-    window.clearTimeout(mapBurstTimer);
-    mapBurstTimer = window.setTimeout(() => mapEl.classList.remove('burst'), 2200);
+    clearTimeout(map.burstTimer);
+    map.burstTimer=setTimeout(()=>{
+      map.classList.remove('burst');
+      points.forEach(p=>{p.beamEl.style.transition='opacity .65s';p.beamEl.style.opacity=0});
+    },2200);
   }
+  function burstMap(){burstRoutes(mapEl,CITIES)}
 
   function selectCity(city, isOrigin) {
     [ORIGIN, ...CITIES].forEach((c) => {
@@ -2936,7 +3192,7 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
       if (c.lineEl) c.lineEl.classList.toggle('active', c.id === city.id);
       if (c.beamEl) c.beamEl.classList.toggle('active', c.id === city.id);
     });
-    cityKicker.textContent = isOrigin ? '原点 / 本溪' : '本溪 → ' + city.name;
+    cityKicker.textContent = isOrigin ? '原点 / 本溪' : city.id==='benxi' ? '本溪 · 本地升学' : '本溪 → ' + city.name;
     cityName.textContent = city.name;
     cityMetaLabel.textContent = city.unitLabel;
     cityMeta.textContent = city.unit;
@@ -2952,38 +3208,11 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
   /* ============================================================
      大学：从全国各地汇到同济
      ============================================================ */
-  const HOMES = [
-    { id: 'harbin', name: '哈尔滨', x: 78.22, y: 23.15, pos: 'top' },
-    { id: 'changchun', name: '长春', x: 77.52, y: 28.28, pos: 'left' },
-    { id: 'shenyang', name: '沈阳', x: 75.92, y: 33.77, pos: 'left' },
-    { id: 'beijing', name: '北京', x: 67.68, y: 40.26, pos: 'top' },
-    { id: 'jinan', name: '济南', x: 69.1, y: 48.06, pos: 'right' },
-    { id: 'xian', name: '西安', x: 58.57, y: 54.96, pos: 'left' },
-    { id: 'zhengzhou', name: '郑州', x: 64.91, y: 53.38, pos: 'right' },
-    { id: 'chengdu', name: '成都', x: 51.84, y: 64.35, pos: 'right' },
-    { id: 'wuhan', name: '武汉', x: 66.5, y: 63.41, pos: 'right' },
-    { id: 'nanjing', name: '南京', x: 72.57, y: 58.78, pos: 'left' },
-    { id: 'changsha', name: '长沙', x: 64.88, y: 69.4, pos: 'right' },
-    { id: 'guangzhou', name: '广州', x: 66.07, y: 81.63, pos: 'right' },
-    { id: 'xiamen', name: '厦门', x: 73.27, y: 77.25, pos: 'left' },
-    { id: 'tianjin', name: '天津', x: 68.84, y: 41.96, pos: 'left' },
-    { id: 'qingdao', name: '青岛', x: 73.71, y: 48.59, pos: 'top' },
-    { id: 'hefei', name: '合肥', x: 70.47, y: 59.67, pos: 'top' },
-    { id: 'hangzhou', name: '杭州', x: 74.92, y: 62.72, pos: 'left' },
-    { id: 'chongqing', name: '重庆', x: 55.43, y: 66.8, pos: 'left' },
-    { id: 'urumqi', name: '乌鲁木齐', x: 32.31, y: 29.22, pos: 'right' },
-    { id: 'lanzhou', name: '兰州', x: 51.61, y: 50.87, pos: 'right' },
-    { id: 'kunming', name: '昆明', x: 49.67, y: 77.74, pos: 'right' },
-    { id: 'guiyang', name: '贵阳', x: 55.62, y: 73.88, pos: 'right' },
-    { id: 'taiyuan', name: '太原', x: 63.05, y: 45.9, pos: 'left' },
-    { id: 'dalian', name: '大连', x: 74.54, y: 41.32, pos: 'right' },
-    { id: 'nanchang', name: '南昌', x: 69.13, y: 67.72, pos: 'right' },
-    { id: 'fuzhou', name: '福州', x: 74.73, y: 73.06, pos: 'left' }
-  ];
-  const HUB = { x: 76.52, y: 59.97 };
+  const HOMES = atlas.map(p=>({...p}));
+  const HUB = { x:76.5, y:60 };
   const uniMapEl = $('#uni-map');
   const uniRoutesEl = $('#uni-routes');
-  let uniBurstTimer = 0;
+
 
   function buildUniMap() {
     if (!uniMapEl || !uniRoutesEl) return;
@@ -3029,7 +3258,9 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
       home.beamEl = beam;
       home.beamLen = len;
 
-      const node = document.createElement('span');
+      const node = document.createElement('button');
+      node.type='button';
+      node.setAttribute('aria-label',home.name+' 至同济');
       node.className = 'home-node pos-' + (home.pos || 'right');
       node.dataset.id = home.id;
       node.style.left = home.x + '%';
@@ -3063,29 +3294,10 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
     hub.append(hubDot, hubLabel);
     uniMapEl.append(hub);
 
-    uniMapEl.addEventListener('click', burstUni);
+    hub.addEventListener('click', burstUni);
   }
 
-  function burstUni() {
-    if (!uniMapEl) return;
-    uniMapEl.classList.remove('burst');
-    void uniMapEl.offsetWidth;
-    uniMapEl.classList.add('burst');
-    HOMES.forEach((home, i) => {
-      const beam = home.beamEl;
-      if (!beam) return;
-      beam.style.transition = 'none';
-      beam.style.strokeDasharray = home.beamLen;
-      beam.style.strokeDashoffset = home.beamLen;
-      beam.style.opacity = '0';
-      beam.getBoundingClientRect();
-      beam.style.transition = 'stroke-dashoffset .9s cubic-bezier(.2,.7,.2,1) ' + (i * 55) + 'ms, opacity .18s linear';
-      beam.style.opacity = '1';
-      beam.style.strokeDashoffset = '0';
-    });
-    window.clearTimeout(uniBurstTimer);
-    uniBurstTimer = window.setTimeout(() => uniMapEl.classList.remove('burst'), 2300);
-  }
+  function burstUni(){burstRoutes(uniMapEl,HOMES)}
 
   buildUniMap();
 
@@ -3094,19 +3306,23 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
      ============================================================ */
   const EGG_DATA = {
     cover: { title: '封面', form: '点击', hint: '封面的星光里', note: '第一颗星：2026 年的最后一页，从一颗星开始。' },
-    turn: { title: '问号', form: '点击', hint: '问号的背后', note: '第二颗星：问题后面是答案；答案后面，是一间教室。' },
+    turn: { title: '问号', form: '点击', hint: '问号的背后', note: '第二颗星：从年度大事，翻到毕业季。' },
     countdown: { title: '倒计时', form: '点击', hint: '倒计时牌上的一点红', note: '第三颗星：倒计时会归零，日子会往前。' },
     ticket: { title: '准考证', form: '点击', hint: '“绝密★启用前”', note: '第四颗星：绝密★启用前——这张卷子，只考一次。' },
-    map: { title: '星图', form: '点击', hint: '星图的原点', note: '第五颗星：班主任点名——都到齐了。' },
+    map: { title: '星图', form: '点击', hint: '星图的原点', note: '第五颗星：从本溪出发，去往各地。' },
     hub: { title: '同济', form: '点击', hint: '大学地图上的同济', note: '第六颗星：五湖四海，连到一处。' },
-    accounts: { title: '公众号', form: '点击', hint: '公众号名片上的星', note: '第七颗星：学校还在更新，群也没有散。' },
+    accounts: { title: '公众号', form: '点击', hint: '公众号名片上的星', note: '第七颗星：两所学校，同一个年份。' },
     next: { title: '续集', form: '点击', hint: '片尾的下一部', note: '第八颗星：下一部《2027》，明年见。' },
-    hallo: { title: 'Hallo', form: '键盘', hint: '键盘上敲 hallo', note: '第九颗星：一句 Hallo，从四平路到本溪。' },
+    hallo: { title: 'Hallo', form: '键盘 / 点击', hint: '键入 hallo，或点大学篇标题里的 Hallo', note: '第九颗星：一句 Hallo，从四平路到本溪。' },
     dbl: { title: '双击', form: '双击', hint: '双击 Hallo 之后的标题', note: '第十颗星：Hallo 之后，时间还在走。' },
     hold: { title: '车票', form: '长按', hint: '长按寒假车票', note: '第十一颗星：这张车票，攥久一点。' },
+    depart: { title:'远行',form:'地图',hint:'从本溪选三个不同的目的地',note:'远行之星 · 同一个起点，通往不同的远方。' },
+    gather: { title:'汇聚',form:'地图',hint:'在同济地图点亮三个不同的出发地',note:'汇聚之星 · 山海之间，相遇同济。' },
+    crossing: { title:'交点',form:'地图',hint:'在两张地图上选中同一座城市',note:'交点之星 · 一座城，连接两段旅程。' },
+    seal: { title:'落款',form:'点击',hint:'年度总结中，等号右边的年份',note:'岁末印记 · 2026 届与 2026 级，共享同一个年份。' },
     shanghai: { title: '上海', form: '地图', hint: '高中地图上的上海那一站', note: '第十二颗星：上海那一站，藏着复旦、交大、同济。' }
   };
-  const EGG_ORDER = ['cover', 'turn', 'countdown', 'ticket', 'map', 'hub', 'accounts', 'next', 'hallo', 'dbl', 'hold', 'shanghai'];
+  const EGG_ORDER = ['cover', 'turn', 'countdown', 'ticket', 'map', 'hub', 'accounts', 'next', 'hallo', 'dbl', 'hold', 'shanghai', 'depart', 'gather', 'crossing', 'seal'];
   const EGG_STORE = 'year-end-2026-eggs';
   const found = new Set();
   const eggList = $('#egg-list');
@@ -3178,16 +3394,16 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
     if (finaleEggsLeft) finaleEggsLeft.textContent = String(remaining);
     if (finaleEggsSub) {
       finaleEggsSub.textContent = remaining === 0
-        ? '十二颗星都亮了，没有未发现的彩蛋。'
+        ? '十六颗星都亮了，没有未发现的彩蛋。'
         : '已发现 ' + found.size + ' / ' + EGG_ORDER.length + ' · 打开寻星指南，看看它们藏在哪儿。';
     }
     if (finaleEggsOpen) finaleEggsOpen.hidden = remaining === 0;
     eggOpen.classList.toggle('complete', found.size === EGG_ORDER.length);
     modal.classList.toggle('complete', found.size === EGG_ORDER.length);
-    modalTitle.textContent = found.size === EGG_ORDER.length ? '十二颗星，都亮了' : '十二颗星';
+    modalTitle.textContent = found.size === EGG_ORDER.length ? '十六颗星，都亮了' : '十六颗星';
     modalLead.textContent = found.size === EGG_ORDER.length
-      ? '十二颗星都找到了。隐藏结局已经解锁，往下看。'
-      : '它们藏在页面里。找到一颗，就点亮一颗；十二颗都亮了，会解锁一个隐藏结局。';
+      ? '十六颗星都找到了。隐藏结局已经解锁，往下看。'
+      : '它们藏在页面里。找到一颗，就点亮一颗；十六颗都亮了，会解锁一个隐藏结局。';
     endingLink.hidden = found.size !== EGG_ORDER.length;
     if (found.has('turn')) $('#turn').classList.add('answered');
   }
@@ -3245,6 +3461,185 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
     }
   }
 
+  // 两张地图共用路线选择器，节点、键盘与下拉列表共用点击逻辑。
+  const visitedRoutes = [new Set(), new Set()];
+  const mapRefresh = [];
+  const routeLinks = [];
+  function routePicker(map, points, center, inbound) {
+    const visited=visitedRoutes[Number(inbound)];
+    const storageKey='year-end-2026-'+map.id+'-visited';
+    const localId=inbound?'shanghai':'benxi';
+    const panel=document.createElement('div');
+    panel.className='route-picker';
+    panel.innerHTML='<div class="route-state"><strong aria-live="polite"></strong><small></small></div>'+
+      '<div class="route-search"><select aria-label="筛选地区"><option value="">全部地区</option></select>'+
+      '<input type="search" placeholder="城市、省份、高校或拼音" aria-label="搜索城市、省份、高校或城市拼音"></div>'+
+      '<div class="route-matches" hidden></div>'+
+      '<div class="route-actions"><button aria-label="上一站">←</button><select></select><button aria-label="下一站">→</button><button>全图</button></div>'+
+      '<div class="route-suggestions" hidden></div><button type="button" class="switch-map" hidden></button>';
+    map.after(panel);
+    const swapMap=panel.querySelector('.switch-map');
+    const state=panel.querySelector('strong'),meter=panel.querySelector('small');
+    const search=panel.querySelector('input'),results=panel.querySelector('.route-matches');
+    const suggestions=panel.querySelector('.route-suggestions');
+    const [area,list]=panel.querySelectorAll('select');
+    const [prev,next,all]=panel.querySelectorAll('.route-actions button');
+    const aliases={beijing:'北大 清华 北航 北师大 北理工 人大 北邮',shanghai:'上交 复旦 同济 华师大 上财 tongji fudan sjtu',harbin:'haerbin 哈工大 哈工程',wuhan:'武大 华科',dalian:'大工',hefei:'中科大 合工大',nanjing:'南大 东南 南航',changchun:'吉大 东师',shenyang:'东大 辽大',chengdu:'川大 电子科大',guangzhou:'中大 华工',hangzhou:'浙大',xian:'西交 西工大 西电',tianjin:'天大 南开',urumqi:'wulumuqi',lasa:'lhasa',hongkong:'xianggang',macau:'aomen',taibei:'taipei',shenzhen:'哈工大深圳 南科大',weihai:'哈工大威海'};
+    for(const value of new Set(points.map(p=>p.region)))area.add(new Option(value,value));
+    list.setAttribute('aria-label',inbound?'选择出发城市':'选择高校所在城市');
+    const normalize=s=>s.toLowerCase().replace(/[\s'’（）()·]/g,'');
+    const keys=points.map(p=>normalize([p.name,p.province,p.region,p.id,p.unit,aliases[p.id]||''].join(' ')));
+    let selected=-1, flight, available=[], savedCount=-1;
+    try{
+      const saved=JSON.parse(localStorage.getItem(storageKey)||'[]');
+      if(Array.isArray(saved))points.forEach(p=>{if(saved.includes(p.id))visited.add(p.id)});
+    }catch{}
+    function refresh(){
+      meter.textContent='已探索 '+visited.size+' / '+points.length;
+      if(visited.size!==savedCount){
+        try{localStorage.setItem(storageKey,JSON.stringify([...visited]))}catch{}
+        savedCount=visited.size;
+      }
+      points.forEach(p=>p.el.classList.toggle('visited',visited.has(p.id)));
+      for(const option of list.options){
+        if(!option.value)continue;
+        const p=points[Number(option.value)];
+        option.textContent=(visited.has(p.id)?'✓ ':'')+p.name+(p.name===p.province?'':' · '+p.province)+(p.id===localId?'（同城）':'');
+      }
+    }
+    function choices(container,indices){
+      container.replaceChildren();
+      for(const i of indices){
+        const b=document.createElement('button');
+        b.textContent=points[i].name;
+        b.type='button';
+        b.setAttribute('aria-pressed',String(i===selected));
+        b.onclick=()=>{points[i].el.click();list.focus({preventScroll:true})};
+        container.append(b);
+      }
+      container.hidden=!indices.length;
+    }
+    function filter(){
+      const q=normalize(search.value).replace(/(维吾尔|回族|壮族)?自治区$|特别行政区$|[省市]$/,'');
+      available=[];
+      list.replaceChildren();
+      suggestions.hidden=true;
+      points.forEach((p,i)=>{
+        const match=(!area.value||p.region===area.value)&&keys[i].includes(q);
+        p.el.hidden=!match||p.id===localId;
+        p.lineEl.style.display=p.beamEl.style.display=match&&p.id!==localId?'':'none';
+        if(match)available.push(i);
+      });
+      const label=inbound?'出发地':'目的地';
+      list.add(new Option(available.length?label+' · '+available.length+' 城':'无匹配城市',''));
+      available.forEach(i=>list.add(new Option(points[i].name,String(i))));
+      list.disabled=prev.disabled=next.disabled=!available.length;
+      if(!available.includes(selected)){
+        if(!inbound)selectCity(ORIGIN,true);
+        show(-1);
+      }else list.value=String(selected);
+      choices(results,q||area.value?available:[]);
+      if(!available.length){
+        results.textContent='未找到匹配城市，可换个关键词或点「全图」重置。';
+        results.hidden=false;
+      }
+      refresh();
+    }
+    mapRefresh.push(refresh);
+    function show(i){
+      selected=i;
+      swapMap.hidden=i<0;
+      if(i>=0)swapMap.textContent=(inbound?'查看升学目的地 · ':'查看大学出发地 · ')+points[i].name+'  ↗';
+      list.value=i<0?'':String(i);
+      flight?.remove();
+      map.classList.toggle('single',i>=0);
+      center.setAttribute('aria-pressed',String(i<0||points[i].id===localId));
+      points.forEach((p,j)=>{
+        p.el.classList.toggle('active',i===j);
+        p.el.setAttribute('aria-pressed',String(i===j));
+        p.lineEl.classList.toggle('active',i===j);
+        if(i>=0){p.beamEl.style.transition='none';p.beamEl.style.opacity=0}
+      });
+      for(const b of panel.querySelectorAll('.route-matches button,.route-suggestions button')){
+        b.setAttribute('aria-pressed',String(b.textContent===points[i]?.name));
+      }
+      if(i<0){
+        state.textContent=inbound?'全国各地 → 上海 · 同济':'本溪 → 各地高校';
+      }else{
+        map.classList.remove('burst');
+        const p=points[i],local=p.id===localId;
+        visited.add(p.id);
+        state.textContent=local?(inbound?'上海 · 同城入学':'本溪 · 本地升学'):(inbound?p.name+' → 上海 · 同济':'本溪 → '+p.name);
+        if(!still&&local)center.animate([{opacity:.35},{opacity:1}],{duration:550});
+        if(!still&&!local){
+          const a=inbound?p:ORIGIN, b=inbound?HUB:p;
+          flight=document.createElement('i');
+          flight.className='travel-dot';
+          map.append(flight);
+          flight.animate([{left:a.x+'%',top:a.y+'%',opacity:1},{left:b.x+'%',top:b.y+'%',opacity:1,offset:.85},{left:b.x+'%',top:b.y+'%',opacity:0}],{duration:1100,easing:'ease-in-out',fill:'both'});
+        }
+        const badge=inbound?'gather':'depart';
+        if(visited.size>=3&&!found.has(badge))findEgg(badge);
+        if(!found.has('crossing')&&visitedRoutes[Number(!inbound)].has(p.id))findEgg('crossing');
+      }
+      refresh();
+    }
+    // 将指针附近的候选点排在一起，避免小屏重叠节点互相遮挡。
+    map.addEventListener('click',e=>{
+      if(!e.isTrusted||!e.detail)return;
+      const rect=map.getBoundingClientRect();
+      if(e.target.closest('button')===center&&!available.some(i=>points[i].id===localId))return;
+      const near=available.map(i=>{
+        const p=points[i];
+        return {i,d:Math.hypot(e.clientX-rect.left-rect.width*p.x/100,e.clientY-rect.top-rect.height*p.y/100)};
+      }).filter(t=>t.d<(e.pointerType==='touch'?23:15)).sort((a,b)=>a.d-b.d);
+      if(!near.length)return;
+      e.preventDefault();e.stopImmediatePropagation();
+      const first=points[near[0].i];
+      const button=first.id===localId?center:first.el;
+      button.focus({preventScroll:true});
+      button.click();
+      choices(suggestions,near.length>1?near.map(t=>t.i):[]);
+    },true);
+    points.forEach((p,i)=>p.el.addEventListener('click',()=>show(i)));
+    function reset(){
+      area.value=search.value='';
+      filter();
+      show(-1);
+    }
+    center.addEventListener('click',reset);
+    routeLinks[Number(inbound)]=id=>{
+      reset();
+      const match=points.find(p=>p.id===id);
+      if(!match)return;
+      match.el.click();
+      list.focus({preventScroll:true});
+      map.scrollIntoView({behavior:still?'instant':'smooth',block:'start'});
+    };
+    swapMap.onclick=()=>{if(selected>=0)routeLinks[Number(!inbound)](points[selected].id)};
+    area.onchange=filter;
+    search.oninput=filter;
+    search.onkeydown=e=>{
+      if(e.key==='Enter'&&!e.isComposing&&available.length){
+        e.preventDefault();points[available[0]].el.click();
+      }
+    };
+    list.onchange=()=>list.value===''?center.click():points[Number(list.value)].el.click();
+    const step=delta=>{
+      const index=available.indexOf(selected);
+      const j=index<0?(delta>0?0:available.length-1):(index+delta+available.length)%available.length;
+      points[available[j]].el.click();
+    };
+    prev.onclick=()=>step(-1);
+    next.onclick=()=>step(1);
+    all.onclick=()=>center.click();
+    filter();
+  }
+  routePicker(mapEl,CITIES,ORIGIN.el,false);
+  routePicker(uniMapEl,HOMES,$('#uni-hub'),true);
+
+  const reviewDays = Math.max(0,Math.floor((Math.min(Date.now(),Date.parse('2026-12-31T23:59:59+08:00'))-Date.parse('2026-08-29T00:00:00+08:00'))/86400000));
+  $('#review-days').textContent=reviewDays;
   loadFound();
   buildEggList();
   updateEggUI();
@@ -3259,13 +3654,15 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
   modal.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
   eggReset.addEventListener('click', () => {
     found.clear();
+    visitedRoutes.forEach(set=>set.clear());
+    mapRefresh.forEach(refresh=>refresh());
     saveFound();
     $('#turn').classList.remove('answered');
     EGG_ORDER.forEach((id) => {
       $$('[data-egg="' + id + '"]').forEach((el) => el.classList.remove('found'));
     });
     updateEggUI();
-    toast('十二颗星又藏回去了。');
+    toast('十六颗星又藏回去了。');
   });
 
   document.addEventListener('click', (e) => {
@@ -3299,7 +3696,7 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
      ============================================================ */
   let buffer = '';
   document.addEventListener('keydown', (e) => {
-    if (e.metaKey || e.ctrlKey || e.altKey) return;
+    if (contents.open || e.metaKey || e.ctrlKey || e.altKey) return;
     const tag = (e.target && e.target.tagName) || '';
     const typing = /INPUT|TEXTAREA|SELECT/.test(tag) || (e.target && e.target.isContentEditable);
     if (!typing && e.key.length === 1) {
