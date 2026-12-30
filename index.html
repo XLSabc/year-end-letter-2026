@@ -453,6 +453,16 @@ section{
 .finale-inner{width:min(1000px,100%);margin:0 auto;text-align:center}
 .finale .kicker{justify-content:center}
 .year{display:flex;justify-content:center;align-items:baseline;margin:clamp(12px,2vh,24px) 0 0;font-family:Georgia,"Times New Roman",var(--serif);font-style:italic;font-weight:400;font-size:clamp(100px,18vw,210px);line-height:1.15;letter-spacing:-.06em;color:#ffe0b2;text-shadow:0 0 60px rgba(255,171,102,.16);font-variant-numeric:tabular-nums}
+
+.bump{position:relative;display:inline-block;width:1ch;height:1.15em;padding:0 .07em;margin:0 -.07em;vertical-align:baseline;color:var(--gold)}
+.bump .six,.bump .seven{position:absolute;left:0;top:0;display:block;width:100%;text-align:center;line-height:1.15}
+.bump .six{display:none}
+.js .bump .six{display:block}
+.js .bump .seven{transform:translateX(150%);opacity:0}
+.js .on .bump .six{animation:knockOut 1.2s .9s cubic-bezier(.6,0,.2,1) both}
+.js .on .bump .seven{animation:knockIn 1.2s .9s cubic-bezier(.6,0,.2,1) both}
+@keyframes knockIn{0%{transform:translateX(150%);opacity:0}35%{transform:translateX(0);opacity:1}45%{transform:translateX(-6%)}58%{transform:translateX(3%)}70%,100%{transform:translateX(0);opacity:1}}
+@keyframes knockOut{0%,38%{transform:translateX(0) rotate(0);opacity:1}52%{transform:translateX(-22%) rotate(-8deg);opacity:1}74%{transform:translateX(-80%) rotate(-24deg);opacity:.8}100%{transform:translateX(-160%) rotate(-40deg);opacity:0}}
 .slot{display:inline-block;height:1.15em;overflow:hidden;padding:0 .07em;margin:0 -.07em;color:var(--gold)}
 .roll{display:block}
 .js .on .roll{animation:flip 1s .9s cubic-bezier(.65,0,.2,1) both}
@@ -474,6 +484,14 @@ section{
 
 .hallo-timer{margin-top:clamp(18px,2.8vh,28px)}
 .hallo-timer .countdown-label,.high-timer .countdown-label{color:var(--gold)}
+
+.more-events{margin-top:clamp(20px,3vh,32px)}
+.more-title{margin:0 0 12px;color:var(--dim);font-family:var(--sans);font-size:9.5px;letter-spacing:.18em}
+.more-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.8vw,20px)}
+.more-card{padding:16px clamp(14px,1.8vw,20px);border:1px solid var(--line);border-radius:6px;background:rgba(5,12,26,.42);backdrop-filter:blur(8px)}
+.more-meta{margin:0 0 8px;color:var(--gold);font-family:var(--sans);font-size:9px;letter-spacing:.12em}
+.more-card h3{margin:0;color:var(--ink);font-family:var(--serif);font-weight:400;font-size:clamp(17px,1.5vw,21px);line-height:1.5}
+.more-copy{margin:10px 0 0;color:var(--muted);font-size:12.5px;line-height:1.85;letter-spacing:.02em}
 .meet-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,22px);margin-top:clamp(24px,4vh,40px)}
 .meet-card{padding:clamp(18px,2vw,24px);border:1px solid var(--line);border-radius:6px;background:rgba(5,12,26,.46);backdrop-filter:blur(10px)}
 .meet-num{margin:0 0 10px;color:var(--gold);font-family:Georgia,serif;font-size:20px;font-style:italic;line-height:1}
@@ -493,6 +511,13 @@ section{
 .after-timeline{margin-top:clamp(28px,4vh,44px)}
 .after-notes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2vw,22px);margin-top:clamp(24px,4vh,36px);color:var(--muted);font-size:13px;line-height:2;letter-spacing:.02em}
 .after-notes p{margin:0;padding-top:14px;border-top:1px solid var(--line-soft)}
+
+.winter-travel{display:grid;gap:14px}
+.winter-modes{display:flex;flex-wrap:wrap;gap:8px}
+.winter-mode{padding:7px 12px;border:1px solid var(--line);border-radius:999px;background:rgba(5,12,26,.35);color:var(--muted);font-family:var(--sans);font-size:9.5px;letter-spacing:.08em;line-height:1.6;cursor:pointer;backdrop-filter:blur(6px);transition:border-color .3s,background .3s,color .3s}
+.winter-mode:hover{border-color:rgba(255,210,156,.45);color:var(--ink)}
+.winter-mode.is-active{color:var(--gold);border-color:rgba(255,210,156,.55);background:rgba(255,210,156,.1)}
+.winter-ticket[hidden]{display:none}
 .winter-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:clamp(18px,2.8vw,34px);align-items:start;margin-top:clamp(24px,4vh,40px)}
 .winter-ticket{padding:clamp(18px,2vw,26px);border:1px solid var(--line);border-radius:8px;background:linear-gradient(160deg,rgba(12,28,44,.9),rgba(4,10,22,.75));box-shadow:0 20px 70px rgba(0,0,0,.25)}
 .winter-ticket-top{display:flex;justify-content:space-between;gap:12px;color:var(--gold);font-family:var(--sans);font-size:9.5px;letter-spacing:.18em}
@@ -632,6 +657,10 @@ section{
 .modal-kicker{color:var(--gold);font-family:var(--sans);font-size:10px;letter-spacing:.22em}
 .modal h2{margin:12px 0 10px;font-size:clamp(28px,4vw,46px);letter-spacing:.08em}
 .modal-lead{color:var(--muted);font-size:14px;line-height:1.9;max-width:38em}
+
+.egg-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.egg-item .egg-head b{display:inline-block}
+.egg-form{display:inline-block;padding:1px 7px;border:1px solid var(--line-soft);border-radius:999px;color:var(--dim);font-family:var(--sans);font-size:8px;line-height:1.6;letter-spacing:.08em}
 .egg-list{list-style:none;display:grid;gap:9px;margin:24px 0 0;padding:0}
 .egg-item{display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;padding:12px 14px;border:1px solid var(--line-soft);border-radius:4px;background:rgba(255,255,255,.02)}
 .egg-mark{color:rgba(255,220,180,.28);font-size:20px;line-height:1.3;transition:color .4s,text-shadow .4s}
@@ -830,6 +859,7 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
 
 @media (max-width:1000px){
   .meet-grid{grid-template-columns:1fr}
+  .more-grid{grid-template-columns:1fr}
   .winter-layout{grid-template-columns:1fr}
   .after-notes{grid-template-columns:1fr}
 }
@@ -911,7 +941,7 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
       <li><b>06</b> 到同济</li>
       <li><b>07</b> 2027</li>
     </ol>
-    <p class="scroll-hint reveal" style="--d:.48s">向下滚动，放映开始 <span aria-hidden="true">↓</span><small>页里藏着八颗星</small></p>
+    <p class="scroll-hint reveal" style="--d:.48s">向下滚动，放映开始 <span aria-hidden="true">↓</span><small>页里藏着十二颗星</small></p>
   </div>
 </section>
 
@@ -1048,7 +1078,7 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
     <header class="sec-head reveal">
       <p class="kicker">世界 · 下半年</p>
       <h2 id="world-2-title">抬头看，别眨眼</h2>
-      <p class="lead">下半年，天空和球场都很忙。</p>
+      <p class="lead">下半年，天空、球场和会场都很忙。</p>
     </header>
 
     <div class="filmstrip four" role="list">
@@ -1190,6 +1220,28 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
       </article>
     </div>
     <p class="swipe-hint">← 左右滑动，翻完这卷胶片 →</p>
+
+    <div class="more-events reveal" style="--d:.3s">
+      <p class="more-title">还有三件，也发生在 2026</p>
+      <div class="more-grid">
+        <article class="more-card">
+          <p class="more-meta">10 月 · 斯德哥尔摩</p>
+          <h3>诺贝尔奖，又一年</h3>
+          <p class="more-copy">10 月 5 日，2026 年诺贝尔奖公布生理学或医学奖，随后物理学、化学、文学、和平与经济学奖陆续揭晓。</p>
+        </article>
+        <article class="more-card">
+          <p class="more-meta">11 月 · 乌镇</p>
+          <h3>在乌镇，和 AI 约个会</h3>
+          <p class="more-copy">11 月 2 日至 5 日，2026 年世界互联网大会乌镇峰会在浙江乌镇举行；AI 与数智化是今年的关键词。</p>
+        </article>
+        <article class="more-card">
+          <p class="more-meta">11 月 · 上海</p>
+          <h3>进博会，第九年</h3>
+          <p class="more-copy">11 月 5 日至 10 日，第九届中国国际进口博览会在上海国家会展中心举行。</p>
+        </article>
+      </div>
+    </div>
+
     <p class="numbers-title reveal" style="--d:.32s">2026 · 年度数字</p>
     <div class="year-numbers reveal" style="--d:.38s" aria-label="2026 年度数字">
       <p><b>48</b><span>支球队</span><small>美加墨世界杯</small></p>
@@ -1198,7 +1250,7 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
       <p><b>27</b><span>年</span><small>欧洲再等一回</small></p>
       <p><b>1</b><span>颗首金</span><small>苏翊鸣的生日礼物</small></p>
     </div>
-    <p class="world-note reveal" style="--d:.44s">只剪了七格，剩下的都留在记忆里。</p>
+    <p class="world-note reveal" style="--d:.44s">只剪了十格，剩下的都留在记忆里。</p>
   </div>
 </section>
 
@@ -1352,7 +1404,7 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
       <p class="after-exam-title">考后 72 小时</p>
       <div class="after-exam-grid">
         <span><b>0 小时</b>交卷，合照，校门口堵成一团。</span>
-        <span><b>12 小时</b>烧烤店，谁都没提分数。</span>
+        <span><b>12 小时</b>回家，谁都没提分数。</span>
         <span><b>24 小时</b>睡到中午，醒来以为还要上早读。</span>
         <span><b>72 小时</b>开始学车、追剧、收拾书桌。</span>
       </div>
@@ -1381,7 +1433,7 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
       </div>
     </div>
 
-    <p class="big-copy reveal" style="--d:.08s">高考像一次分发。本溪市高级中学的同一间教室里，大家共用一块黑板、同一张课表；九月一到，同一张座位表被快递到了全国各地。有人在哈尔滨把羽绒服又穿了一年，有人在武汉嫌樱花季太短，有人在西安的城墙根下练听力，有人在成都的食堂里找本溪烧烤的平替。班级群从“明天交作业”变成“那边下雨了吗”，共享位置的小红点，从辽宁一路亮到广东。以前一到周末就愁去哪儿玩，现在随手点开一张照片，连当地向导都有了。</p>
+    <p class="big-copy reveal" style="--d:.08s">高考像一次分发。本溪市高级中学的同一间教室里，大家共用一块黑板、同一张课表；九月一到，同一张座位表被快递到了全国各地。有人在哈尔滨把羽绒服又穿了一年，有人在武汉嫌樱花季太短，有人在西安的城墙根下练听力，有人在成都的食堂里找东北菜的平替。班级群从“明天交作业”变成“那边下雨了吗”，共享位置的小红点，从辽宁一路亮到广东。以前一到周末就愁去哪儿玩，现在随手点开一张照片，连当地向导都有了。</p>
 
     <div class="map-layout">
       <div class="map-card reveal" style="--d:.16s">
@@ -1410,7 +1462,7 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
         <span><b>哈尔滨</b>下雪了，羽绒服还在身上。</span>
         <span><b>上海</b>还在下雨，出门记得带伞。</span>
         <span><b>广州</b>28℃，短袖还没收。</span>
-        <span><b>本溪</b>都回来没？烧烤店老地方。</span>
+        <span><b>本溪</b>都回来没？老地方见。</span>
       </div>
     </div>
 
@@ -1530,7 +1582,7 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
         <li><span class="tl-month">10</span><b>第一顿饭</b><small>本高的老同学，在同济门口碰头。</small></li>
         <li><span class="tl-month">11</span><b>工程实践</b><small>一起磨零件，也一起磨报告。</small></li>
         <li><span class="tl-month">12</span><b>跨年</b><small>把 2026 折成一封信。</small></li>
-        <li><span class="tl-month">01</span><b>寒假</b><small>2027.01，上海→本溪，烧烤店老地方。</small></li>
+        <li><span class="tl-month">01</span><b>寒假</b><small>2027.01，上海→本溪，老地方见。</small></li>
       </ol>
     </div>
 
@@ -1549,24 +1601,45 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
     <header class="sec-head reveal">
       <p class="kicker">寒假 · 2027 的第一站</p>
       <h2 id="winter-title">回本溪</h2>
-      <p class="lead">期末交卷，上海虹桥到本溪，高铁一路向北。行李箱里装着上海的风，也装着本溪的雪。</p>
+      <p class="lead">期末交卷，高铁一路向北，或者飞回沈阳再转一段。行李箱里装着上海的风，也装着本溪的雪。</p>
     </header>
 
     <div class="winter-layout">
-      <div class="winter-ticket reveal" style="--d:.1s">
-        <div class="winter-ticket-top"><span>WINTER RETURN</span><span>2027</span></div>
-        <div class="winter-route">
-          <div><small>FROM</small><b>上海虹桥</b><p>SHANGHAI HONGQIAO</p></div>
-          <span class="winter-arrow" aria-hidden="true">→</span>
-          <div><small>TO</small><b>本溪</b><p>BENXI</p></div>
+      <div class="winter-travel">
+        <div class="winter-modes reveal" style="--d:.06s" role="group" aria-label="回家的方式">
+          <button class="winter-mode is-active" type="button" data-mode="rail" aria-pressed="true">高铁 · 上海虹桥 → 本溪</button>
+          <button class="winter-mode" type="button" data-mode="air" aria-pressed="false">飞机 · 上海虹桥 → 沈阳桃仙</button>
         </div>
-        <div class="winter-meta">
-          <div><small>DATE</small><b>2027.01</b></div>
-          <div><small>SEAT</small><b>靠窗</b></div>
-          <div><small>GATE</small><b>检票口</b></div>
+        <div class="winter-ticket reveal" style="--d:.1s" id="winter-ticket-rail">
+          <div class="winter-ticket-top"><span>WINTER RETURN</span><span>2027</span></div>
+          <div class="winter-route">
+            <div><small>FROM</small><b>上海虹桥</b><p>SHANGHAI HONGQIAO</p></div>
+            <span class="winter-arrow" aria-hidden="true">→</span>
+            <div><small>TO</small><b>本溪</b><p>BENXI</p></div>
+          </div>
+          <div class="winter-meta">
+            <div><small>DATE</small><b>2027.01</b></div>
+            <div><small>SEAT</small><b>靠窗</b></div>
+            <div><small>GATE</small><b>检票口</b></div>
+          </div>
+          <p class="winter-ticket-note">学生票 · 寒假 · 回家的方向</p>
+          <div class="barcode" aria-hidden="true"></div>
         </div>
-        <p class="winter-ticket-note">学生票 · 寒假 · 回家的方向</p>
-        <div class="barcode" aria-hidden="true"></div>
+        <div class="winter-ticket reveal" style="--d:.1s" id="winter-ticket-air" hidden>
+          <div class="winter-ticket-top"><span>FLIGHT RETURN</span><span>2027</span></div>
+          <div class="winter-route">
+            <div><small>FROM</small><b>上海虹桥</b><p>SHANGHAI HONGQIAO</p></div>
+            <span class="winter-arrow" aria-hidden="true">✈</span>
+            <div><small>TO</small><b>沈阳桃仙</b><p>SHENYANG TAOXIAN</p></div>
+          </div>
+          <div class="winter-meta">
+            <div><small>DATE</small><b>2027.01</b></div>
+            <div><small>SEAT</small><b>经济舱</b></div>
+            <div><small>GATE</small><b>登机口</b></div>
+          </div>
+          <p class="winter-ticket-note">落地沈阳桃仙 · 再转高铁 40 分钟回本溪</p>
+          <div class="barcode" aria-hidden="true"></div>
+        </div>
       </div>
 
       <div class="winter-side">
@@ -1578,7 +1651,7 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
 
         <ul class="winter-list reveal" style="--d:.24s" aria-label="寒假清单">
           <li>回本溪高中门口看一眼</li>
-          <li>烧烤店老地方，先到先占座</li>
+          <li>老地方见，先到先占座</li>
           <li>睡到自然醒，醒来不用背单词</li>
           <li>把德语讲给家里人听，他们只会说“好”</li>
           <li>和高中同学吃一顿饭，把 2026 聊完</li>
@@ -1590,7 +1663,7 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
           <div class="winter-chat-body">
             <p><b>到哪了？</b></p>
             <p><b>快到沈阳了。</b></p>
-            <p><b>烧烤店占位了。</b></p>
+            <p><b>老地方占位了。</b></p>
           </div>
         </div>
       </div>
@@ -1669,7 +1742,7 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
 <section id="finale" class="finale" aria-labelledby="finale-title">
   <div class="finale-inner">
     <p class="kicker reveal">2026 → 2027 · 全片终</p>
-    <div class="year reveal" style="--d:.08s" aria-label="2026 到 2027">202<span class="slot"><span class="roll">6<br>7</span></span></div>
+    <div class="year reveal" style="--d:.08s" aria-label="2026 到 2027">202<span class="bump"><span class="six">6</span><span class="seven">7</span></span></div>
     <p class="finale-line reveal" style="--d:.16s">世界翻篇，日子继续。</p>
     <div class="wish">
       <h2 id="finale-title">新年快乐！</h2>
@@ -1694,8 +1767,8 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
 
     <div class="finale-eggs reveal" style="--d:.22s" id="finale-eggs" aria-live="polite">
       <p class="finale-eggs-title">彩蛋进度</p>
-      <p class="finale-eggs-line">未发现 <b id="finale-eggs-left">8</b> 颗</p>
-      <p class="finale-eggs-sub" id="finale-eggs-sub">已发现 0 / 8 · 打开寻星指南，看看它们藏在哪儿。</p>
+      <p class="finale-eggs-line">未发现 <b id="finale-eggs-left">12</b> 颗</p>
+      <p class="finale-eggs-sub" id="finale-eggs-sub">已发现 0 / 12 · 打开寻星指南，看看它们藏在哪儿。</p>
       <button class="finale-eggs-btn" id="finale-eggs-open" type="button">翻开寻星指南</button>
     </div>
     <p class="finale-note reveal" style="--d:.24s">这一年的镜头，到这里就放完了。下一年，继续。</p>
@@ -1708,7 +1781,7 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
 
 <footer class="site-footer">
   <span class="page-count" id="count">01 / 12</span>
-  <button class="egg-counter" id="egg-open" type="button" aria-haspopup="dialog" aria-controls="egg-modal"><span aria-hidden="true">✶</span> <span id="egg-count">0</span> / 8</button>
+  <button class="egg-counter" id="egg-open" type="button" aria-haspopup="dialog" aria-controls="egg-modal"><span aria-hidden="true">✶</span> <span id="egg-count">0</span> / 12</button>
   <button class="next-btn" id="next" type="button">往下读 <span aria-hidden="true">↓</span></button>
 </footer>
 
@@ -1717,22 +1790,22 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
 <div class="modal" id="egg-modal" role="dialog" aria-modal="true" aria-labelledby="egg-modal-title" hidden>
   <div class="modal-card" tabindex="-1">
     <button class="modal-close" id="egg-close" type="button" aria-label="关闭">×</button>
-    <p class="modal-kicker">EASTER EGGS · 八颗星</p>
-    <h2 id="egg-modal-title">八颗星</h2>
-    <p class="modal-lead" id="egg-modal-lead">它们藏在页面里。找到一颗，就点亮一颗；八颗都亮了，会解锁一个隐藏结局。</p>
+    <p class="modal-kicker">EASTER EGGS · 十二颗星</p>
+    <h2 id="egg-modal-title">十二颗星</h2>
+    <p class="modal-lead" id="egg-modal-lead">它们藏在页面里。找到一颗，就点亮一颗；十二颗都亮了，会解锁一个隐藏结局。</p>
     <ul class="egg-list" id="egg-list"></ul>
     <div class="modal-complete">
-      <h3>第 9 颗星</h3>
-      <p>八颗星都找到了。它们藏在封面、问号、倒计时、准考证、本溪的星图、同济的星图、公众号和下一部里。其实都是这一年里很容易错过的小事。第 9 颗星不在这页上——它在每个愿意继续好奇的人手里。新年快乐。</p>
+      <h3>第 13 颗星</h3>
+      <p>十二颗星都找到了。它们藏在封面、问号、倒计时、准考证、本溪的星图、同济的星图、公众号、下一部、键盘、双击、长按、上海那一站里。其实都是这一年里很容易错过的小事。第 13 颗星不在这页上——它在每个愿意继续好奇的人手里。新年快乐。</p>
     </div>
     <div class="modal-foot">
-      <span>还有一个小秘密：在键盘上敲 2027，会有事发生。</span>
+      <span>还有一个小秘密：在键盘上敲 2027 或 hallo，会有事发生。</span>
       <button class="modal-reset" id="egg-reset" type="button">把星星藏回去</button>
     </div>
   </div>
 </div>
 
-<!-- 第 9 颗星：如果你读到了这里，那就在心里给自己放一束烟花吧。2027 快乐。 -->
+<!-- 第 13 颗星：如果你读到了这里，那就在心里给自己放一束烟花吧。2027 快乐。 -->
 
 <script>
 (() => {
@@ -2522,6 +2595,22 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
   const ptHours = $('#pt-hours');
   const ptMins = $('#pt-mins');
   const ptSecs = $('#pt-secs');
+
+  function setWinterMode(mode) {
+    $$('.winter-mode').forEach((btn) => {
+      const on = btn.dataset.mode === mode;
+      btn.classList.toggle('is-active', on);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    const rail = $('#winter-ticket-rail');
+    const air = $('#winter-ticket-air');
+    if (rail) rail.hidden = mode !== 'rail';
+    if (air) air.hidden = mode !== 'air';
+  }
+  $$('.winter-mode').forEach((btn) => {
+    btn.addEventListener('click', () => setWinterMode(btn.dataset.mode));
+  });
+
   function updatePart() {
     let diff = Date.now() - partStart;
     if (diff < 0) diff = 0;
@@ -2566,7 +2655,7 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
     { id: 'chengdu', name: '成都', x: 51.84, y: 64.35, pos: 'right', unitLabel: '高校', unit: '川大 / 电子科大 / 西南交大 ……', quote: '微辣，是这边的客气。' },
     { id: 'wuhan', name: '武汉', x: 66.5, y: 63.41, pos: 'right', unitLabel: '高校', unit: '武大 / 华科 / 华中师大 ……', quote: '樱花季人太多，最后在食堂吃到了热干面。' },
     { id: 'nanjing', name: '南京', x: 72.57, y: 58.78, pos: 'left', unitLabel: '高校', unit: '南大 / 东南 / 南航 ……', quote: '梧桐叶落下来，像一场没做完的物理题。' },
-    { id: 'shanghai', name: '上海', x: 76.52, y: 59.97, pos: 'right', unitLabel: '高校', unit: '复旦 / 交大 / 同济 ……', quote: '江风很潮，便利店很多，想家的人学会了抢高铁票。' },
+    { id: 'shanghai', name: '上海', x: 76.52, y: 59.97, pos: 'right', unitLabel: '高校', unit: '复旦 / 交大 / 同济 ……', quote: '江风很潮，便利店很多，想家的人学会了抢高铁票。', egg: 'shanghai' },
     { id: 'xiamen', name: '厦门', x: 73.27, y: 77.25, pos: 'left', unitLabel: '高校', unit: '厦大 / 华侨大学 ……', quote: '第一次知道，十二月还能穿短袖。' },
     { id: 'guangzhou', name: '广州', x: 66.07, y: 81.63, pos: 'right', unitLabel: '高校', unit: '中山 / 华南理工 / 暨南 ……', quote: '早茶能从早上吃到中午，北方人第一次见这种阵仗。' },
     { id: 'tianjin', name: '天津', x: 68.84, y: 41.96, pos: 'bottom', unitLabel: '高校', unit: '南开 / 天大 / 天医 ……', quote: '煎饼果子加两个蛋，天津话自带相声腔。' },
@@ -2607,6 +2696,7 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
     btn.style.left = city.x + '%';
     btn.style.top = city.y + '%';
     if (isOrigin) btn.dataset.egg = 'map';
+    else if (city.egg) btn.dataset.egg = city.egg;
     btn.setAttribute('aria-label', isOrigin ? '本溪市高级中学，起点' : city.name + '，' + city.unit);
     const dot = document.createElement('i');
     dot.className = 'dot';
@@ -2862,16 +2952,20 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
      彩蛋
      ============================================================ */
   const EGG_DATA = {
-    cover: { title: '封面', hint: '封面的星光里', note: '第一颗星：2026 年的最后一页，从一颗星开始。' },
-    turn: { title: '问号', hint: '问号的背后', note: '第二颗星：问题后面是答案；答案后面，是一间教室。' },
-    countdown: { title: '倒计时', hint: '倒计时牌上的一点红', note: '第三颗星：倒计时会归零，日子会往前。' },
-    ticket: { title: '准考证', hint: '“绝密★启用前”', note: '第四颗星：绝密★启用前——这张卷子，只考一次。' },
-    map: { title: '星图', hint: '星图的原点', note: '第五颗星：班主任点名——都到齐了。' },
-    hub: { title: '同济', hint: '大学地图上的同济', note: '第六颗星：五湖四海，连到一处。' },
-    accounts: { title: '公众号', hint: '公众号名片上的星', note: '第七颗星：学校还在更新，群也没有散。' },
-    next: { title: '续集', hint: '片尾的下一部', note: '第八颗星：下一部《2027》，明年见。' }
+    cover: { title: '封面', form: '点击', hint: '封面的星光里', note: '第一颗星：2026 年的最后一页，从一颗星开始。' },
+    turn: { title: '问号', form: '点击', hint: '问号的背后', note: '第二颗星：问题后面是答案；答案后面，是一间教室。' },
+    countdown: { title: '倒计时', form: '点击', hint: '倒计时牌上的一点红', note: '第三颗星：倒计时会归零，日子会往前。' },
+    ticket: { title: '准考证', form: '点击', hint: '“绝密★启用前”', note: '第四颗星：绝密★启用前——这张卷子，只考一次。' },
+    map: { title: '星图', form: '点击', hint: '星图的原点', note: '第五颗星：班主任点名——都到齐了。' },
+    hub: { title: '同济', form: '点击', hint: '大学地图上的同济', note: '第六颗星：五湖四海，连到一处。' },
+    accounts: { title: '公众号', form: '点击', hint: '公众号名片上的星', note: '第七颗星：学校还在更新，群也没有散。' },
+    next: { title: '续集', form: '点击', hint: '片尾的下一部', note: '第八颗星：下一部《2027》，明年见。' },
+    hallo: { title: 'Hallo', form: '键盘', hint: '键盘上敲 hallo', note: '第九颗星：一句 Hallo，从四平路到本溪。' },
+    dbl: { title: '双击', form: '双击', hint: '双击 Hallo 之后的标题', note: '第十颗星：Hallo 之后，时间还在走。' },
+    hold: { title: '车票', form: '长按', hint: '长按寒假车票', note: '第十一颗星：这张车票，攥久一点。' },
+    shanghai: { title: '上海', form: '地图', hint: '高中地图上的上海那一站', note: '第十二颗星：上海那一站，藏着复旦、交大、同济。' }
   };
-  const EGG_ORDER = ['cover', 'turn', 'countdown', 'ticket', 'map', 'hub', 'accounts', 'next'];
+  const EGG_ORDER = ['cover', 'turn', 'countdown', 'ticket', 'map', 'hub', 'accounts', 'next', 'hallo', 'dbl', 'hold', 'shanghai'];
   const EGG_STORE = 'year-end-2026-eggs';
   const found = new Set();
   const eggList = $('#egg-list');
@@ -2912,15 +3006,21 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
       mark.setAttribute('aria-hidden', 'true');
       mark.textContent = '✶';
       const div = document.createElement('div');
+      const head = document.createElement('div');
+      head.className = 'egg-head';
       const b = document.createElement('b');
       b.textContent = EGG_DATA[id].title;
+      const form = document.createElement('span');
+      form.className = 'egg-form';
+      form.textContent = EGG_DATA[id].form || '点击';
+      head.append(b, form);
       const hint = document.createElement('p');
       hint.className = 'egg-hint';
       hint.textContent = '线索：' + EGG_DATA[id].hint;
       const note = document.createElement('p');
       note.className = 'egg-note';
       note.textContent = EGG_DATA[id].note;
-      div.append(b, hint, note);
+      div.append(head, hint, note);
       li.append(mark, div);
       eggList.append(li);
     });
@@ -2937,16 +3037,16 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
     if (finaleEggsLeft) finaleEggsLeft.textContent = String(remaining);
     if (finaleEggsSub) {
       finaleEggsSub.textContent = remaining === 0
-        ? '八颗星都亮了，没有未发现的彩蛋。'
+        ? '十二颗星都亮了，没有未发现的彩蛋。'
         : '已发现 ' + found.size + ' / ' + EGG_ORDER.length + ' · 打开寻星指南，看看它们藏在哪儿。';
     }
     if (finaleEggsOpen) finaleEggsOpen.hidden = remaining === 0;
     eggOpen.classList.toggle('complete', found.size === EGG_ORDER.length);
     modal.classList.toggle('complete', found.size === EGG_ORDER.length);
-    modalTitle.textContent = found.size === EGG_ORDER.length ? '八颗星，都亮了' : '八颗星';
+    modalTitle.textContent = found.size === EGG_ORDER.length ? '十二颗星，都亮了' : '十二颗星';
     modalLead.textContent = found.size === EGG_ORDER.length
-      ? '八颗星都找到了。隐藏结局已经解锁，往下看。'
-      : '它们藏在页面里。找到一颗，就点亮一颗；八颗都亮了，会解锁一个隐藏结局。';
+      ? '十二颗星都找到了。隐藏结局已经解锁，往下看。'
+      : '它们藏在页面里。找到一颗，就点亮一颗；十二颗都亮了，会解锁一个隐藏结局。';
     endingLink.hidden = found.size !== EGG_ORDER.length;
     if (found.has('turn')) $('#turn').classList.add('answered');
   }
@@ -3024,7 +3124,7 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
       $$('[data-egg="' + id + '"]').forEach((el) => el.classList.remove('found'));
     });
     updateEggUI();
-    toast('八颗星又藏回去了。');
+    toast('十二颗星又藏回去了。');
   });
 
   document.addEventListener('click', (e) => {
@@ -3035,6 +3135,22 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
     }
     const egg = e.target.closest('[data-egg]');
     if (egg) findEgg(egg.dataset.egg);
+  });
+
+  /* ============================================================
+     彩蛋：双击 / 长按
+     ============================================================ */
+  const afterTitle = $('#after-encounter-title');
+  if (afterTitle) afterTitle.addEventListener('dblclick', () => findEgg('dbl'));
+  $$('.winter-ticket').forEach((ticket) => {
+    let holdTimer = 0;
+    const startHold = () => {
+      window.clearTimeout(holdTimer);
+      holdTimer = window.setTimeout(() => findEgg('hold'), 700);
+    };
+    const endHold = () => window.clearTimeout(holdTimer);
+    ticket.addEventListener('pointerdown', startHold);
+    ['pointerup', 'pointerleave', 'pointercancel'].forEach((ev) => ticket.addEventListener(ev, endHold));
   });
 
   /* ============================================================
@@ -3054,6 +3170,7 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
       } else if (buffer.endsWith('hallo')) {
         toast('Hallo! Guten Tag.');
         sky.celebrate(1);
+        findEgg('hallo');
       }
     }
     if (!modal.hidden) return;
