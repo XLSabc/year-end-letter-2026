@@ -505,6 +505,25 @@ section{
 .month-world span{color:var(--gold)}
 .month-ours{margin-top:12px;padding-top:10px;border-top:1px solid var(--line-soft);color:#f0e2cd}
 .month-ours span{color:var(--dim)}
+
+.clubs-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.2vw,28px);margin-top:clamp(24px,4vh,38px);align-items:start}
+.club-card{padding:clamp(20px,2.2vw,30px);border:1px solid var(--line);border-radius:6px;background:rgba(5,12,26,.46);backdrop-filter:blur(10px)}
+.club-head{display:flex;align-items:flex-start;gap:12px}
+.club-badge{display:inline-flex;align-items:center;justify-content:center;min-width:46px;height:46px;border:1px solid rgba(255,210,156,.35);border-radius:6px;background:rgba(255,210,156,.08);color:var(--gold);font-family:var(--sans);font-size:10px;letter-spacing:.12em;flex:0 0 auto}
+.club-kicker{margin:0 0 4px;color:var(--dim);font-family:var(--sans);font-size:9px;letter-spacing:.14em;line-height:1.6}
+.club-card h3{margin:0;color:var(--ink);font-family:var(--serif);font-weight:400;font-size:clamp(22px,2.2vw,30px);line-height:1.4;letter-spacing:.02em}
+.club-date{margin:16px 0 0;color:var(--gold);font-family:var(--sans);font-size:10px;line-height:1.7;letter-spacing:.1em}
+.club-copy{margin:12px 0 0;color:var(--muted);font-size:13px;line-height:1.95;letter-spacing:.02em}
+.club-quote{margin:16px 0 0;padding-left:14px;border-left:1px solid rgba(255,210,156,.4);color:#f0e2cd;font-family:var(--serif);font-size:15px;line-height:1.8}
+.club-list{margin:14px 0 0;padding:0;list-style:none;display:grid;gap:6px}
+.club-list li{position:relative;padding-left:15px;color:var(--muted);font-size:12px;line-height:1.8}
+.club-list li::before{content:"";position:absolute;left:0;top:.82em;width:5px;height:1px;background:var(--gold)}
+.club-groups{display:grid;gap:10px;margin-top:16px}
+.club-group{padding-left:14px;border-left:1px solid var(--line)}
+.club-group h4{margin:0;color:var(--ink);font-family:var(--serif);font-weight:400;font-size:17px;letter-spacing:.02em}
+.club-group p{margin:4px 0 0;color:var(--muted);font-size:12px;line-height:1.8}
+.club-goal{margin:16px 0 0;padding:12px 14px;border:1px solid var(--line-soft);border-radius:4px;background:rgba(255,210,156,.04);color:#f0e2cd;font-size:12px;line-height:1.85}
+.club-source{margin:14px 0 0;color:var(--dim);font-family:var(--sans);font-size:9px;line-height:1.7;letter-spacing:.04em}
 .summary-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.4vw,28px);margin-top:clamp(26px,4vh,42px)}
 .summary-card{padding:clamp(20px,2.2vw,28px);border:1px solid var(--line);border-radius:6px;background:rgba(5,12,26,.46);backdrop-filter:blur(10px)}
 .summary-num{margin:0 0 10px;color:var(--gold);font-family:Georgia,serif;font-size:20px;font-style:italic;line-height:1}
@@ -883,6 +902,7 @@ html.large-type .stage-copy .stage p{font-size:16px;line-height:2}
 @media (max-width:1000px){
   .meet-grid{grid-template-columns:1fr}
   .summary-grid{grid-template-columns:1fr}
+  .clubs-grid{grid-template-columns:1fr}
   .months-grid{grid-template-columns:1fr}
   .more-grid{grid-template-columns:1fr}
   .winter-layout{grid-template-columns:1fr}
@@ -1083,6 +1103,7 @@ html:has(#contents[open]){overflow:hidden}
   <button type="button" data-target="highschool" aria-label="从本溪出发"><span>从本溪</span></button>
   <button type="button" data-target="university" aria-label="到同济"><span>到同济</span></button>
   <button type="button" data-target="after-encounter" aria-label="Hallo 之后"><span>之后</span></button>
+  <button type="button" data-target="clubs" aria-label="课堂之外"><span>课外</span></button>
   <button type="button" data-target="winter" aria-label="寒假回本溪"><span>寒假</span></button>
   <button type="button" data-target="accounts" aria-label="公众号"><span>公众号</span></button>
   <button type="button" data-target="months" aria-label="十二个月"><span>月历</span></button>
@@ -1128,7 +1149,7 @@ html:has(#contents[open]){overflow:hidden}
     <p class="kicker reveal">12.31　/　年度放映 <button class="egg egg-star" type="button" data-egg="cover" aria-label="一颗藏在封面的星">✶</button></p>
     <h1 class="hero-year reveal" style="--d:.08s">2026</h1>
     <h2 id="cover-title" class="reveal" style="--d:.16s">这一年，从出发到相遇</h2>
-    <p class="lead reveal" style="--d:.24s">从本溪出发，在同济相遇。</p>
+    <p class="lead reveal" style="--d:.24s">从本溪的课桌出发，在四平路的秋天相遇。</p>
     <div class="countdown-wrap reveal" style="--d:.32s">
       <p class="countdown-label" id="cd-label">距离 2027 年 1 月 1 日 · 北京时间</p>
       <div class="countdown" aria-hidden="true">
@@ -1154,7 +1175,7 @@ html:has(#contents[open]){overflow:hidden}
     <header class="sec-head reveal">
       <p class="kicker">世界 · 上半年</p>
       <h2 id="world-1-title">从雪场到月球</h2>
-      <p class="lead">二月看雪，四月看月亮。等到六月，世界杯的开场哨和高考的结束铃，只隔了两天。</p>
+      <p class="lead">二月看雪，四月抬头看月亮；六月，世界杯的开场哨与高考的结束铃，只隔两天。</p>
     </header>
 
     <div class="filmstrip" role="list">
@@ -1281,7 +1302,7 @@ html:has(#contents[open]){overflow:hidden}
     <header class="sec-head reveal">
       <p class="kicker">世界 · 下半年</p>
       <h2 id="world-2-title">抬头看，别眨眼</h2>
-      <p class="lead">七月的决赛踢进加时，八月的白天突然暗了下来。再往后，镜头从名古屋转回中国。</p>
+      <p class="lead">七月的决赛踢进加时，八月的白昼忽然暗下来；再往后，镜头从名古屋转回中国。</p>
     </header>
 
     <div class="filmstrip four" role="list">
@@ -1453,7 +1474,7 @@ html:has(#contents[open]){overflow:hidden}
       <p><b>27</b><span>年</span><small>欧洲再等一回</small></p>
       <p><b>1</b><span>颗首金</span><small>苏翊鸣的生日礼物</small></p>
     </div>
-    <p class="world-note reveal" style="--d:.44s">只剪了十格，剩下的都留在记忆里。</p>
+    <p class="world-note reveal" style="--d:.44s">胶片只剪了十格，其余的都留在记忆里。</p>
   </div>
 </section>
 
@@ -1463,7 +1484,7 @@ html:has(#contents[open]){overflow:hidden}
   <div class="inner">
     <p class="kicker reveal">镜头转回教室</p>
     <h2 id="turn-title" class="reveal" style="--d:.08s">那我们呢<button class="q-egg" type="button" data-egg="turn" aria-label="问号背后">？</button></h2>
-    <p class="turn-lead reveal" style="--d:.16s"><strong>同一个年份，另一条时间线。</strong><br>从二月的百日倒计时，到八月的大学新学期。</p>
+    <p class="turn-lead reveal" style="--d:.16s"><strong>同一个年份，另一条时间线。</strong><br>从二月的百日倒计时，走到八月的大学新学期。</p>
     <p class="turn-meta reveal" style="--d:.22s">本溪　／　上海</p>
     <div class="keywords reveal" style="--d:.24s" aria-label="世界与我们的关键词">
       <p><span>世界</span><b>雪</b><b>月</b><b>球</b><b>冠</b><b>影</b><b>火</b><b>翼</b></p>
@@ -1491,19 +1512,19 @@ html:has(#contents[open]){overflow:hidden}
 
       <div class="stage-copy reveal" style="--d:.12s">
         <div class="stage show" data-stage="0">
-          <p class="kicker">二月 · 百日</p><h2>距高考一百天</h2><p>2 月 27 日，距 6 月 7 日还有整整一百天。高三的最后一个学期，跨过春天，延伸到初夏。</p><div class="tags"><span class="tag">百日</span><span class="tag">倒计时</span><span class="tag">开学</span></div>
+          <p class="kicker">二月 · 百日</p><h2>距高考一百天</h2><p>2 月 27 日，高考倒计时落在 100 天。最后一个学期从这里出发，跨过春天，走到初夏。</p><div class="tags"><span class="tag">百日</span><span class="tag">倒计时</span><span class="tag">开学</span></div>
         </div>
         <div class="stage" data-stage="1" aria-hidden="true">
-          <p class="kicker">春季 · 复习</p><h2>从单科到综合</h2><p>春季复习逐渐从章节转向整卷。学科之间有不同的解题方法，模拟考试还多了一项共同的要求——分配时间。</p><div class="tags"><span class="tag">模拟考试</span><span class="tag">综合训练</span><span class="tag">查漏补缺</span></div>
+          <p class="kicker">春季 · 复习</p><h2>从单科到综合</h2><p>复习从章节走向整卷，模拟考悄悄多了一道共同的题：把时间分给每一科。</p><div class="tags"><span class="tag">模拟考试</span><span class="tag">综合训练</span><span class="tag">查漏补缺</span></div>
         </div>
         <div class="stage" data-stage="2" aria-hidden="true">
-          <p class="kicker">五月 · 成人礼</p><h2>十八而志</h2><p>本溪市高级中学举行 2026 届高三成人礼。成年与毕业，两个人生节点，在这个学期相继到来。</p><div class="tags"><span class="tag">成人礼</span><span class="tag">青春</span><span class="tag">责任</span></div>
+          <p class="kicker">五月 · 成人礼</p><h2>十八而志</h2><p>本溪高中 2026 届高三成人礼；成年与毕业这两个节点，在同一个学期里先后抵达。</p><div class="tags"><span class="tag">成人礼</span><span class="tag">青春</span><span class="tag">责任</span></div>
         </div>
         <div class="stage" data-stage="3" aria-hidden="true">
-          <p class="kicker">六月 · 最后一周</p><h2>六月的第一周</h2><p>从百日到个位数，高中阶段最后一轮复习接近尾声。接下来的三天，同一届考生将按不同的选科组合完成考试。</p><div class="tags"><span class="tag">统考</span><span class="tag">首选科目</span><span class="tag">再选科目</span></div>
+          <p class="kicker">六月 · 最后一周</p><h2>六月的第一周</h2><p>倒计时从三位数走到个位数，最后一轮复习收尾。接下来的三天，同一届考生带着不同的选科组合，走进各自的考场。</p><div class="tags"><span class="tag">统考</span><span class="tag">首选科目</span><span class="tag">再选科目</span></div>
         </div>
         <div class="stage" data-stage="4" aria-hidden="true">
-          <p class="kicker">6 月 6 日 · 考前</p><h2>明天，高考</h2><p>6 月 7 日上午，语文开考。到 6 月 9 日傍晚，辽宁省本年度高考的全部科目结束。</p><div class="tags"><span class="tag">六月</span><span class="tag">高考</span><span class="tag">毕业</span></div>
+          <p class="kicker">6 月 6 日 · 考前</p><h2>明天，高考</h2><p>6 月 7 日上午，语文开考；6 月 9 日傍晚，最后一场收卷。辽宁省这一届的高考，就此结束。</p><div class="tags"><span class="tag">六月</span><span class="tag">高考</span><span class="tag">毕业</span></div>
         </div>
       </div>
     </div>
@@ -1516,7 +1537,7 @@ html:has(#contents[open]){overflow:hidden}
     <header class="sec-head reveal">
       <p class="kicker">六月 · 高考</p>
       <h2 id="gaokao-title">六月，交卷</h2>
-      <p class="lead">6 月 7 日至 9 日，辽宁高考历时三天。6 月 9 日 18 时 15 分，最后一场考试结束。</p>
+      <p class="lead">6 月 7 日至 9 日，辽宁高考三日；6 月 9 日 18 时 15 分，最后一场收卷。</p>
     </header>
 
     <div class="exam-layout">
@@ -1615,14 +1636,14 @@ html:has(#contents[open]){overflow:hidden}
       </div>
     </div>
 
-    <p class="big-copy reveal" style="--d:.08s">2026 年夏天，本溪市高级中学迎来又一届毕业生。从辽宁到更远的省份，从东北平原到东南沿海，不同的高校与专业，延展出一届同学各自的方向。</p>
+    <p class="big-copy reveal" style="--d:.08s">2026 年夏天，本溪市高级中学又送走一届毕业生。不同的城市与专业，把同一间教室里的名字，送往天南海北。</p>
 
     <div class="map-layout">
       <div class="map-card reveal" style="--d:.16s">
         <div class="map" id="map">
           <svg class="routes" id="routes" viewBox="0 0 1000 700" preserveAspectRatio="none" aria-hidden="true"></svg>
         </div>
-        <p class="map-hint">点选城市查看高校，点本溪重播全图。城市与高校仅为示例，不代表实际录取去向。</p>
+        <p class="map-hint">点一座城，看它连接的高校；点本溪，让所有线重新亮起。城市与高校仅为示例，不代表实际录取去向。</p>
         <div class="map-legend"><span><i class="lg-origin"></i>本溪市高级中学</span><span><i class="lg-city"></i>各地高校</span></div>
         <p class="map-fallback">100 座城市 · 34 个省级地区 · 233 条高校及校区示例</p>
       </div>
@@ -1637,7 +1658,7 @@ html:has(#contents[open]){overflow:hidden}
       </aside>
     </div>
 
-    <p class="pullquote reveal">同一届毕业生，不同的大学坐标。</p>
+    <p class="pullquote reveal">同一间教室出发，去往各自的远方。</p>
   </div>
 </section>
 
@@ -1651,7 +1672,7 @@ html:has(#contents[open]){overflow:hidden}
 
     <div class="uni-layout">
       <div class="uni-copy reveal" style="--d:.08s">
-        <p class="big-copy">同年夏末，另一张地图从全国各地连向上海。8 月 29 日，同济大学中德工程学院迎来 262 名本科新生。自此，2026 也有了第二重含义——从高中毕业的年份，成为大学入学的年级。后来，走廊那头一声“Wang Dali”，就知道是自己人。</p>
+        <p class="big-copy">同年夏末，另一张地图从全国各地连向上海。8 月 29 日，同济大学中德工程学院迎来 262 名本科新生。于是，2026 有了两重身份：既是高中毕业的年份，也是大学入学的年级。后来，走廊那头一声“Wang Dali”，就知道是自己人。</p>
         <p class="pullquote">同舟共济，zusammen.</p>
         <p class="uni-timeline-title">2026 秋 · 大一上</p>
         <ol class="uni-timeline" aria-label="大一上学期时间线">
@@ -1675,7 +1696,7 @@ html:has(#contents[open]){overflow:hidden}
           <div class="uni-map" id="uni-map" role="group" aria-label="从全国各地到同济大学中德工程学院的连线图">
             <svg class="routes" id="uni-routes" viewBox="0 0 1000 700" preserveAspectRatio="none" aria-hidden="true"></svg>
           </div>
-          <p class="uni-map-hint">点选出发地查看路线，点同济重播全图。连线仅作示意，不代表实际生源分布。</p>
+          <p class="uni-map-hint">点一座出发地，看它通往四平路的线；点同济，让全图重新亮起。连线仅作示意，不代表实际生源分布。</p>
           <div class="uni-map-foot"><span>同济大学中德工程学院</span><div class="barcode" aria-hidden="true"></div></div>
         </div>
 
@@ -1701,7 +1722,7 @@ html:has(#contents[open]){overflow:hidden}
     <header class="sec-head reveal">
       <p class="kicker">Hallo 之后 · 2026 → 2027</p>
       <h2 id="after-encounter-title">Hallo 之后</h2>
-      <p class="lead">从高中到大学，课程、校园与同学关系都在变化。两张地图上的连线，也把“同届”和“同级”连在了一起。</p>
+      <p class="lead">课表换了，校园换了，身边的人也换了一批；两张地图上的连线，把“同届”与“同级”接在一起。</p>
     </header>
 
     <div class="countdown-wrap hallo-timer reveal" style="--d:.28s">
@@ -1721,7 +1742,7 @@ html:has(#contents[open]){overflow:hidden}
       <article class="meet-card reveal" style="--d:.1s">
         <p class="meet-num">01</p>
         <h3>同届</h3>
-        <p>“届”以毕业年份为标记。2026 届，连接着同一年从本高毕业的同学。</p>
+        <p>“届”说的是毕业年份。2026 届，是同一年从本高走出来的人。</p>
         <div class="meet-chips" aria-label="去向图覆盖范围">
           <span>100 座示例城市</span><span>34 个省级地区</span><span>233 条高校及校区示例</span>
         </div>
@@ -1730,7 +1751,7 @@ html:has(#contents[open]){overflow:hidden}
       <article class="meet-card reveal" style="--d:.18s">
         <p class="meet-num">02</p>
         <h3>同级</h3>
-        <p>“级”以入学年份为标记。来自不同地区的 262 名新生，组成中德工程学院本科 2026 级。宿舍里住着四个人；大学室友来自各地。</p>
+        <p>“级”说的是入学年份。262 名新生从不同地方来，成为中德工程学院本科 2026 级；宿舍里住着四个人，大学室友来自各地。</p>
         <div class="meet-chips" aria-label="地图可选地区">
           <span>东北</span><span>华北</span><span>华东</span><span>华中</span><span>华南</span><span>西南</span><span>西北</span><span>港澳台</span>
         </div>
@@ -1739,7 +1760,7 @@ html:has(#contents[open]){overflow:hidden}
       <article class="meet-card reveal" style="--d:.26s">
         <p class="meet-num">03</p>
         <h3>同年</h3>
-        <p>从 6 月 9 日辽宁高考结束，到 8 月 29 日学院新生报到，相隔 81 天。</p>
+        <p>6 月 9 日高考结束，8 月 29 日报到；中间只隔 81 天。</p>
         <p class="meet-quote">2026 届　→　2026 级</p>
       </article>
     </div>
@@ -1747,15 +1768,80 @@ html:has(#contents[open]){overflow:hidden}
     <div class="after-timeline reveal" style="--d:.34s">
       <p class="meet-timeline-title">第一学期</p>
       <ol class="meet-timeline">
-        <li><span class="tl-month">08.29</span><b>报到</b><small>2026 级本科新生入学。</small></li>
-        <li><span class="tl-month">10</span><b>语言学习</b><small>德语语音、词汇与基础语法。</small></li>
-        <li><span class="tl-month">11</span><b>工程实践</b><small>金属加工、数控技术与工程制图。</small></li>
+        <li><span class="tl-month">08.29</span><b>报到</b><small>2026 级本科新生入学，四平路多了 262 个名字。</small></li>
+        <li><span class="tl-month">10</span><b>语言学习</b><small>从语音、词汇，到第一句完整的德语。</small></li>
+        <li><span class="tl-month">11</span><b>工程实践</b><small>金属加工、数控技术与工程制图，手上的功夫。</small></li>
         <li><span class="tl-month">12</span><b>跨年</b><small>把 2026 折成一封信。</small></li>
-        <li><span class="tl-month">01</span><b>寒假</b><small>第一学期收尾，寒假将至。</small></li>
+        <li><span class="tl-month">01</span><b>寒假</b><small>第一学期收尾，寒假在望。</small></li>
       </ol>
     </div>
 
-    <p class="pullquote reveal">同一个年份，既是毕业，也是入学。</p>
+    <p class="pullquote reveal">同一个年份，一半是毕业，一半是入学。</p>
+  </div>
+</section>
+
+<!-- ================= 课堂之外 ================= -->
+<section id="clubs" aria-labelledby="clubs-title">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <p class="kicker">2026 · 社团与项目</p>
+      <h2 id="clubs-title">课堂之外</h2>
+      <p class="lead">课堂之外，时间被另一些事填满：一群人在招协，把“让更多高中学子走进同济”拆成具体的工作；一群来自全国各地的学生，在未名词典里替说不清的感受找名字。</p>
+    </header>
+
+    <div class="clubs-grid">
+      <article class="club-card reveal" style="--d:.1s">
+        <div class="club-head">
+          <span class="club-badge">招协</span>
+          <div>
+            <p class="club-kicker">同济大学招生协会</p>
+            <h3>让更多优秀的高中学子走进同济</h3>
+          </div>
+        </div>
+        <p class="club-date">2026.11.01 · 2026—2027 学年秋季全员大会</p>
+        <p class="club-copy">十一月的第一个下午，协会全体成员与各届骨干代表到场。往届骨干留下寄语，新学年的名字在屏幕上一一亮相，合影把这一刻留住；社团概况、部门介绍、部门互动、绩效考核方案讲解，随后一项项展开。</p>
+        <p class="club-copy">招协创于 2018 年，隶属于同济大学本科生院招生办公室，直接服务于学校本科招生工作。过去一年，协会主办了上海高校人才培养工作交流论坛、同济大学—上海大学校际人才培养交流会；“招招有济”公众号持续更新，每周的“同济星火”与节气节日海报，也一期不落。</p>
+        <p class="club-copy">它同时运营“同济招生”和“招招有济”两个公众号：“同济招生”是学校本科招生的官方窗口，“招招有济”是招协自主创建的社团公众号。每年春秋两季，招协在百团大战和招新群里与新成员见面；招生宣传片的拍摄与制作、招生办各平台账号的运营，背后都有学生成员的身影。</p>
+        <p class="club-quote">“招协的事需要一届一届接着做；在具体任务里积累经验，在协作中建立信任。”</p>
+        <ul class="club-list">
+          <li>部门：招生活动部、新媒体宣传部、综合管理部、嘉定工作部</li>
+          <li>互动：套圈挑战、“人生大富翁”</li>
+          <li>绩效考核：积分制，按月记录、学期汇总</li>
+        </ul>
+        <p class="club-source">据“同济招生”“招招有济”公众号公开资料及 2026.11 推文整理；大会以“旧枝扶新芽，长风送远帆”作结。</p>
+      </article>
+
+      <article class="club-card reveal" style="--d:.18s">
+        <div class="club-head">
+          <span class="club-badge">未名</span>
+          <div>
+            <p class="club-kicker">The Unnamed Dictionary</p>
+            <h3>为说不清的感受，造一个词</h3>
+          </div>
+        </div>
+        <p class="club-date">2026 年冬 · 项目成员招募</p>
+        <p class="club-copy">未名词典是一个由来自全国各地的学生共同组成的跨学科创作项目，灵感来自《莫名悲伤词典》（The Dictionary of Obscure Sorrows）。它想替那些明明有感受、却找不到恰当词语的时刻，收集、创造、定义一个个词；词条可以来自日常生活、文学作品和其他语言，也可以自己创造，定义可以严谨，也可以诗意、幽默。</p>
+        <p class="club-quote">“你有没有过这样的时刻：明明有一种感受，却找不到一个恰当的词来形容它？”</p>
+        <div class="club-groups">
+          <div class="club-group">
+            <h4>文学编辑组</h4>
+            <p>收集有趣的词语、体验和灵感，为尚未被命名的体验创造新词，写下定义、例句与故事。目前最需要人。</p>
+          </div>
+          <div class="club-group">
+            <h4>技术开发组</h4>
+            <p>把词典的构想做成可用的数字产品：一个网站，以及未来的 APP、小程序。</p>
+          </div>
+          <div class="club-group">
+            <h4>艺术设计组</h4>
+            <p>让每个词有自己的样子：网站与 UI 设计，词条插画、摄影，以及实体词典的版式、装帧与印刷。</p>
+          </div>
+        </div>
+        <p class="club-goal">它想长成的样子：一个可以浏览、搜索、随机发现、提交词条的词典网站；一个 APP / 小程序；一本正式出版的实体词典。</p>
+        <p class="club-source">据“未名词典编辑部”群内项目成员招募信息整理。</p>
+      </article>
+    </div>
+
+    <p class="pullquote reveal">一个把同济讲给更多人听，一个把说不清的感受写成词。</p>
   </div>
 </section>
 
@@ -1765,7 +1851,7 @@ html:has(#contents[open]){overflow:hidden}
     <header class="sec-head reveal">
       <p class="kicker">寒假 · 2027 的第一站</p>
       <h2 id="winter-title">回本溪</h2>
-      <p class="lead">2027 年的第一个寒假，返乡路线从各地高校延伸至家乡。以上海至本溪为例，可选择铁路，或经沈阳换乘。</p>
+      <p class="lead">2027 年的第一个寒假，回家的路线从各地高校铺向家乡。以上海到本溪为例，可以沿铁路一路向北，也可以飞回沈阳，再换一程。</p>
     </header>
 
     <div class="winter-layout">
@@ -1801,7 +1887,7 @@ html:has(#contents[open]){overflow:hidden}
             <div><small>SEAT</small><b>经济舱</b></div>
             <div><small>GATE</small><b>登机口</b></div>
           </div>
-          <p class="winter-ticket-note">抵达沈阳桃仙 · 经沈阳换乘前往本溪</p>
+          <p class="winter-ticket-note">抵达沈阳桃仙 · 换乘高铁回本溪</p>
           <div class="barcode" aria-hidden="true"></div>
         </div>
       </div>
@@ -1814,8 +1900,8 @@ html:has(#contents[open]){overflow:hidden}
         </div>
 
         <div class="after-notes reveal">
-          <p>两张地图在寒假调转方向。秋天的出发地，成为冬天的目的地。</p>
-          <p>上海与本溪之间的线路为示意，具体班次以实际运营信息为准。</p>
+          <p>两张地图在寒假调转方向：秋天的出发地，成了冬天的目的地。</p>
+          <p>线路仅作示意，具体班次以实际运营信息为准。</p>
         </div>
       </div>
     </div>
@@ -1829,7 +1915,7 @@ html:has(#contents[open]){overflow:hidden}
     <header class="sec-head reveal">
       <p class="kicker">公众号 · 检索 2026</p>
       <h2 id="accounts-title">公众号里的我们</h2>
-      <p class="lead">春季开学、成人礼、大学迎新与开学典礼。两所学校的四篇推文，记录了从毕业年级到入学年级的转换。</p>
+      <p class="lead">春季开学、成人礼、大学迎新与开学典礼——两所学校的四篇推文，夹在从毕业年级到入学年级的这一页里。</p>
     </header>
 
     <div class="accounts-grid">
@@ -1842,7 +1928,7 @@ html:has(#contents[open]){overflow:hidden}
           </div>
           <button class="egg egg-star" type="button" data-egg="accounts" aria-label="藏在公众号名片上的星">✶</button>
         </div>
-        <p class="account-desc">本溪市高级中学官方公众平台。</p>
+        <p class="account-desc">本溪市高级中学官方公众平台；从开学典礼到成人礼，2026 届的春天在这里留档。</p>
         <div class="article-list">
           <article class="article-entry">
             <p class="article-meta"><time datetime="2026-03">2026.03</time><span>春季开学典礼</span></p>
@@ -1867,7 +1953,7 @@ html:has(#contents[open]){overflow:hidden}
             <p>官方公众号 · 上海杨浦</p>
           </div>
         </div>
-        <p class="account-desc">同济大学中德工程学院官方公众号，发布学院权威信息、展示学院师生风采。</p>
+        <p class="account-desc">同济大学中德工程学院官方公众号；学院信息、师生故事与新生报到，都在这里发布。</p>
         <div class="article-list">
           <article class="article-entry">
             <p class="article-meta"><time datetime="2026-08-29">2026.08.29</time><span>2026级本科新生报到</span></p>
@@ -1894,69 +1980,69 @@ html:has(#contents[open]){overflow:hidden}
     <header class="sec-head reveal">
       <p class="kicker">2026 · 月历</p>
       <h2 id="months-title">十二个月</h2>
-      <p class="lead">同一年里，世界大事与升学进程并行。按月份对照，从一月读到十二月。</p>
+      <p class="lead">同一年里，世界在远处翻页，我们在近处赶路。把十二个月并排放好，从一月读到十二月。</p>
     </header>
 
     <div class="months-grid">
       <article class="month-card reveal" style="--d:0.050s">
         <div class="month-head"><b>01</b><span>2026</span></div>
         <p class="month-world"><span>世界</span>1 月 31 日，莱巴金娜逆转萨巴伦卡，首夺澳网女单冠军。</p>
-        <p class="month-ours"><span>校园</span>高三上学期进入期末阶段。</p>
+        <p class="month-ours"><span>我们</span>高三上学期收尾；期末之后，是寒假。</p>
       </article>
       <article class="month-card reveal" style="--d:0.075s">
         <div class="month-head"><b>02</b><span>2026</span></div>
         <p class="month-world"><span>世界</span>米兰-科尔蒂纳冬奥会开幕。</p>
-        <p class="month-ours"><span>校园</span>2 月 27 日，距高考 100 天。</p>
+        <p class="month-ours"><span>我们</span>2 月 27 日，高考倒计时落在 100 天。</p>
       </article>
       <article class="month-card reveal" style="--d:0.100s">
         <div class="month-head"><b>03</b><span>2026</span></div>
         <p class="month-world"><span>世界</span>3 月 6 日，冬残奥会在维罗纳开幕。这项赛事迎来五十周年。</p>
-        <p class="month-ours"><span>校园</span>本溪市高级中学举行春季开学典礼。</p>
+        <p class="month-ours"><span>我们</span>初春，本溪高中的开学典礼翻开高三下学期。</p>
       </article>
       <article class="month-card reveal" style="--d:0.125s">
         <div class="month-head"><b>04</b><span>2026</span></div>
         <p class="month-world"><span>世界</span>阿耳忒弥斯 2 号完成载人绕月飞行。4 月 24 日，中国航天日迎来设立十周年。</p>
-        <p class="month-ours"><span>校园</span>模拟考试与高考综合复习。</p>
+        <p class="month-ours"><span>我们</span>模考与综合复习轮番上场，错题本越写越厚。</p>
       </article>
       <article class="month-card reveal" style="--d:0.150s">
         <div class="month-head"><b>05</b><span>2026</span></div>
         <p class="month-world"><span>世界</span>5 月 24 日至 31 日，全国科技活动周举行。30 日，欧冠决赛在布达佩斯举行。</p>
-        <p class="month-ours"><span>校园</span>本溪市高级中学举行 2026 届高三成人礼。</p>
+        <p class="month-ours"><span>我们</span>2026 届高三成人礼；十八岁，和高考一起抵达。</p>
       </article>
       <article class="month-card reveal" style="--d:0.175s">
         <div class="month-head"><b>06</b><span>2026</span></div>
         <p class="month-world"><span>世界</span>美加墨世界杯开幕。</p>
-        <p class="month-ours"><span>校园</span>6 月 7 日至 9 日，辽宁高考。19 日，志愿网报系统开放预报。</p>
+        <p class="month-ours"><span>我们</span>6 月 7 日至 9 日，辽宁高考；6 月 19 日，志愿网报系统开放预报。</p>
       </article>
       <article class="month-card reveal" style="--d:0.200s">
         <div class="month-head"><b>07</b><span>2026</span></div>
         <p class="month-world"><span>世界</span>决赛第 106 分钟，费兰·托雷斯破门。西班牙 1 比 0 战胜阿根廷，再捧世界杯。</p>
-        <p class="month-ours"><span>校园</span>高校招生进入分批录取阶段。</p>
+        <p class="month-ours"><span>我们</span>录取分批进行，夏天的去向渐渐清晰。</p>
       </article>
       <article class="month-card reveal" style="--d:0.225s">
         <div class="month-head"><b>08</b><span>2026</span></div>
         <p class="month-world"><span>世界</span>冰岛、格陵兰、西班牙日全食。</p>
-        <p class="month-ours"><span>校园</span>8 月 29 日，262 名本科新生在同济中德工程学院报到。</p>
+        <p class="month-ours"><span>我们</span>8 月 29 日，262 个名字落进四平路。</p>
       </article>
       <article class="month-card reveal" style="--d:0.250s">
         <div class="month-head"><b>09</b><span>2026</span></div>
         <p class="month-world"><span>世界</span>爱知·名古屋亚运会。</p>
-        <p class="month-ours"><span>校园</span>大学第一学期开始，基础课程陆续展开。</p>
+        <p class="month-ours"><span>我们</span>第一学期开课；新的课表在四平路展开。</p>
       </article>
       <article class="month-card reveal" style="--d:0.275s">
         <div class="month-head"><b>10</b><span>2026</span></div>
         <p class="month-world"><span>世界</span>诺贝尔奖陆续揭晓。</p>
-        <p class="month-ours"><span>校园</span>德语学习与数理基础课程并行。</p>
+        <p class="month-ours"><span>我们</span>德语课与数理基础并行；从音标，到第一句完整的德语。</p>
       </article>
       <article class="month-card reveal" style="--d:0.300s">
         <div class="month-head"><b>11</b><span>2026</span></div>
         <p class="month-world"><span>世界</span>乌镇互联网大会、第九届进博会。</p>
-        <p class="month-ours"><span>校园</span>工程实践涵盖加工工艺、图样与测量。</p>
+        <p class="month-ours"><span>我们</span>工程实践：加工工艺、图样与测量；11 月 1 日，招生协会秋季全员大会。</p>
       </article>
       <article class="month-card reveal" style="--d:0.325s">
         <div class="month-head"><b>12</b><span>2026</span></div>
         <p class="month-world"><span>世界</span>第十六届中国航展在珠海举办。</p>
-        <p class="month-ours"><span>校园</span>第一学期进入期末复习阶段，寒假返乡安排陆续公布。</p>
+        <p class="month-ours"><span>我们</span>第一学期走到期末；寒假返乡安排公布，未名词典也开始招募新成员。</p>
       </article>
     </div>
   </div>
@@ -1968,14 +2054,14 @@ html:has(#contents[open]){overflow:hidden}
     <header class="sec-head reveal">
       <p class="kicker">2026 · 世界与我们</p>
       <h2 id="summary-title">同一年，两条时间线</h2>
-      <p class="lead">从年初到岁末，一条时间线标记世界的变化，另一条记录一届学生的毕业与入学。</p>
+      <p class="lead">从年初到岁末，一条线写着世界，一条线写着一届学生；它们偶尔相交，更多时候并行。</p>
     </header>
 
     <div class="summary-grid">
       <article class="summary-card reveal" style="--d:.1s">
         <p class="summary-num">01</p>
         <h3>世界</h3>
-        <p>从米兰冬奥会到美加墨世界杯，赛场见证了新的冠军。从载人绕月到八月的日全食，月球先是远行的目的地，又成为地球上空一道移动的影子。到了岁末，珠海航展为这一年的飞行写下新的注脚。</p>
+        <p>从米兰的雪到美加墨的球场，新的冠军把名字写进纪录。从载人绕月到八月的日全食，月球先是远行的目的地，又成为地球上空一道移动的影子。到了岁末，珠海航展为这一年的飞行写下新的注脚。</p>
         <div class="summary-chips" aria-label="世界关键词">
           <span>雪</span><span>月</span><span>球</span><span>冠</span><span>影</span><span>火</span><span>翼</span><span>奖</span><span>网</span><span>进</span>
         </div>
@@ -1984,9 +2070,9 @@ html:has(#contents[open]){overflow:hidden}
       <article class="summary-card reveal" style="--d:.18s">
         <p class="summary-num">02</p>
         <h3>我们</h3>
-        <p>春天，时间按离高考还有多少天来算。夏天，2026 届从本溪出发，走向各地高校。秋天，来自全国的 2026 级新生相聚同济。到了冬天，时间又有了新的算法——成为大学同学，已经过去多少天。</p>
+        <p>春天，日子按离高考还剩多少天来数。夏天，2026 届从本溪出发，走向各地高校；秋天，来自全国的 2026 级新生相聚同济。到了冬天，日子又换了一种算法——成为大学同学，已经过去多少天。课堂之外，在招协和未名词典里，学着把喜欢的事做起来。</p>
         <div class="summary-chips" aria-label="我们这一年">
-          <span>早读</span><span>错题</span><span>晚自习</span><span>准考证</span><span>合照</span><span>报到</span><span>分别</span><span>相遇</span><span>回家</span><span>2027</span>
+          <span>早读</span><span>错题</span><span>晚自习</span><span>准考证</span><span>合照</span><span>报到</span><span>分别</span><span>相遇</span><span>回家</span><span>招协</span><span>未名</span><span>2027</span>
         </div>
       </article>
     </div>
@@ -2008,9 +2094,9 @@ html:has(#contents[open]){overflow:hidden}
     <p class="finale-line reveal" style="--d:.16s">致 2026 届，也致 2026 级。</p>
     <div class="wish">
       <h2 id="finale-title">新年快乐！</h2>
-      <div class="blessing"><p>愿从本溪出发的同学，在各自的远方，<br>有热爱的方向，也有重逢的好时光。</p>
-        <p>愿在同济相遇的同学，常怀好奇，<br>在新知中看见更大的世界。</p>
-        <p>祝大家新岁安康，学有所成，所行皆有收获。</p></div>
+      <div class="blessing"><p>愿从本溪出发的同学，在各自的远方，<br>有热爱可奔赴，也有旧友可重逢。</p>
+        <p>愿在同济相遇的同学，常怀好奇，<br>在更大的世界里，仍认得彼此的声音。</p>
+        <p>愿新的一年，大家平安、澄明，有所学，也有所爱。</p></div>
       <p class="prost">Frohes neues Jahr!</p>
       <div class="finale-actions">
         <button class="action-btn" id="spark" type="button">再放一束烟花 ✧</button>
@@ -2044,7 +2130,7 @@ html:has(#contents[open]){overflow:hidden}
 </main>
 
 <footer class="site-footer">
-  <button class="page-count" id="count" aria-label="打开章节目录">01 / 14</button>
+  <button class="page-count" id="count" aria-label="打开章节目录">01 / 15</button>
   <button class="egg-counter" id="egg-open" type="button" aria-haspopup="dialog" aria-controls="egg-modal"><span aria-hidden="true">✶</span> <span id="egg-count">0</span> / 16</button>
   <button class="next-btn" id="next" type="button">往下读 <span aria-hidden="true">↓</span></button>
 </footer>
@@ -2146,6 +2232,7 @@ html:has(#contents[open]){overflow:hidden}
       { p: ['#04081e', '#141c4a', '#4a3f73', '#b0796a'], ambient: 'fireflies', stars: 1.05 },
       { p: ['#03101f', '#123a46', '#6a4c57', '#ffa268'], ambient: 'dust', stars: .9 },
       { p: ['#050b1b', '#1a2342', '#57405a', '#e39a76'], ambient: 'dust', stars: 1 },
+      { p: ['#040b1b', '#132a44', '#584a5b', '#d69873'], ambient: 'fireflies', stars: 1 },
       { p: ['#020817', '#0c2740', '#38566a', '#c1ccd8'], ambient: 'snow', stars: 1.05 },
       { p: ['#030b1c', '#0c2a35', '#39465a', '#b77b6d'], ambient: 'none', stars: .95 },
       { p: ['#050b1b', '#16233f', '#5b4159', '#d38d70'], ambient: 'dust', stars: 1 },
